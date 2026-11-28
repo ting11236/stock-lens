@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -6444,102 +6444,6 @@
   },
   "errors": [],
   "events": [
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "永裕",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1323.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "大宇",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1445.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "皇翔",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "2545.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "正達",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3149.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "鳳凰",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "5706.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "建德工業",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "6606.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "攸泰科技",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "6928.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-01",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-01",
-      "kind": "股東常會",
-      "location": "",
-      "name": "達運光電",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "8045.TW",
-      "time": ""
-    },
     {
       "cancelled": false,
       "date": "2026-06-02",
@@ -37859,37 +37763,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-11-29",
       "name": "2026-10 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=10"
     },
     {
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-11-29",
       "name": "2026-11 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
     },
     {
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-11-29",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-11-29",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-11-29",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-11-29",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -71938,5 +71842,5 @@
       "time": "15:00"
     }
   ],
-  "updated_at": "2026-11-28T13:41:40+08:00"
+  "updated_at": "2026-11-29T02:17:38+08:00"
 }
