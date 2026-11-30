@@ -1,0 +1,391 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261130-2392-correction-v2",
+    "ready": true,
+    "created_at": "2026-11-30T21:37:00.419528+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:f92e5c7707f680318e5819510e21d2ecfbdb6052b02d7996df3633be31d2537a",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "company_event_count": 1,
+    "validation": {
+      "official_correction_read": true,
+      "old_pdf_visual_verified": true,
+      "pdf_not_falsely_claimed_corrected": true
+    },
+    "supersedes_batch_id": "research-20261130-2392-correction-v1",
+    "correction_reason": "補齊source.title，不改研究內容或完成量"
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261130-2392-correction-v2-earnings",
+      "task_id": "change-2392.TW|2026-11-27|174019|1",
+      "company_code": "2392",
+      "company_name": "正崴",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:6892a974102bebab18ee7a9f995a47742f090ff184604312d106343c51970292",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "2026/11/27正崴公告更正2026前三季財報第116頁營運部門資訊，會改變部門獲利歸因：系統及周邊產品部門內部收入由254967更正74229、部門收入23498248改23317510、部門營業損失1140198更正為利益726808；3C零組件內部收入74229改254967、部門收入16636935改16817673、部門營業利益726808更正為損失1140198。金額單位依原財報為新台幣仟元，期間為1/1–9/30累計，不是單獨第三季。\n版本核對：11/28從官方下載的202603_2392_AI1.pdf第116頁原圖仍為更正前數字，索引上傳時間11/16；因此本更新以11/27正式更正公告所列新值為依據，不宣稱下載PDF已完成修正，也未取得更正前後兩份完整PDF逐頁比對。網站後續抓數須追蹤原PDF與結構表版本，不讓舊檔覆蓋已公告更正。\n這是部門分配更正，不能自行推論公司新增合併利益、EPS上修或能源服務管理虧損已消失；本則公告未更正能源部門。本輪只完成此事件，11/27法說與全公司其他章節仍待另查，不刷新公司reviewed_at。",
+        "period": "2026前三季部門資訊；11/27更正公告",
+        "sources": [
+          "2392-correction",
+          "2392-q3-version"
+        ],
+        "scope": "material_event_only"
+      },
+      "sources": [
+        {
+          "source_id": "2392-correction",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "publisher": "正崴／公開資訊觀測站",
+          "published_at": "2026-11-27",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/區間公告及正文.json",
+          "file_sha256": "5e2ced965070c855478510463c4d94a4a8f381afcc34927bd44616b668d5fd56",
+          "read_scope": "/events/81完整更正公告",
+          "title": "正崴11/27財報部門更正公告"
+        },
+        {
+          "source_id": "2392-q3-version",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "publisher": "正崴／公開資訊觀測站",
+          "published_at": "2026-11-16",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2392_AI1.pdf",
+          "file_sha256": "979c3ca367706ba8e3c952d90da104be3dcf8ef32cd8635cf934f12b327765dc",
+          "read_scope": "PDF116原圖與索引上傳11/16，確為更正前欄值",
+          "title": "正崴2026前三季財報11/16原檔版本"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件更新完整基線_20261128_2392.json",
+      "research_completed_at": "2026-11-30T21:37:00.419528+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "2392.TW|2026-11-27|174019|1",
+      "followup": [
+        "原官方PDF與結構表更正版仍待確認，不算全公司完成"
+      ]
+    }
+  ],
+  "before_official_record": null,
+  "before_overview": {
+    "name": "正崴",
+    "source_reviewed_at": "2026-10-03",
+    "imported_at": "2026-10-04",
+    "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+    "source_sheet": "其他上市業務",
+    "source_row": 312,
+    "business": "連接器線纜、軟板、影像與電源等電子製造",
+    "direction": "2026年7月公告美國AI工廠啟用，另有AI智慧手臂與机器人方案",
+    "profit_mechanism": "零組件與EMS製造毛利、轉投資收益另核；新廠收入不可由投資額推算",
+    "status": "業務概述已整理；分部獲利未逐項量化",
+    "screening": "2025全年母公司淨損；2025Q3母公司淨損；2025Q4母公司淨損；2026Q1母公司淨損；H1業外占稅前利益≥50%；H1業外增幅篩選",
+    "urls": [
+      "https://www.foxlink.com/web/",
+      "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+    ],
+    "financial": {
+      "basis": "合併營業收入",
+      "fy2024": 983.97461,
+      "fy2025": 950.16219,
+      "q32025": 264.65408,
+      "q42025": 257.9722,
+      "q12026": 202.84345,
+      "q22026": 176.40836,
+      "ttm": 901.8780899999999,
+      "h1_operating_profit": 6.73966,
+      "h1_nonoperating": 78.79118,
+      "h1_pretax": 85.53084,
+      "h1_parent_profit": 58.13692,
+      "h1_operating_margin": 0.0177709369402878,
+      "h1_nonoperating_share": 0.9212019898319721,
+      "fy2025_parent_profit": -30.65624,
+      "q22026_parent_profit": 60.24454,
+      "screening": "2025全年母公司淨損；2025Q3母公司淨損；2025Q4母公司淨損；2026Q1母公司淨損；H1業外占稅前利益≥50%；H1業外增幅篩選",
+      "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+      "h1_revenue": 379.25181,
+      "cumulative": {
+        "2024-Q4": {
+          "basis": "合併營業收入",
+          "revenue": 983.97461,
+          "net_income": 16.87146,
+          "eps": 3.65,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q2": {
+          "basis": "合併營業收入",
+          "revenue": 427.53591,
+          "net_income": -8.45659,
+          "eps": -1.83,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q3": {
+          "basis": "合併營業收入",
+          "revenue": 692.18999,
+          "net_income": -22.28352,
+          "eps": -4.81,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q4": {
+          "basis": "合併營業收入",
+          "revenue": 950.16219,
+          "net_income": -30.65624,
+          "eps": -6.62,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2026-Q1": {
+          "basis": "合併營業收入",
+          "revenue": 202.84345,
+          "net_income": -2.10762,
+          "eps": -0.46,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2026-Q2": {
+          "basis": "合併營業收入",
+          "revenue": 379.25181,
+          "net_income": 58.13692,
+          "eps": 12.56,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2020-Q4": {
+          "eps": 4.06,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2021-Q4": {
+          "eps": 1.9,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2022-Q4": {
+          "eps": 3.14,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2023-Q4": {
+          "eps": 3.09,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        }
+      },
+      "rolling": {
+        "period": "2026-Q2",
+        "start_period": "2025-Q3",
+        "basis": "合併營業收入",
+        "quarters": [
+          {
+            "period": "2025-Q3",
+            "revenue": 264.65407999999996,
+            "eps": -2.9799999999999995,
+            "net_income": -13.826929999999999
+          },
+          {
+            "period": "2025-Q4",
+            "revenue": 257.97220000000004,
+            "eps": -1.8100000000000005,
+            "net_income": -8.372720000000001
+          },
+          {
+            "period": "2026-Q1",
+            "revenue": 202.84345,
+            "eps": -0.46,
+            "net_income": -2.10762
+          },
+          {
+            "period": "2026-Q2",
+            "revenue": 176.40836,
+            "eps": 13.020000000000001,
+            "net_income": 60.24454
+          }
+        ],
+        "ttms": 901.8780899999999,
+        "ttm_eps": 7.7700000000000005,
+        "ttm_parent_profit": 35.937270000000005,
+        "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+      }
+    },
+    "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 901.88 億元；每股盈餘 7.77 元；歸母淨利 35.94 億元。營收未扣成本與費用，不等於獲利。獲利機制：零組件與EMS製造毛利、轉投資收益另核；新廠收入不可由投資額推算。",
+    "events": [
+      {
+        "period": "2025全年",
+        "type": "虧損",
+        "status": "財報數值確認",
+        "text": "歸屬母公司淨損-30.66億元；原因尚未逐項核對。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2025Q3",
+        "type": "單季虧損",
+        "status": "累計差額計算",
+        "text": "歸屬母公司淨損-13.83億元；Q2／Q3／Q4由累計差額計算。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2025Q4",
+        "type": "單季虧損",
+        "status": "累計差額計算",
+        "text": "歸屬母公司淨損-8.37億元；Q2／Q3／Q4由累計差額計算。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2026Q1",
+        "type": "單季虧損",
+        "status": "累計差額計算",
+        "text": "歸屬母公司淨損-2.11億元；Q2／Q3／Q4由累計差額計算。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2026H1",
+        "type": "業外占比高",
+        "status": "數值篩選；原因待核對",
+        "text": "業外淨額78.79億元，占稅前利益92.1%；並不代表全為一次性利益。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2026H1 vs 2025H1",
+        "type": "業外增加",
+        "status": "數值篩選；原因待核對",
+        "text": "業外由-10.43億元變為78.79億元；增額≥1億元且超過去年絕對值。未確認全屬非經常性。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      }
+    ],
+    "outlooks": [
+      {
+        "type": "待補查／無可用金額",
+        "period": "未確認",
+        "scope": "整體營收",
+        "unit": null,
+        "low": null,
+        "high": null,
+        "published_at": null,
+        "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+        "urls": [
+          "https://www.foxlink.com/web/"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      }
+    ],
+    "balance_sheet": {
+      "statements": [
+        {
+          "symbol": "2392",
+          "name": "正崴",
+          "date": "2026-06-30",
+          "type": "ci",
+          "basis": "合併",
+          "assets": 1235.0571499999999,
+          "liabilities": 911.3701199999999,
+          "equity": 323.68703,
+          "parent_equity": 285.02049999999997,
+          "cash": 282.13049,
+          "current_assets": 694.46327,
+          "current_liabilities": 632.6429899999999,
+          "listed_borrowings": 416.33092999999997,
+          "listed_leases": 21.1383,
+          "operating_cashflow": 28.56242,
+          "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2390&companyId=2392&companyId=2393&companyId=2397&companyId=2399",
+          "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2390&companyId=2392&companyId=2393&companyId=2397&companyId=2399",
+          "reviewed_at": "2026-10-04",
+          "unit": "億元",
+          "cashflow_period": "2026 上半年累計"
+        },
+        {
+          "symbol": "2392",
+          "name": "正崴",
+          "date": "2025-12-31",
+          "type": "ci",
+          "basis": "合併",
+          "assets": 1220.37988,
+          "liabilities": 971.47808,
+          "equity": 248.9018,
+          "parent_equity": 220.1012,
+          "cash": 197.99074,
+          "current_assets": 659.59979,
+          "current_liabilities": 757.0151999999999,
+          "listed_borrowings": 381.48276,
+          "listed_leases": 19.87503,
+          "operating_cashflow": null,
+          "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2390&companyId=2392&companyId=2393&companyId=2397&companyId=2399",
+          "cashflow_source_url": null,
+          "reviewed_at": "2026-10-04",
+          "unit": "億元",
+          "cashflow_period": null
+        }
+      ],
+      "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+      "basis": "合併",
+      "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2390&companyId=2392&companyId=2393&companyId=2397&companyId=2399",
+      "regulatory": {
+        "capital_adequacy": null,
+        "npl_ratio": null,
+        "coverage_ratio": null,
+        "capital_type": "未取得／不適用"
+      }
+    }
+  },
+  "adopted_record_sha256": "sha256:5ac9072b52474d42c75fffdcd0cb41c4a183d3249be15c026261ed9ca611e756",
+  "source_evidence_verification": {
+    "2392-correction": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/區間公告及正文.json",
+      "sha256": "sha256:5e2ced965070c855478510463c4d94a4a8f381afcc34927bd44616b668d5fd56",
+      "matched": true
+    },
+    "2392-q3-version": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2392_AI1.pdf",
+      "sha256": "sha256:979c3ca367706ba8e3c952d90da104be3dcf8ef32cd8635cf934f12b327765dc",
+      "matched": true
+    }
+  },
+  "adoption_rules": {
+    "company_reviewed_at_preserved_null": true,
+    "whole_company_quota": 0,
+    "financial_tables_not_modified": true,
+    "official_PDF_still_old_disclosed": true,
+    "no_EPS_upward_revision_inferred": true,
+    "original_event_date_preserved": "2026-11-27",
+    "cutoff_not_advanced": true
+  }
+}

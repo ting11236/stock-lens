@@ -1,0 +1,538 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261130-1108-v2",
+    "ready": true,
+    "created_at": "2026-11-30T21:36:18.113292+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:75c5ceccc1da8a731995a2e84f37212441e41af2a33a4d42f89ccda2e799544b",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "origin_date": "2026-10-28",
+    "carryover_completed_this_batch": 1,
+    "today_quota_completed_this_batch": 0,
+    "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/幸福最新完整基線_20261128_截止133111.json",
+    "validation": {
+      "official_sources_read": true,
+      "stable_project_count": 9,
+      "one_time_refund_separated": true,
+      "plant_targets_not_actual_completion": true,
+      "original_AGM_QA_read": true
+    },
+    "limitations": [
+      "11/28後新公告監看另列待辦，非宣稱已查至11/30。"
+    ],
+    "supersedes_batch_id": "research-20261130-1108-v1",
+    "correction_reason": "補齊source.title，不改研究內容或完成量"
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261130-1108-v2-business",
+      "task_id": "missed-quota-20261028-min1",
+      "origin_date": "2026-10-28",
+      "company_code": "1108",
+      "company_name": "幸福",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:f041fae2abc9c4d57af3e7574dd3884c1553690fc0ab4248fd914e1aa44ede65",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "1108幸福水泥為國內建材供應鏈業者，主要生產水泥、熟料、爐石粉、預拌混凝土、石灰石、規格石與砂石，另以水泥窯處理廢棄物、循環利用替代原燃料。東澳及埔心水泥廠、和仁礦場，搭配幸孚預拌及大升開發垂直整合；土地開發與水泥銷售是不同收益時點。[annual]\n用途及客戶：卜特蘭I型供一般土木建築；II型供地下基礎、巨積混凝土及海港等工程；爐石粉供預拌混凝土摻配；預拌供營建工程；石灰石供製水泥、規格石供煉鋼石化、砂石供混凝土。這些是用途，不等取得特定捷運、台積電或鋼廠訂單。年報因合約未揭具名主要客戶，不能自行補名。上游石灰石部分自採、多數國內採購，煤由澳洲俄羅斯、爐石日本進口，運費、能源、礦稅影響成本。[annual PDF66–70]\n年報2025產品比重水泥熟料52.83%、水泥製品29.90%、其他17.27%；銷售區域北63.85%、中22.10%、花東12.98%、其他1.07%。公司稱國產水泥銷量第三、僅次台泥亞泥，水泥市占約6–7%、製品1–2%，是公司文件特定口徑，不能當今日即時市占。上市同業1101台泥、1102亞泥同為水泥供應，可比較國內產銷能源及碳成本；兩者海外與其他事業較大，非完全同質，1109信大亦為水泥同業可比但營運地區組合有別。[annual；同業比較為研究推論]",
+        "period": "2025年報／2026前三季；查閱截至2026-11-28",
+        "sources": [
+          "1108-annual",
+          "1108-q3",
+          "1108-call",
+          "1108-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1108-annual",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_1108_20260629F04.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_1108_20260629F04.pdf",
+          "file_sha256": "6cba193a178f2293a0d37ef12f3d6b62517e03011bab9d41ded5de7b365d89a3",
+          "read_scope": "PDF47氣候、66–70業務用途客戶、76–80財務與風險文字；未稱全88頁逐字讀",
+          "title": "2025_1108_20260629F04.pdf"
+        },
+        {
+          "source_id": "1108-q3",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_1108_AI1.pdf",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_1108_AI1.pdf",
+          "file_sha256": "5fbea7b1e73932404d8f51875ff856ce1f582081b4af1a0915f7c6c827c3b15a",
+          "read_scope": "PDF3–9、18–19、26–30、46–49核閱、主要表、存貨、碳費、收入與部門；6原圖核對",
+          "title": "202603_1108_AI1.pdf"
+        },
+        {
+          "source_id": "1108-call",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "110820251226M001.pdf",
+          "published_at": "2025-12-26",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/110820251226M001.pdf",
+          "file_sha256": "dab735a9d210f835803efe13a663b8ed1384ab0c22cd5fabcffeaf25400d0db7",
+          "read_scope": "全22頁文字；QA只有標題未含逐題答覆，未看影音",
+          "title": "110820251226M001.pdf"
+        },
+        {
+          "source_id": "1108-agm",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_1108_20260629F05.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_1108_20260629F05.pdf",
+          "file_sha256": "f4b9059bb308e2df0ae1d043d767ffd629776bb33fda9a1a43e552b6c4d54e40",
+          "read_scope": "PDF1–5決議與原始股東問答，含土地交付、工廠延後及碳費",
+          "title": "2026_1108_20260629F05.pdf"
+        }
+      ],
+      "research_completed_at": "2026-11-30T21:36:18.113292+08:00",
+      "whole_company_count": 1,
+      "do_not_refresh_company_reviewed_at": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261130-1108-v2-earnings",
+      "task_id": "missed-quota-20261028-min1",
+      "origin_date": "2026-10-28",
+      "company_code": "1108",
+      "company_name": "幸福",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:f041fae2abc9c4d57af3e7574dd3884c1553690fc0ab4248fd914e1aa44ede65",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "本業靠水泥、預拌與石材銷售毛利，受營建需求、進口低價競爭、煤電、礦稅、鐵運與碳費影響。2025合併營收4450870仟元、毛利851444、其他收益及費損563560、營業利益1111330、淨利880657、EPS2.18元。營業利益含非經常性返還款，不能全部當水泥經常獲利。[annual]\n2026前三季合併營收2805855仟元（去年3425383）、毛利298933（710380）、營業利益116405（1039062）、歸母淨利71353（815944）、EPS0.18元（2.02）。7–9月單季直接列營收901886、營業損失16717、歸母虧損16454、EPS-0.04，不能用累計仍賺錢掩蓋單季轉虧。最新核閱為保留結論，原因非重要子公司同期未經核閱，資產16219仟元、負債3398，非認定舞弊。[q3 PDF3–6]\n獲利下降有基期與本業兩層：福安礦業2025退稅依協議返還554463仟元，列2025上半年其他收益及費損，2026前三季沒有同額收益；最新Q3確認其其他應收款已全數收回，不代表2026再認一次收入。2025運費調漲及進口砂石壓力導致東砂北運減量是年報舊年度原因，不直接冒充2026完整量化橋接。2026毛利也比去年弱，不能只用一次性基期解釋全部變動。[annual、q3 PDF30、46]\n前三季產品營收水泥1636171、水泥製品855836、石材91927、其他221921仟元；報導水泥部門收入2805836、其他部門19，部門損益121190及-4785，不能把水泥部門全當單一水泥產品淨利。未揭兩新預拌廠各自收入。[q3 PDF30、49]\n9月底現金227067、短借1620000、票券539228、長借485500及一年到期232000仟元；CFO167636、PPE現金60153。存貨4199909中開發中及待開發不動產3473964，不是全堆積水泥。土地銷售合約負債524085仍為負債，不是已認土地收入；已簽未付PPE114155是承諾，不與本期費用重算。以上不同報表口徑分列，計算仍由網站負責。[q3 PDF5、9、18、30、46]",
+        "period": "2025年報／2026前三季；查閱截至2026-11-28",
+        "sources": [
+          "1108-annual",
+          "1108-q3",
+          "1108-call",
+          "1108-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1108-annual",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_1108_20260629F04.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_1108_20260629F04.pdf",
+          "file_sha256": "6cba193a178f2293a0d37ef12f3d6b62517e03011bab9d41ded5de7b365d89a3",
+          "read_scope": "PDF47氣候、66–70業務用途客戶、76–80財務與風險文字；未稱全88頁逐字讀",
+          "title": "2025_1108_20260629F04.pdf"
+        },
+        {
+          "source_id": "1108-q3",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_1108_AI1.pdf",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_1108_AI1.pdf",
+          "file_sha256": "5fbea7b1e73932404d8f51875ff856ce1f582081b4af1a0915f7c6c827c3b15a",
+          "read_scope": "PDF3–9、18–19、26–30、46–49核閱、主要表、存貨、碳費、收入與部門；6原圖核對",
+          "title": "202603_1108_AI1.pdf"
+        },
+        {
+          "source_id": "1108-call",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "110820251226M001.pdf",
+          "published_at": "2025-12-26",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/110820251226M001.pdf",
+          "file_sha256": "dab735a9d210f835803efe13a663b8ed1384ab0c22cd5fabcffeaf25400d0db7",
+          "read_scope": "全22頁文字；QA只有標題未含逐題答覆，未看影音",
+          "title": "110820251226M001.pdf"
+        },
+        {
+          "source_id": "1108-agm",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_1108_20260629F05.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_1108_20260629F05.pdf",
+          "file_sha256": "f4b9059bb308e2df0ae1d043d767ffd629776bb33fda9a1a43e552b6c4d54e40",
+          "read_scope": "PDF1–5決議與原始股東問答，含土地交付、工廠延後及碳費",
+          "title": "2026_1108_20260629F05.pdf"
+        }
+      ],
+      "research_completed_at": "2026-11-30T21:36:18.113292+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261130-1108-v2-developments",
+      "task_id": "missed-quota-20261028-min1",
+      "origin_date": "2026-10-28",
+      "company_code": "1108",
+      "company_name": "幸福",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:f041fae2abc9c4d57af3e7574dd3884c1553690fc0ab4248fd914e1aa44ede65",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "固定編號與各案成熟度分列，舊法說完工預期已由6/29問答更新，尚未查得實際驗收者明列缺漏。\n\n1108-shulin-ready-mix｜幸孚樹林預拌新廠\n用途客戶：新北營建混凝土供貨；未揭具名新客戶\n進度：6/29問答：水保、責任分工、土方去化影響，6月開始清運，後續土建設備\n商用：當時估11月前完成試車；未取得實際驗收量產證據，不能因日期已過視為完成\n貢獻缺漏：未揭獨立收入、產能與淨利\n\n1108-haihu-ready-mix｜幸孚海湖預拌新廠\n用途客戶：桃園蘆竹及北部供貨網\n進度：6/29問答：吊車超航空限高改夜間施工致延後\n商用：當時估8月初完成試車；最新實際投產日未確認\n貢獻缺漏：未揭獨立收入與達產，年報1.9億年度資本支出不是兩廠全部總額\n\n1108-dasheng-land｜大升土地開發交付\n用途客戶：土地開發及買方交付；與水泥營收分開\n進度：6/29問答稱6/11市府驗收合格、行政程序後預期年底交付收尾款認處分利益\n商用：公司預估，Q3不動產合約負債仍524085仟元，不稱已交割入帳\n貢獻缺漏：未取得最終交付收入，開發存貨不等當年可實現獲利\n\n1108-limestone-cement｜卜特蘭石灰石水泥\n用途客戶：低碳建材及預拌用膠結料\n進度：2025/12簡報稱取得正字與混凝土驗證證書，年報列現有產品及漸進替代I型\n商用：產品開發驗證與普遍使用／收入放量分開\n貢獻缺漏：未揭獨立銷售量、收入與減碳經濟效益\n\n1108-carbon-reduction｜東澳自主減量計畫\n用途客戶：製程碳成本管理自用\n進度：Q3確認2026/1/26自主減量核定、4/30高碳洩漏認定；已達2025目標並4/20交報告\n商用：核定完成，持續履約；不得沿用2025/12待核定說法\n貢獻缺漏：Q3碳費負債7978仟元按優惠與調整係數，非全國統一20元費率\n\n1108-alternative-resources｜替代原燃料與循環處理\n用途客戶：廢棄物處理與水泥窯資源化；未揭客戶名\n進度：運用高溫高滯留高擾流處理、替代煤及天然原料\n商用：既有業務持續改善，未揭本輪新增許可能量／客戶\n貢獻缺漏：公司期待高毛利訂單，未揭各案收入，不能當保證毛利\n\n1108-mill-efficiency｜煤磨水泥磨與粉桶改造\n用途客戶：既有製程能源效率\n進度：年報減碳行動列煤磨、水泥磨、粉桶等設備改造\n商用：分階段改善，未取得逐項驗收日期\n貢獻缺漏：未揭每案投資節能現金效益\n\n1108-renewable-electricity｜東澳綠電轉供\n用途客戶：間接排放管理自用\n進度：年報列幸福球場案場綠電轉供及RECs\n商用：已導入，未揭本輪最新比例，不當零碳廠\n貢獻缺漏：無獨立對外售電收入證據\n\n1108-shipping-transition｜信福航業後續方向\n用途客戶：港口碼頭興建營運構想\n進度：年報稱2021決議處分船舶，目前無主要營運項目\n商用：未來擬配合母公司港碼頭方向，非已投產新港\n貢獻缺漏：未揭新許可、合約、時程與收入",
+        "period": "2025年報／2026前三季；查閱截至2026-11-28",
+        "sources": [
+          "1108-annual",
+          "1108-q3",
+          "1108-call",
+          "1108-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps",
+        "projects": [
+          {
+            "project_id": "1108-shulin-ready-mix",
+            "name": "幸孚樹林預拌新廠",
+            "uses_and_customers": "新北營建混凝土供貨；未揭具名新客戶",
+            "status": "6/29問答：水保、責任分工、土方去化影響，6月開始清運，後續土建設備",
+            "commercial_timing": "當時估11月前完成試車；未取得實際驗收量產證據，不能因日期已過視為完成",
+            "revenue_contribution": "未揭獨立收入、產能與淨利",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-haihu-ready-mix",
+            "name": "幸孚海湖預拌新廠",
+            "uses_and_customers": "桃園蘆竹及北部供貨網",
+            "status": "6/29問答：吊車超航空限高改夜間施工致延後",
+            "commercial_timing": "當時估8月初完成試車；最新實際投產日未確認",
+            "revenue_contribution": "未揭獨立收入與達產，年報1.9億年度資本支出不是兩廠全部總額",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-dasheng-land",
+            "name": "大升土地開發交付",
+            "uses_and_customers": "土地開發及買方交付；與水泥營收分開",
+            "status": "6/29問答稱6/11市府驗收合格、行政程序後預期年底交付收尾款認處分利益",
+            "commercial_timing": "公司預估，Q3不動產合約負債仍524085仟元，不稱已交割入帳",
+            "revenue_contribution": "未取得最終交付收入，開發存貨不等當年可實現獲利",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-limestone-cement",
+            "name": "卜特蘭石灰石水泥",
+            "uses_and_customers": "低碳建材及預拌用膠結料",
+            "status": "2025/12簡報稱取得正字與混凝土驗證證書，年報列現有產品及漸進替代I型",
+            "commercial_timing": "產品開發驗證與普遍使用／收入放量分開",
+            "revenue_contribution": "未揭獨立銷售量、收入與減碳經濟效益",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-carbon-reduction",
+            "name": "東澳自主減量計畫",
+            "uses_and_customers": "製程碳成本管理自用",
+            "status": "Q3確認2026/1/26自主減量核定、4/30高碳洩漏認定；已達2025目標並4/20交報告",
+            "commercial_timing": "核定完成，持續履約；不得沿用2025/12待核定說法",
+            "revenue_contribution": "Q3碳費負債7978仟元按優惠與調整係數，非全國統一20元費率",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-alternative-resources",
+            "name": "替代原燃料與循環處理",
+            "uses_and_customers": "廢棄物處理與水泥窯資源化；未揭客戶名",
+            "status": "運用高溫高滯留高擾流處理、替代煤及天然原料",
+            "commercial_timing": "既有業務持續改善，未揭本輪新增許可能量／客戶",
+            "revenue_contribution": "公司期待高毛利訂單，未揭各案收入，不能當保證毛利",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-mill-efficiency",
+            "name": "煤磨水泥磨與粉桶改造",
+            "uses_and_customers": "既有製程能源效率",
+            "status": "年報減碳行動列煤磨、水泥磨、粉桶等設備改造",
+            "commercial_timing": "分階段改善，未取得逐項驗收日期",
+            "revenue_contribution": "未揭每案投資節能現金效益",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-renewable-electricity",
+            "name": "東澳綠電轉供",
+            "uses_and_customers": "間接排放管理自用",
+            "status": "年報列幸福球場案場綠電轉供及RECs",
+            "commercial_timing": "已導入，未揭本輪最新比例，不當零碳廠",
+            "revenue_contribution": "無獨立對外售電收入證據",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "1108-shipping-transition",
+            "name": "信福航業後續方向",
+            "uses_and_customers": "港口碼頭興建營運構想",
+            "status": "年報稱2021決議處分船舶，目前無主要營運項目",
+            "commercial_timing": "未來擬配合母公司港碼頭方向，非已投產新港",
+            "revenue_contribution": "未揭新許可、合約、時程與收入",
+            "sources": [
+              "1108-annual",
+              "1108-q3",
+              "1108-call",
+              "1108-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "1108-annual",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_1108_20260629F04.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_1108_20260629F04.pdf",
+          "file_sha256": "6cba193a178f2293a0d37ef12f3d6b62517e03011bab9d41ded5de7b365d89a3",
+          "read_scope": "PDF47氣候、66–70業務用途客戶、76–80財務與風險文字；未稱全88頁逐字讀",
+          "title": "2025_1108_20260629F04.pdf"
+        },
+        {
+          "source_id": "1108-q3",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_1108_AI1.pdf",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_1108_AI1.pdf",
+          "file_sha256": "5fbea7b1e73932404d8f51875ff856ce1f582081b4af1a0915f7c6c827c3b15a",
+          "read_scope": "PDF3–9、18–19、26–30、46–49核閱、主要表、存貨、碳費、收入與部門；6原圖核對",
+          "title": "202603_1108_AI1.pdf"
+        },
+        {
+          "source_id": "1108-call",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "110820251226M001.pdf",
+          "published_at": "2025-12-26",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/110820251226M001.pdf",
+          "file_sha256": "dab735a9d210f835803efe13a663b8ed1384ab0c22cd5fabcffeaf25400d0db7",
+          "read_scope": "全22頁文字；QA只有標題未含逐題答覆，未看影音",
+          "title": "110820251226M001.pdf"
+        },
+        {
+          "source_id": "1108-agm",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_1108_20260629F05.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_1108_20260629F05.pdf",
+          "file_sha256": "f4b9059bb308e2df0ae1d043d767ffd629776bb33fda9a1a43e552b6c4d54e40",
+          "read_scope": "PDF1–5決議與原始股東問答，含土地交付、工廠延後及碳費",
+          "title": "2026_1108_20260629F05.pdf"
+        }
+      ],
+      "research_completed_at": "2026-11-30T21:36:18.113292+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261130-1108-v2-transition",
+      "task_id": "missed-quota-20261028-min1",
+      "origin_date": "2026-10-28",
+      "company_code": "1108",
+      "company_name": "幸福",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:f041fae2abc9c4d57af3e7574dd3884c1553690fc0ab4248fd914e1aa44ede65",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "成熟內需水泥向低碳配方、替代資源、預拌通路網及土地開發多元化；房市信用管制、進口競爭與公共工程進度仍限制需求，擴廠不保證抵銷景氣風險。自主減量核定和實際碳費負債已有最新財報證據，但優惠適用需持續符合條件，不能以股東會設算20元/噸當永久法定費率。[annual、q3、agm]\n資料查找範圍：官方2026年1–11月會議索引未見更晚已開場，採2025/12/26全22頁簡報；其末段Q&A只有標題，未取得獨立逐題原始問答或觀看影片。2026/6/29議事錄PDF3–4則有完整股東問答，已讀並用於兩廠延後、土地驗收與碳費核定。官方營業概況與網頁搜尋仍有舊完工年份，不用網頁舊時程覆蓋議事錄；未取得兩廠最終量產與大升土地最終交付證明，明列來源未揭而非假稱達產。\n本輪來源查閱在11/28，11/30完成交付；11/28固定cutoff後的新公告監看另有待辦，不能宣稱已掌握11/30全部最新事件。本次為10/28起源欠額backfill，不把歷史施工延誤、原始問答或退稅返還變成11月近期重大事件，不刷新整家公司reviewed_at。",
+        "period": "2025年報／2026前三季；查閱截至2026-11-28",
+        "sources": [
+          "1108-annual",
+          "1108-q3",
+          "1108-call",
+          "1108-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1108-annual",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_1108_20260629F04.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_1108_20260629F04.pdf",
+          "file_sha256": "6cba193a178f2293a0d37ef12f3d6b62517e03011bab9d41ded5de7b365d89a3",
+          "read_scope": "PDF47氣候、66–70業務用途客戶、76–80財務與風險文字；未稱全88頁逐字讀",
+          "title": "2025_1108_20260629F04.pdf"
+        },
+        {
+          "source_id": "1108-q3",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_1108_AI1.pdf",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_1108_AI1.pdf",
+          "file_sha256": "5fbea7b1e73932404d8f51875ff856ce1f582081b4af1a0915f7c6c827c3b15a",
+          "read_scope": "PDF3–9、18–19、26–30、46–49核閱、主要表、存貨、碳費、收入與部門；6原圖核對",
+          "title": "202603_1108_AI1.pdf"
+        },
+        {
+          "source_id": "1108-call",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "110820251226M001.pdf",
+          "published_at": "2025-12-26",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/110820251226M001.pdf",
+          "file_sha256": "dab735a9d210f835803efe13a663b8ed1384ab0c22cd5fabcffeaf25400d0db7",
+          "read_scope": "全22頁文字；QA只有標題未含逐題答覆，未看影音",
+          "title": "110820251226M001.pdf"
+        },
+        {
+          "source_id": "1108-agm",
+          "publisher": "幸福水泥／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_1108_20260629F05.pdf",
+          "published_at": "2026-06-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_1108_20260629F05.pdf",
+          "file_sha256": "f4b9059bb308e2df0ae1d043d767ffd629776bb33fda9a1a43e552b6c4d54e40",
+          "read_scope": "PDF1–5決議與原始股東問答，含土地交付、工廠延後及碳費",
+          "title": "2026_1108_20260629F05.pdf"
+        }
+      ],
+      "research_completed_at": "2026-11-30T21:36:18.113292+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:f041fae2abc9c4d57af3e7574dd3884c1553690fc0ab4248fd914e1aa44ede65",
+  "adopted_record_sha256": "sha256:b8fb4e75c076e2e8164fe0affc96cb9d938505c57f03e17fe0da227a672a25d8",
+  "source_evidence_verification": {
+    "1108-annual": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_1108_20260629F04.pdf",
+      "sha256": "sha256:6cba193a178f2293a0d37ef12f3d6b62517e03011bab9d41ded5de7b365d89a3",
+      "expected_hash_matched": true
+    },
+    "1108-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_1108_AI1.pdf",
+      "sha256": "sha256:5fbea7b1e73932404d8f51875ff856ce1f582081b4af1a0915f7c6c827c3b15a",
+      "expected_hash_matched": true
+    },
+    "1108-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/110820251226M001.pdf",
+      "sha256": "sha256:dab735a9d210f835803efe13a663b8ed1384ab0c22cd5fabcffeaf25400d0db7",
+      "expected_hash_matched": true
+    },
+    "1108-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_1108_20260629F05.pdf",
+      "sha256": "sha256:f4b9059bb308e2df0ae1d043d767ffd629776bb33fda9a1a43e552b6c4d54e40",
+      "expected_hash_matched": true
+    }
+  },
+  "adoption_rules": {
+    "company_reviewed_at_preserved_null": true,
+    "project_ids": [
+      "1108-shulin-ready-mix",
+      "1108-haihu-ready-mix",
+      "1108-dasheng-land",
+      "1108-limestone-cement",
+      "1108-carbon-reduction",
+      "1108-alternative-resources",
+      "1108-mill-efficiency",
+      "1108-renewable-electricity",
+      "1108-shipping-transition"
+    ],
+    "financial_tables_not_modified": true,
+    "historical_meeting_not_added_to_recent": true,
+    "origin_date": "2026-10-28",
+    "only_one_company_count_for_delivery": true,
+    "source_checked_through": "2026-11-28",
+    "no_claim_1130_monitoring_done": true,
+    "cutoff_not_advanced": true
+  }
+}

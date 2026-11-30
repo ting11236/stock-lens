@@ -1,0 +1,546 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261128-2608-v1",
+    "ready": true,
+    "created_at": "2026-11-28T13:39:45.407471+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:664bf46b826e5832e183da10e65542333322ca8bb957e9dffe5f7c9729621239",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "origin_date": "2026-11-28",
+    "today_quota_completed_this_batch": 1,
+    "carryover_completed_this_batch": 0,
+    "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/嘉里大榮最新完整基線_20261128_截止133111.json",
+    "validation": {
+      "official_sources_read": true,
+      "stable_project_count": 9,
+      "common_control_restatement_disclosed": true,
+      "AGM_questions_not_invented": true,
+      "litigation_not_final_award": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261128-2608-v1-business",
+      "task_id": "daily-backfill-20261128-2608",
+      "origin_date": "2026-11-28",
+      "company_code": "2608",
+      "company_name": "嘉里大榮",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:5042be572ab80102495d738bf48fd34c67c0e85493b8106061751189fc607f75",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "2608嘉里大榮是陸上路線貨運、倉儲與供應鏈服務業者，並非海運船公司。以全台轉運中心—集配站—末端配送路網整合貨物，服務B2B、B2C、C2C、電商、工業製造、電子科技、民生消費、食品與醫療供應鏈。2026/9/9簡報列台灣物流體系158據點、員工5100餘人、車輛3300餘輛，為該日集團展示口徑，不能把不同圖表各分類據點直接相加成公司獨立據點總數。[annual、call]\n產品用途及客戶：路線貨運承接零擔集配、代收貨款與退換貨；常溫、恆溫、冷藏冷凍倉儲與配送處理食品及一般商品；醫藥倉配加工符合GDP、GMP等專業要求；高科技物流透過科學城等提供科學園區保稅、溫控、危險品與進出口倉配；快遞拓展六都末端與跨境電商；大榮汽車另代理Carrier冷凍機組及保養維修。嘉里國際物流2026/8收購100%股權後擴充國際海空運承攬與報關資源，不等於自建航空船隊。[annual PDF36–40、call]\n年報說明未有單一客戶達集團營收10%；未揭具名主要終端客戶，不憑產業用途推定台積電、特定藥廠或電商平台為已簽約客戶。母子公司互相承運與倉配需合併沖銷，內部收入不能當外部客戶。重要設備為自有／租用車隊、倉庫、轉運及資訊系統，沒有製造業原材料BOM；服務品質、人力、路網密度與專業合規是競爭條件。[annual、q3]\n市場位置：提供從國際貨代至國內幹線、專業倉配和最後一哩的一站式服務；貨運密度形成網路效益，也承擔工資、燃料、電價、倉庫與車輛固定成本。相似上市同業2642宅配通可比較國內包裹集配和末端路網，但其服務組合與國際貨代比重不同；5608四維航或大型海運商以船舶散裝運輸為主，相似性較低。上述是業務比較推論，非估值或投資建議。",
+        "period": "2025年報修訂本／2026前三季重編合併；各案時點分列",
+        "sources": [
+          "2608-annual",
+          "2608-q3",
+          "2608-call",
+          "2608-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "2608-annual",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_2608_20260528F11.pdf",
+          "title": "2025年報股東會後修訂本",
+          "published_at": "2026-07-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_2608_20260528F11.pdf",
+          "file_sha256": "993de731d2a14ca393a1f1fd95100797a8d77b6dfea7578c4f325a9ca9484157",
+          "read_scope": "PDF5–7文字；36–40、53–54原圖核對業務、用途、通路、設備與風險。55頁含雙頁展開，不宣稱全書逐字查核"
+        },
+        {
+          "source_id": "2608-q3",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_2608_AI1.pdf",
+          "title": "2026前三季合併財報",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2608_AI1.pdf",
+          "file_sha256": "f0f28574a9c31f2c7ebfb592296f0e2fa6ed404c33519ed9a30c895bf51ee7e4",
+          "read_scope": "PDF3–7、9–11原圖，15–18、41–46文字：核閱、主要表、共同控制合併、部門、訴訟"
+        },
+        {
+          "source_id": "2608-call",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "260820260909M001.pdf",
+          "title": "2026/9/9 H1法說簡報",
+          "published_at": "2026-09-09",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/260820260909M001.pdf",
+          "file_sha256": "8f97289d3434af88a29295a1652b6ad41028b796b247d8bee3c655cf11701e82",
+          "read_scope": "全19頁文字，獨立原始逐題QA未確認，未觀看影片"
+        },
+        {
+          "source_id": "2608-agm",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_2608_20260528F05.pdf",
+          "title": "2026/5/28股東會議事錄",
+          "published_at": "2026-05-28",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_2608_20260528F05.pdf",
+          "file_sha256": "63b83ba815312afc1850c0e0c981ca358fb74c4ef40d6a8361d67fd41663c7eb",
+          "read_scope": "PDF3–4原圖核收購決議、提問摘要及營業計畫，文字抽取亂碼故以原圖為準；不稱附件全讀"
+        }
+      ],
+      "research_completed_at": "2026-11-28T13:39:45.407471+08:00",
+      "research_completion": "completed_lookup_with_disclosed_gaps",
+      "whole_company_count": 1,
+      "do_not_refresh_company_reviewed_at": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261128-2608-v1-earnings",
+      "task_id": "daily-backfill-20261128-2608",
+      "origin_date": "2026-11-28",
+      "company_code": "2608",
+      "company_name": "嘉里大榮",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:5042be572ab80102495d738bf48fd34c67c0e85493b8106061751189fc607f75",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "獲利由路線運輸、物流倉配及國際貨運承攬等服務收費扣人車、倉租、燃料、外包、折舊與管理成本而來。2025舊版合併營收128.37億元；年報原口徑路線運輸10777529仟元／84%、物流及其他2059651／16%。9/9簡報另以路線／物流／其他圖示80%／19%／1%，分類不同，不能拼接為同一產品組合。[annual、call]\n最新2026前三季財報含共同控制合併重編：營收12701169仟元（去年重編11453409）、營業利益1380582（1324969）、稅前1320562（1223613）、本期淨利1054308（983146）；歸母729648（724858）、共同控制下前手159082（124066）、非控制165578（134222）分列，EPS1.56元（1.55）。不能把1054308全部當母公司股東獲利。單季7–9月直接列營收4723983、營業利益486742、歸母281193、EPS0.60；不由舊H1累計相減計算。[q3原圖6–7]\n比較基準的重要改變：8月現金26億元向同一最終控制體系取得嘉里國際100%股權，採帳面價值法、視為自始合併而重編比較資料。2025前三季舊營收9631529重編為11453409仟元；2025第三季舊3312355重編3991372。收購並非所有2026新增收入都從8月才開始，也不能把重編前後差額全稱自然成長。超過淨資產帳面404430仟元之對價調減資本公積2308及保留盈餘2193262，非直接全額列當期費用，也未將該差額任稱新增商譽。[q3 PDF42–44]\n部門外部收入：前三季路線7524122、物流1854558、國際貨代3231297、其他91192仟元，與合併12701169同口徑；部門含內部交易合計另需沖銷2065911。各部門利益816103、119005、261396、109305及調整74773，調節至營業利益1380582。部門利益不等該部門最終歸母淨利，也不能僅憑國際貨代營收上升推論全公司路線業務同步成長；路線及物流部門利益較去年重編904828、199392下降。[q3 PDF45–46]\n資金：9月底現金2153250仟元，短借1195000、長借5965810（另一年內到期78571），CFO1982026，取得PPE現金512170，組織重組支付2600000，股利770551；各為資產負債／現金流不同口徑，不重複相加成費用。年報2025淨利下降歸因倉儲設備優化處分損失及營運成本上升，不能把舊年度原因直接當2026每季量化歸因。土地估值不等可立即實現收益。[annual、q3原圖5、9–10]",
+        "period": "2025年報修訂本／2026前三季重編合併；各案時點分列",
+        "sources": [
+          "2608-annual",
+          "2608-q3",
+          "2608-call",
+          "2608-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "2608-annual",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_2608_20260528F11.pdf",
+          "title": "2025年報股東會後修訂本",
+          "published_at": "2026-07-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_2608_20260528F11.pdf",
+          "file_sha256": "993de731d2a14ca393a1f1fd95100797a8d77b6dfea7578c4f325a9ca9484157",
+          "read_scope": "PDF5–7文字；36–40、53–54原圖核對業務、用途、通路、設備與風險。55頁含雙頁展開，不宣稱全書逐字查核"
+        },
+        {
+          "source_id": "2608-q3",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_2608_AI1.pdf",
+          "title": "2026前三季合併財報",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2608_AI1.pdf",
+          "file_sha256": "f0f28574a9c31f2c7ebfb592296f0e2fa6ed404c33519ed9a30c895bf51ee7e4",
+          "read_scope": "PDF3–7、9–11原圖，15–18、41–46文字：核閱、主要表、共同控制合併、部門、訴訟"
+        },
+        {
+          "source_id": "2608-call",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "260820260909M001.pdf",
+          "title": "2026/9/9 H1法說簡報",
+          "published_at": "2026-09-09",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/260820260909M001.pdf",
+          "file_sha256": "8f97289d3434af88a29295a1652b6ad41028b796b247d8bee3c655cf11701e82",
+          "read_scope": "全19頁文字，獨立原始逐題QA未確認，未觀看影片"
+        },
+        {
+          "source_id": "2608-agm",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_2608_20260528F05.pdf",
+          "title": "2026/5/28股東會議事錄",
+          "published_at": "2026-05-28",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_2608_20260528F05.pdf",
+          "file_sha256": "63b83ba815312afc1850c0e0c981ca358fb74c4ef40d6a8361d67fd41663c7eb",
+          "read_scope": "PDF3–4原圖核收購決議、提問摘要及營業計畫，文字抽取亂碼故以原圖為準；不稱附件全讀"
+        }
+      ],
+      "research_completed_at": "2026-11-28T13:39:45.407471+08:00",
+      "research_completion": "completed_lookup_with_disclosed_gaps",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261128-2608-v1-developments",
+      "task_id": "daily-backfill-20261128-2608",
+      "origin_date": "2026-11-28",
+      "company_code": "2608",
+      "company_name": "嘉里大榮",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:5042be572ab80102495d738bf48fd34c67c0e85493b8106061751189fc607f75",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "固定項目區分收購完成、既有商用、未驗收計畫；預算及節能不等營收。\n\n2608-kerry-international-acquisition｜嘉里國際物流100%股權\n用途／客戶：海空運、報關與國內倉配整合；未揭特定新客戶\n進度：5/28股東會通過並簽約、8/1合併基準日、8/3交割；Q3確認26億元現金共同控制合併\n商用：收購完成；跨境服務持續商用，不代表所有綜效達成\n貢獻／缺漏：國際貨代部門前三季外部收入3231297仟元含重編，不等8月起新增或收購純增量\n\n2608-pingtung-service-station｜屏東新營業所與據點擴充\n用途／客戶：南台灣路線及低溫配送、雙北前進倉\n進度：股東會營業報告規劃新建屏東所並拓新據點，預計2026投入\n商用：文件為預定，未取得驗收開幕公告，不稱已全數完成\n貢獻／缺漏：未揭新站獨立收入、費用及回收期\n\n2608-pharma-logistics-park｜醫藥物流園區\n用途／客戶：醫藥倉配加工及用藥供應鏈；未揭具名新客戶\n進度：股東會報告預計2026啟動自有醫藥園區布局\n商用：啟動布局目標，未揭土地／工程驗收及商用日\n貢獻／缺漏：未揭園區投資總額、產能及營收預估\n\n2608-smart-routing｜GIS與AI路順優化\n用途／客戶：司機集配與派車，按客戶落點、交通、密度優化\n進度：年報及股東會列導入圖資及AI演算、路順及資源配置\n商用：分階段推進，未揭所有路線全量上線日\n貢獻／缺漏：降低空車與里程為公司預期，未揭實際節省金額\n\n2608-digital-platform｜HT無紙化與WebEDI／APP\n用途／客戶：司機交接、託運及客戶查件、服務\n進度：2025里程碑稱路線司機HT全面數位無紙化；續推雲端、WebEDI、APP及AI語音\n商用：HT為已完成里程碑，其餘各功能逐步推進\n貢獻／缺漏：研發軟體及教育訓練預計2026約2000萬元；非已實現營收或節省\n\n2608-cold-chain-services｜多溫層倉儲與冷鏈\n用途／客戶：食品農產及低溫包裹；未揭專案客戶\n進度：9月簡報列常恆溫23–25／15–25°C及冷藏4–7／冷凍-25至-15°C設施、ISO23412\n商用：既有服務商用，新增容量與完工日未揭\n貢獻／缺漏：未揭低溫獨立收入，不能把物流部門全視為冷鏈\n\n2608-hi-tech-bonded｜高科技保稅物流\n用途／客戶：科學園區電子供應鏈、保稅溫控及危險品倉配\n進度：持續聚焦專業門檻及一站式方案，9月列39車／9據點為當時口徑\n商用：既有商用服務，不是已得特定晶圓廠新單\n貢獻／缺漏：未揭各園區客戶、擴增單量及新案收入\n\n2608-last-mile-green｜都會快遞及低碳運具\n用途／客戶：六都末端、跨境電商、一般消費者\n進度：分階段導入電動貨車／三輪車、接駁前進倉；4/15常溫貨運碳標籤765mgCO2e/kg-km\n商用：常溫認證及既有配送已商用，新增低碳車隊持續更替\n貢獻／缺漏：碳排值限常溫貨運口徑，非全公司零碳；未揭增量收入\n\n2608-warehouse-ems｜冷凍倉能源管理\n用途／客戶：冷凍倉自用節能、供應鏈低碳資訊\n進度：年報2025六座冷凍倉導入EMS監控分析\n商用：既有導入里程碑，未披露全倉完成率\n貢獻／缺漏：未揭各倉實際節電、收入或獲利貢獻",
+        "period": "2025年報修訂本／2026前三季重編合併；各案時點分列",
+        "sources": [
+          "2608-annual",
+          "2608-q3",
+          "2608-call",
+          "2608-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps",
+        "projects": [
+          {
+            "project_id": "2608-kerry-international-acquisition",
+            "name": "嘉里國際物流100%股權",
+            "type": "收購與既有服務延伸",
+            "uses_and_customers": "海空運、報關與國內倉配整合；未揭特定新客戶",
+            "status": "5/28股東會通過並簽約、8/1合併基準日、8/3交割；Q3確認26億元現金共同控制合併",
+            "commercial_timing": "收購完成；跨境服務持續商用，不代表所有綜效達成",
+            "revenue_contribution": "國際貨代部門前三季外部收入3231297仟元含重編，不等8月起新增或收購純增量",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-pingtung-service-station",
+            "name": "屏東新營業所與據點擴充",
+            "type": "既有業務擴建",
+            "uses_and_customers": "南台灣路線及低溫配送、雙北前進倉",
+            "status": "股東會營業報告規劃新建屏東所並拓新據點，預計2026投入",
+            "commercial_timing": "文件為預定，未取得驗收開幕公告，不稱已全數完成",
+            "revenue_contribution": "未揭新站獨立收入、費用及回收期",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-pharma-logistics-park",
+            "name": "醫藥物流園區",
+            "type": "既有專業倉配擴展",
+            "uses_and_customers": "醫藥倉配加工及用藥供應鏈；未揭具名新客戶",
+            "status": "股東會報告預計2026啟動自有醫藥園區布局",
+            "commercial_timing": "啟動布局目標，未揭土地／工程驗收及商用日",
+            "revenue_contribution": "未揭園區投資總額、產能及營收預估",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-smart-routing",
+            "name": "GIS與AI路順優化",
+            "type": "既有營運數位升級",
+            "uses_and_customers": "司機集配與派車，按客戶落點、交通、密度優化",
+            "status": "年報及股東會列導入圖資及AI演算、路順及資源配置",
+            "commercial_timing": "分階段推進，未揭所有路線全量上線日",
+            "revenue_contribution": "降低空車與里程為公司預期，未揭實際節省金額",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-digital-platform",
+            "name": "HT無紙化與WebEDI／APP",
+            "type": "既有系統改善",
+            "uses_and_customers": "司機交接、託運及客戶查件、服務",
+            "status": "2025里程碑稱路線司機HT全面數位無紙化；續推雲端、WebEDI、APP及AI語音",
+            "commercial_timing": "HT為已完成里程碑，其餘各功能逐步推進",
+            "revenue_contribution": "研發軟體及教育訓練預計2026約2000萬元；非已實現營收或節省",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-cold-chain-services",
+            "name": "多溫層倉儲與冷鏈",
+            "type": "既有服務擴充",
+            "uses_and_customers": "食品農產及低溫包裹；未揭專案客戶",
+            "status": "9月簡報列常恆溫23–25／15–25°C及冷藏4–7／冷凍-25至-15°C設施、ISO23412",
+            "commercial_timing": "既有服務商用，新增容量與完工日未揭",
+            "revenue_contribution": "未揭低溫獨立收入，不能把物流部門全視為冷鏈",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-hi-tech-bonded",
+            "name": "高科技保稅物流",
+            "type": "既有專業物流深耕",
+            "uses_and_customers": "科學園區電子供應鏈、保稅溫控及危險品倉配",
+            "status": "持續聚焦專業門檻及一站式方案，9月列39車／9據點為當時口徑",
+            "commercial_timing": "既有商用服務，不是已得特定晶圓廠新單",
+            "revenue_contribution": "未揭各園區客戶、擴增單量及新案收入",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-last-mile-green",
+            "name": "都會快遞及低碳運具",
+            "type": "既有通路與運具更新",
+            "uses_and_customers": "六都末端、跨境電商、一般消費者",
+            "status": "分階段導入電動貨車／三輪車、接駁前進倉；4/15常溫貨運碳標籤765mgCO2e/kg-km",
+            "commercial_timing": "常溫認證及既有配送已商用，新增低碳車隊持續更替",
+            "revenue_contribution": "碳排值限常溫貨運口徑，非全公司零碳；未揭增量收入",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          },
+          {
+            "project_id": "2608-warehouse-ems",
+            "name": "冷凍倉能源管理",
+            "type": "既有設備改善",
+            "uses_and_customers": "冷凍倉自用節能、供應鏈低碳資訊",
+            "status": "年報2025六座冷凍倉導入EMS監控分析",
+            "commercial_timing": "既有導入里程碑，未披露全倉完成率",
+            "revenue_contribution": "未揭各倉實際節電、收入或獲利貢獻",
+            "sources": [
+              "2608-annual",
+              "2608-call",
+              "2608-q3",
+              "2608-agm"
+            ],
+            "claim_type": "company_disclosure_with_explicit_gaps"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2608-annual",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_2608_20260528F11.pdf",
+          "title": "2025年報股東會後修訂本",
+          "published_at": "2026-07-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_2608_20260528F11.pdf",
+          "file_sha256": "993de731d2a14ca393a1f1fd95100797a8d77b6dfea7578c4f325a9ca9484157",
+          "read_scope": "PDF5–7文字；36–40、53–54原圖核對業務、用途、通路、設備與風險。55頁含雙頁展開，不宣稱全書逐字查核"
+        },
+        {
+          "source_id": "2608-q3",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_2608_AI1.pdf",
+          "title": "2026前三季合併財報",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2608_AI1.pdf",
+          "file_sha256": "f0f28574a9c31f2c7ebfb592296f0e2fa6ed404c33519ed9a30c895bf51ee7e4",
+          "read_scope": "PDF3–7、9–11原圖，15–18、41–46文字：核閱、主要表、共同控制合併、部門、訴訟"
+        },
+        {
+          "source_id": "2608-call",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "260820260909M001.pdf",
+          "title": "2026/9/9 H1法說簡報",
+          "published_at": "2026-09-09",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/260820260909M001.pdf",
+          "file_sha256": "8f97289d3434af88a29295a1652b6ad41028b796b247d8bee3c655cf11701e82",
+          "read_scope": "全19頁文字，獨立原始逐題QA未確認，未觀看影片"
+        },
+        {
+          "source_id": "2608-agm",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_2608_20260528F05.pdf",
+          "title": "2026/5/28股東會議事錄",
+          "published_at": "2026-05-28",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_2608_20260528F05.pdf",
+          "file_sha256": "63b83ba815312afc1850c0e0c981ca358fb74c4ef40d6a8361d67fd41663c7eb",
+          "read_scope": "PDF3–4原圖核收購決議、提問摘要及營業計畫，文字抽取亂碼故以原圖為準；不稱附件全讀"
+        }
+      ],
+      "research_completed_at": "2026-11-28T13:39:45.407471+08:00",
+      "research_completion": "completed_lookup_with_disclosed_gaps",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261128-2608-v1-transition",
+      "task_id": "daily-backfill-20261128-2608",
+      "origin_date": "2026-11-28",
+      "company_code": "2608",
+      "company_name": "嘉里大榮",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:5042be572ab80102495d738bf48fd34c67c0e85493b8106061751189fc607f75",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "方向是由國內路線貨運延伸專業倉配、醫藥、高科技及國際貨代，以資訊整合提高服務附加價值；收購已完成與協同獲利改善分開驗證。工資、人力不足、電價、燃料、固定設備與外貿景氣影響需求及成本，不能由有物流網路推論不受景氣影響。[annual、call]\n歷史重大風險：年報載2019觀音物流中心工程火災，公司向承包商等求償約429247368元，仍訴訟中，不是已收款；另2025年連送豬肉行政裁罰300萬元公司提起訴願及行政訴訟，非本日新事件。最新Q3另揭嘉里醫藥與疾管署倉庫履約爭議：公司請求應收倉儲配送等62473仟元及遲延利息，疾管署反訴620142仟元，結果尚無法可靠估計。反訴金額不等已判賠、已付現或可以與公司請求簡單相抵。既有認證不表示無履約風險。[annual PDF54、q3 PDF41]\n查找與缺漏：9/9法說全19頁已讀；官方2026各月索引未見更晚已開場，官方公司入口為動態HTML，本輪未確認獨立本場原始文字QA，未觀看影片。5/28議事錄PDF3確認有股東問收購資金來源、股權結構、權責及客戶服務；僅記載主席及人員答覆、詳細影音為準，不能說沒有股東問題或自行補出未記載的回答。PDF4營業報告補屏東所、醫藥園區與數位化計畫。以上查找完成並披露未揭資料，非宣稱原始影音已讀。\n本次為backfill，收購8月交割與9月法說不是11/28新事件，不把普通通知或整體宣傳列重大訊息，不刷新整家公司reviewed_at。數字計算與網站財務表仍由網站處理；未取得各新品／據點具名客戶、獨立營收及量化預測，維持未揭露。",
+        "period": "2025年報修訂本／2026前三季重編合併；各案時點分列",
+        "sources": [
+          "2608-annual",
+          "2608-q3",
+          "2608-call",
+          "2608-agm"
+        ],
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "2608-annual",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2025_2608_20260528F11.pdf",
+          "title": "2025年報股東會後修訂本",
+          "published_at": "2026-07-29",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_2608_20260528F11.pdf",
+          "file_sha256": "993de731d2a14ca393a1f1fd95100797a8d77b6dfea7578c4f325a9ca9484157",
+          "read_scope": "PDF5–7文字；36–40、53–54原圖核對業務、用途、通路、設備與風險。55頁含雙頁展開，不宣稱全書逐字查核"
+        },
+        {
+          "source_id": "2608-q3",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_2608_AI1.pdf",
+          "title": "2026前三季合併財報",
+          "published_at": "2026-11-12",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2608_AI1.pdf",
+          "file_sha256": "f0f28574a9c31f2c7ebfb592296f0e2fa6ed404c33519ed9a30c895bf51ee7e4",
+          "read_scope": "PDF3–7、9–11原圖，15–18、41–46文字：核閱、主要表、共同控制合併、部門、訴訟"
+        },
+        {
+          "source_id": "2608-call",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "260820260909M001.pdf",
+          "title": "2026/9/9 H1法說簡報",
+          "published_at": "2026-09-09",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/260820260909M001.pdf",
+          "file_sha256": "8f97289d3434af88a29295a1652b6ad41028b796b247d8bee3c655cf11701e82",
+          "read_scope": "全19頁文字，獨立原始逐題QA未確認，未觀看影片"
+        },
+        {
+          "source_id": "2608-agm",
+          "publisher": "嘉里大榮／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "2026_2608_20260528F05.pdf",
+          "title": "2026/5/28股東會議事錄",
+          "published_at": "2026-05-28",
+          "accessed_at": "2026-11-28",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_2608_20260528F05.pdf",
+          "file_sha256": "63b83ba815312afc1850c0e0c981ca358fb74c4ef40d6a8361d67fd41663c7eb",
+          "read_scope": "PDF3–4原圖核收購決議、提問摘要及營業計畫，文字抽取亂碼故以原圖為準；不稱附件全讀"
+        }
+      ],
+      "research_completed_at": "2026-11-28T13:39:45.407471+08:00",
+      "research_completion": "completed_lookup_with_disclosed_gaps",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:5042be572ab80102495d738bf48fd34c67c0e85493b8106061751189fc607f75",
+  "adopted_record_sha256": "sha256:de07c9ecd45acddcd729ced7bbf7999d6efe04e8b3b0fe90e9f151b0e503db62",
+  "source_evidence_verification": {
+    "2608-annual": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2025_2608_20260528F11.pdf",
+      "sha256": "sha256:993de731d2a14ca393a1f1fd95100797a8d77b6dfea7578c4f325a9ca9484157",
+      "expected_hash_matched": true
+    },
+    "2608-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/202603_2608_AI1.pdf",
+      "sha256": "sha256:f0f28574a9c31f2c7ebfb592296f0e2fa6ed404c33519ed9a30c895bf51ee7e4",
+      "expected_hash_matched": true
+    },
+    "2608-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源���存/2026-11-28-官方監看/260820260909M001.pdf",
+      "sha256": "sha256:8f97289d3434af88a29295a1652b6ad41028b796b247d8bee3c655cf11701e82",
+      "expected_hash_matched": true
+    },
+    "2608-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-28-官方監看/2026_2608_20260528F05.pdf",
+      "sha256": "sha256:63b83ba815312afc1850c0e0c981ca358fb74c4ef40d6a8361d67fd41663c7eb",
+      "expected_hash_matched": true
+    }
+  },
+  "adoption_rules": {
+    "company_reviewed_at_preserved_null": true,
+    "project_ids": [
+      "2608-kerry-international-acquisition",
+      "2608-pingtung-service-station",
+      "2608-pharma-logistics-park",
+      "2608-smart-routing",
+      "2608-digital-platform",
+      "2608-cold-chain-services",
+      "2608-hi-tech-bonded",
+      "2608-last-mile-green",
+      "2608-warehouse-ems"
+    ],
+    "financial_tables_not_modified": true,
+    "historical_meeting_not_added_to_recent": true,
+    "origin_date": "2026-11-28",
+    "only_one_company_count_for_delivery": true,
+    "source_checked_through": "2026-11-28",
+    "no_claim_1130_monitoring_done": true,
+    "cutoff_not_advanced": true
+  }
+}
