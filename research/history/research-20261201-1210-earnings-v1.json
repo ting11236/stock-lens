@@ -1,0 +1,109 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261201-1210-earnings-v1",
+    "ready": true,
+    "created_at": "2026-12-01T13:35:51.897057+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:e6e31f06f898e74200781a9767eef95747651100148e8d5e289f170488cbc1c4",
+    "work_type": "backfill",
+    "whole_company_count": 0,
+    "scope": "partial_company_earnings_only",
+    "validation": {
+      "official_sources_read": true,
+      "segment_chart_visual_verified": true,
+      "quarter_vs_ytd_separated": true,
+      "internal_revenue_elimination_preserved": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261201-1210-earnings-v1-earnings",
+      "task_id": "daily-backfill-20261130-1210",
+      "origin_date": "2026-11-30",
+      "company_code": "1210",
+      "company_name": "大成",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:6b63261a9e7dccf03c474c8e2ad7bd995ea9df0250c9e7df6413453d67c9f7df",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "本次僅補獲利來源與部門口徑，並非完整公司研究。大成分農糧、肉品、食品、餐飲商場、東南亞與東亞六應報導部門；農糧含飼料麵粉發酵豆粉及豬蛋垂直整合，肉品含台灣白肉雞土雞，食品為加工食品，東南亞含水產商品，東亞為香港上市主體，不能把六分類當全部台灣單一產品。[q3部門資訊]\n11/26簡報2026Q3為7–9月單季、金額百萬元：營收29253（去年24677）、毛利4062（3664）、營業利益1225（1081）、稅前1415（1285）、淨利1100（983）、歸母913（781）、EPS1.09（0.93）。營收與歸母增加但毛利率13.89%低於14.85%，營益率4.19%低於4.38%；不能將成長直接描述為毛利率改善。\n單季各部門稅前損益：農糧839百萬元（880）、肉品237（158）、食品-23（-39）、餐飲26（41）、東南亞70（69）、東亞126（148）、其他81（67），圖表標籤已以原圖核對。食品虧損縮小仍虧，肉品改善不代表所有部門同步；部門稅前利益不是最終歸母淨利。[call PDF5–6]\n原財報單季外部收入仟元：農糧14945341、肉品3653159、食品1297143、餐飲940046、東南亞819682、東亞7362012、其他235248，合計29252631；內部收入需沖銷3632912。部門稅前839040、237004、-23142、26448、70161、126116、81003，另調整銷除58785，才調節至合計1415415，不能忽略調整或把內部收入重複相加。\n前三季累計則為不同期間：外部收入83119311仟元（去年75015426）、部門稅前調節後3520958（3551214）。其中農糧2463562、肉品496809、食品4460、餐飲84069、東南亞193399、東亞207268、其他-40598、調整111989。前三季食品小幅獲利並不能抵銷單季虧損的揭露；前三季集團稅前也不能用單季增加代稱累計增加。[q3印刷62–63]\n公司簡報將原物料成本及國內豬雞供給列重要事項，行情圖為公司會議時點整理，未另查USDA原件，不將其文字當獨立驗證的即時報價，也不推算確切成本轉嫁或未來毛利。數字取得與計算由網站負責，本次不改財務數字表。11/30後公告監看仍獨立待辦，不聲稱所有變動已掌握。",
+        "period": "2026Q3單季及前三季部門口徑分列",
+        "sources": [
+          "1210-call",
+          "1210-q3"
+        ],
+        "scope": "partial_company_earnings_only"
+      },
+      "sources": [
+        {
+          "source_id": "1210-call",
+          "title": "大成2026/11/26法說簡報",
+          "publisher": "大成／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "document_filename": "121020261126M001.pdf",
+          "published_at": "2026-11-26",
+          "accessed_at": "2026-12-01",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-30-官方監看/121020261126M001.pdf",
+          "file_sha256": "397a51ea24cc2137ae46a4f2cb356770e378d4ad84d7146e67eea96c0cd0ef18",
+          "read_scope": "全13頁文字；6部門損益原圖，末頁Q&A為標題非逐題答覆，未看影音"
+        },
+        {
+          "source_id": "1210-q3",
+          "title": "大成2026前三季合併財報",
+          "publisher": "大成／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "document_filename": "202603_1210_AI1.pdf",
+          "published_at": "2026-11-13",
+          "accessed_at": "2026-12-01",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-30-官方監看/202603_1210_AI1.pdf",
+          "file_sha256": "09806f4d2005d4cf5cae8f1870ab3de7908c1359c28bfc0b6d5ec6a67d207dad",
+          "read_scope": "PDF64–65／印刷62–63營運部門及調節，未宣稱全65頁查核"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/大成最新完整基線_20261130_截止213359.json",
+      "research_completed_at": "2026-12-01T13:35:51.897057+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "limitations": [
+        "其他三章未完成、完整核閱意見與風險附註仍待查。",
+        "不將此部分交付標示整家公司完成。"
+      ]
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:6b63261a9e7dccf03c474c8e2ad7bd995ea9df0250c9e7df6413453d67c9f7df",
+  "adopted_record_sha256": "sha256:6d89dc09c1dbbe4a43ce36ae9e00d151ede56a0ed38562f6ccb503340ce333e4",
+  "source_evidence_verification": {
+    "1210-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-30-官方監看/121020261126M001.pdf",
+      "sha256": "sha256:397a51ea24cc2137ae46a4f2cb356770e378d4ad84d7146e67eea96c0cd0ef18",
+      "expected_hash_matched": true
+    },
+    "1210-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-11-30-官方監看/202603_1210_AI1.pdf",
+      "sha256": "sha256:09806f4d2005d4cf5cae8f1870ab3de7908c1359c28bfc0b6d5ec6a67d207dad",
+      "expected_hash_matched": true
+    }
+  },
+  "adoption_rules": {
+    "whole_company_count": 0,
+    "company_reviewed_at_preserved_null": true,
+    "only_earnings_section_added": true,
+    "other_three_sections_not_marked_complete": true,
+    "whole_lookup_completion_not_set": true,
+    "meeting_summary_not_marked_complete": true,
+    "no_recent_event_or_meeting_listing": true,
+    "financial_tables_not_modified": true,
+    "carryover_task_still_pending": true,
+    "cutoff_not_advanced": true
+  }
+}

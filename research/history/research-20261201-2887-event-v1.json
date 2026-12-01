@@ -1,0 +1,320 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261201-2887-event-v1",
+    "ready": true,
+    "created_at": "2026-12-01T13:38:01.559959+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:e7cd54f84fb816bcfd181f6f596760fedfee4b683361cdd63bad1f1ef98a1c2b",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "company_event_count": 1,
+    "validation": {
+      "official_body_read": true,
+      "baseline_verified": true,
+      "no_unconfirmed_leak_scope_or_loss": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261201-2887-event-v1-transition",
+      "task_id": "change-2887.TW|2026-11-30|214439|5",
+      "project_id": "2887-skl-cyber-20261130",
+      "company_code": "2887",
+      "company_name": "台新新光金",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:c0c8d990c1203d72324d1f583b11a78897046ede770de37633ca37894e10c290",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "11/30台新新光金代子公司新光人壽公告：電子保單下載系統遭未經授權存取，公司已啟動防禦、資安鑑識、通報主管機關，並主動通知受影響客戶、提供服務專線及反詐騙宣導。這是具體系統事件，與一般資安政策宣傳不同，需列風險內容。\n公司公告稱截至當時財務或業務無重大影響，理賠金額欄為不適用；未揭受影響人數、資料種類、是否外流及範圍、損失估計或鑑識結論。因此不能稱全部保單資料外洩、沒有個資影響、已完全排除事件，亦不將不適用改成確認理賠0元。影響主體為新光人壽電子保單系統，不擴張稱金控所有子公司系統均遭侵入。\n後續追蹤官方鑑識、客戶通知範圍、主管機關處置與必要修復成本；目前公告未揭可量化損失，不計算或推估金控獲利損失。本次僅更新11/30事件風險，非金控整體業務或合併整合完成查核，不刷新整家公司reviewed_at。",
+        "period": "2026-11-30資安事件公告時點",
+        "scope": "material_event_only",
+        "sources": [
+          "2887-skl-cyber-20261130"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2887-skl-cyber-20261130",
+          "title": "台新新光金代新光人壽公告資通安全事件",
+          "publisher": "台新新光金／公開資訊觀測站",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "published_at": "2026-11-30",
+          "accessed_at": "2026-12-01",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-01-官方監看/區間公告及正文.json",
+          "file_sha256": "af82a0c042ad7d6dc1fba79479502f138f11149226761af7ea389d62194f5743",
+          "json_pointer": "/events/0",
+          "event_key": "2887.TW|2026-11-30|214439|5",
+          "read_scope": "完整七項官方公告正文"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件更新完整基線_20261201_2887.json",
+      "research_completed_at": "2026-12-01T13:38:01.559959+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "2887.TW|2026-11-30|214439|5"
+    }
+  ],
+  "before_official_record": null,
+  "before_overview": {
+    "name": "台新新光金",
+    "source_reviewed_at": "2026-10-03",
+    "imported_at": "2026-10-04",
+    "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+    "source_sheet": "臺灣50業務",
+    "source_row": 21,
+    "business": "銀行、人壽、證券及投信等",
+    "direction": "台新與新光合併後子公司整合與交叉銷售",
+    "profit_mechanism": "銀行利差／手續費及保險服務與投資收益；同比受併表範圍影響",
+    "status": "業務概述已整理；分部獲利未逐項量化",
+    "screening": "合併範圍",
+    "urls": [
+      "https://www.tsholdings.com.tw/tsh/relations/calendar/",
+      "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+    ],
+    "financial": {
+      "basis": "金控淨收益",
+      "fy2024": 866.0825,
+      "fy2025": 1505.72704,
+      "q32025": 449.09658,
+      "q42025": 609.24851,
+      "q12026": 478.67456,
+      "q22026": 497.7639,
+      "ttm": 2034.7835499999999,
+      "h1_operating_profit": null,
+      "h1_nonoperating": null,
+      "h1_pretax": 514.63512,
+      "h1_parent_profit": 437.96668999999997,
+      "h1_operating_margin": null,
+      "h1_nonoperating_share": "",
+      "fy2025_parent_profit": 373.26812,
+      "q22026_parent_profit": 227.56159,
+      "screening": "未觸發本次篩選",
+      "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+      "h1_revenue": 976.43846,
+      "cumulative": {
+        "2024-Q4": {
+          "basis": "金控淨收益",
+          "revenue": 866.0825,
+          "net_income": 200.64396,
+          "eps": 1.39,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q2": {
+          "basis": "金控淨收益",
+          "revenue": 447.38195,
+          "net_income": 102.23212,
+          "eps": 0.7100000000000001,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q3": {
+          "basis": "金控淨收益",
+          "revenue": 896.47853,
+          "net_income": 226.10779,
+          "eps": 1.3,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q4": {
+          "basis": "金控淨收益",
+          "revenue": 1505.72704,
+          "net_income": 373.26812,
+          "eps": 1.91,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2026-Q1": {
+          "basis": "金控淨收益",
+          "revenue": 478.67456,
+          "net_income": 210.4051,
+          "eps": 0.8200000000000001,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2026-Q2": {
+          "basis": "金控淨收益",
+          "revenue": 976.43846,
+          "net_income": 437.96668999999997,
+          "eps": 1.69,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2020-Q4": {
+          "eps": 1.17,
+          "basis": "金控淨收益",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2021-Q4": {
+          "eps": 1.63,
+          "basis": "金控淨收益",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2022-Q4": {
+          "eps": 1.09,
+          "basis": "金控淨收益",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2023-Q4": {
+          "eps": 1.01,
+          "basis": "金控淨收益",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        }
+      },
+      "rolling": {
+        "period": "2026-Q2",
+        "start_period": "2025-Q3",
+        "basis": "金控淨收益",
+        "quarters": [
+          {
+            "period": "2025-Q3",
+            "revenue": 449.09657999999996,
+            "eps": 0.59,
+            "net_income": 123.87567
+          },
+          {
+            "period": "2025-Q4",
+            "revenue": 609.24851,
+            "eps": 0.6099999999999999,
+            "net_income": 147.16033000000002
+          },
+          {
+            "period": "2026-Q1",
+            "revenue": 478.67456,
+            "eps": 0.8200000000000001,
+            "net_income": 210.4051
+          },
+          {
+            "period": "2026-Q2",
+            "revenue": 497.7639,
+            "eps": 0.8699999999999999,
+            "net_income": 227.56158999999997
+          }
+        ],
+        "ttms": 2034.78355,
+        "ttm_eps": 2.8899999999999997,
+        "ttm_parent_profit": 709.0026899999999,
+        "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+      }
+    },
+    "summary": "最近 12 個月（2025-Q3 至 2026-Q2）金控淨收益 2,034.78 億元；每股盈餘 2.89 元；歸母淨利 709.00 億元。營收未扣成本與費用，不等於獲利。獲利機制：銀行利差／手續費及保險服務與投資收益；同比受併表範圍影響。",
+    "events": [
+      {
+        "period": "2025-07-24",
+        "type": "合併範圍",
+        "status": "已核對公司公告",
+        "text": "台新／新光合併基準日；2024、2025、2026合併範圍不同，同比不能全當自然成長。",
+        "urls": [
+          "https://www.tsholdings.com.tw/tsh/relations/calendar/"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      }
+    ],
+    "outlooks": [
+      {
+        "type": "待補查／無可用金額",
+        "period": "未確認",
+        "scope": "整體營收",
+        "unit": null,
+        "low": null,
+        "high": null,
+        "published_at": null,
+        "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+        "urls": [
+          "https://www.tsholdings.com.tw/tsh/relations/calendar/"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      }
+    ],
+    "balance_sheet": {
+      "statements": [
+        {
+          "symbol": "2887",
+          "name": "台新新光金",
+          "date": "2026-06-30",
+          "type": "fh",
+          "basis": "合併",
+          "assets": 93947.99713,
+          "liabilities": 86811.89385000001,
+          "equity": 7136.103279999999,
+          "parent_equity": 7131.621289999999,
+          "cash": 1118.72012,
+          "current_assets": null,
+          "current_liabilities": null,
+          "listed_borrowings": null,
+          "listed_leases": 94.49113,
+          "operating_cashflow": 235.56378,
+          "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884",
+          "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884",
+          "reviewed_at": "2026-10-04",
+          "unit": "億元",
+          "cashflow_period": "2026 上半年累計"
+        },
+        {
+          "symbol": "2887",
+          "name": "台新新光金",
+          "date": "2025-12-31",
+          "type": "fh",
+          "basis": "合併",
+          "assets": 87754.92192000001,
+          "liabilities": 82913.88412,
+          "equity": 4841.0378,
+          "parent_equity": 4836.38224,
+          "cash": 758.73586,
+          "current_assets": null,
+          "current_liabilities": null,
+          "listed_borrowings": null,
+          "listed_leases": 95.40928000000001,
+          "operating_cashflow": null,
+          "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884",
+          "cashflow_source_url": null,
+          "reviewed_at": "2026-10-04",
+          "unit": "億元",
+          "cashflow_period": null
+        }
+      ],
+      "note": "金融／異業報表。流動比率及現金覆蓋比不套用一般業判讀。資本適足率已補銀行、金控及華票；保險與證券監理指標未補齊。",
+      "basis": "合併",
+      "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884\nhttps://mopsfin.twse.com.tw/compare/adequacy?compareItem=FinancialHoldingCapitalAdequacy&ys=20262&qnumber=2&quarter=true&finCompanyId=2880&finCompanyId=2881&finCompanyId=2882&finCompanyId=2883&finCompanyId=2884&finCompanyId=2885&finCompanyId=2886&finCompanyId=2887&finCompanyId=2889&finCompanyId=2890&finCompanyId=2891&finCompanyId=2892&finCompanyId=5880",
+      "regulatory": {
+        "capital_adequacy": 1.18770004,
+        "npl_ratio": null,
+        "coverage_ratio": null,
+        "capital_type": "金控集團"
+      }
+    }
+  },
+  "adopted_record_sha256": "sha256:97ae0e07271fda3cef19a521913f42f0a691cb891cac606406b1f0cb34a59bc2",
+  "source_evidence_verification": {
+    "2887-skl-cyber-20261130": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-01-官方監看/區間公告及正文.json",
+      "sha256": "sha256:af82a0c042ad7d6dc1fba79479502f138f11149226761af7ea389d62194f5743",
+      "hash_and_event_key_matched": true
+    }
+  },
+  "adoption_rules": {
+    "company_reviewed_at_preserved_null": true,
+    "whole_company_quota": 0,
+    "event_date_preserved": "2026-11-30",
+    "financial_tables_not_modified": true,
+    "unconfirmed_leak_scope_and_loss_not_filled_zero": true,
+    "cutoff_not_advanced": true
+  }
+}
