@@ -6631,6 +6631,7 @@
   },
   "errors": [
     "2026-11 法說會：URLError",
+    "2026-12 法說會：URLError",
     "2027-02 法說會：URLError"
   ],
   "events": [
@@ -38330,9 +38331,8 @@
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
     },
     {
-      "checked_at": "2026-12-01",
       "name": "2026-12 法說會",
-      "status": "ok",
+      "status": "failed",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
@@ -72690,5 +72690,5 @@
       "time": "14:30"
     }
   ],
-  "updated_at": "2026-12-01T13:44:31+08:00"
+  "updated_at": "2026-12-01T21:51:00+08:00"
 }
