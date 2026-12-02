@@ -1,9 +1,6 @@
 {
   "basis": "各標的當日收盤價×融資張數×1000，除以同日市場融資金額；缺價時為下限，含ETF。",
-  "errors": [
-    "2026-12-02 twse ValueError",
-    "2026-12-02 tpex ValueError"
-  ],
+  "errors": [],
   "history": [
     {
       "combined": {
@@ -5411,9 +5408,80 @@
         "ratio": 172.89274146410852,
         "total_lots": 8706209.0
       }
+    },
+    {
+      "combined": {
+        "collateral_twd": 945655729760.0,
+        "covered_lots": 10501372.0,
+        "financed_symbols": 2072,
+        "financing_twd": 565425395000.0,
+        "lot_coverage_pct": 99.96397007679181,
+        "lower_bound": true,
+        "missing_symbols": [
+          "上市:0053",
+          "上市:4581",
+          "上櫃:4413",
+          "上櫃:4420",
+          "上櫃:4728",
+          "上櫃:5520",
+          "上櫃:6210",
+          "上櫃:6212",
+          "上櫃:6649",
+          "上櫃:6728",
+          "上櫃:7753",
+          "上櫃:8423",
+          "上櫃:8424"
+        ],
+        "ratio": 167.2467735128876,
+        "total_lots": 10505157.0
+      },
+      "date": "2026-12-02",
+      "sources": {
+        "tpex_margin": "https://www.tpex.org.tw/www/zh-tw/margin/balance?date=2026/12/02&response=json",
+        "tpex_prices": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/02&response=json",
+        "twse_margin": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&date=20261202&selectType=ALL",
+        "twse_prices": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261202&type=ALLBUT0999"
+      },
+      "tpex": {
+        "collateral_twd": 213933981680.0,
+        "covered_lots": 1875061.0,
+        "financed_symbols": 824,
+        "financing_twd": 131245793000.0,
+        "lot_coverage_pct": 99.80253048402386,
+        "lower_bound": true,
+        "missing_symbols": [
+          "4413",
+          "4420",
+          "4728",
+          "5520",
+          "6210",
+          "6212",
+          "6649",
+          "6728",
+          "7753",
+          "8423",
+          "8424"
+        ],
+        "ratio": 163.00254415011992,
+        "total_lots": 1878771.0
+      },
+      "twse": {
+        "collateral_twd": 731721748080.0,
+        "covered_lots": 8626311.0,
+        "financed_symbols": 1248,
+        "financing_twd": 434179602000.0,
+        "lot_coverage_pct": 99.99913057449551,
+        "lower_bound": true,
+        "missing_symbols": [
+          "0053",
+          "4581"
+        ],
+        "ratio": 168.52973854815042,
+        "total_lots": 8626386.0
+      }
     }
   ],
   "method_version": "same-day-collateral-v1",
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:07:25+08:00"
+  "updated_at": "2026-12-02T21:35:04+08:00"
 }
