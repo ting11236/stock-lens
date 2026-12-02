@@ -1,0 +1,1481 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261202-2002-v1",
+    "ready": true,
+    "created_at": "2026-12-02T21:34:54.093300+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:48c02bfd25fda18a1e07ea373354d7788df09a3241e618c7fe960ae9e1d283db",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "fixed_project_count": 50,
+    "validation": {
+      "official_sources_read": true,
+      "baseline_compared": true,
+      "table_images_checked": true,
+      "historical_backfill_not_recent_event": true,
+      "unknown_and_conflicting_dates_preserved": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261202-2002-v1-business",
+      "task_id": "daily-backfill-20261202-min1",
+      "project_id": "2002-company-research",
+      "company_code": "2002",
+      "company_name": "中鋼",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:99174e5a56998c31c269e3b0330083c348bb3a0df249b060750392cf274176a8",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:bae567e4338356132d262ccf10c443419f8d9b7e51e47dca69ea526acab13882",
+      "expected_overview_version": "sha256:f5894a158b05c70d6a2a49f6be0413686d54095cabd1fc4e2088967d6d2c2309",
+      "old_content": {
+        "text": "核心業務是鋼鐵產品，集團另有非鐵材料、營建及貿易等收入；應分開觀察鋼材銷量、單位毛利及業外收入。",
+        "period": "2026 年 1–8 月",
+        "sources": [
+          "fin"
+        ]
+      },
+      "new_content": {
+        "text": "中鋼為高爐煉鐵、轉爐煉鋼至軋延/鍍面的一貫鋼廠，集團鋼鐵部門含中龍、中鴻、馬來西亞、越南CSVC與印度CSCI；非鋼鐵含工程、煤化工/碳材、爐石資源、物流貿易、投資與綠能，不把所有子公司營收都當鋼材。煤鐵礦主要進口，鋼胚/熱軋供單軋、裁剪及下游加工，與電爐廢鋼製程的成本敏感度不同。\n鋼板用於船橋鋼構、容器風電；棒線用於扣件、工具及汽機車零件；熱軋用於鋼管車件及冷軋鍍面基材；冷軋鍍鋅用於車體、家電及伺服器機殼；電磁鋼用於馬達及變壓器。這是材料供應，不等於自製伺服器或取得AI客戶訂單。年報個體及合併均無占銷貨10%以上客戶；大供應商匿名A公司，不以推測補名。\n2025合併商品收入87.95%、工程勞務及其他12.05%，與鋼鐵/非鋼鐵報導部門分類不同。9/23法說H1中鋼單體銷量374萬噸、中鋼加中龍高爐524萬噸，不混為全集團口徑。精緻鋼品H1銷39萬噸、量占11.5%、營收占17.5%、毛利逾九成為公司分類，非合併毛利率。\n相似同業（研究比較選擇）：2014中鴻同屬集團、熱冷軋重疊且產線支援，適合鋼捲需求比較但非獨立景氣樣本；2015豐興為年報列電爐業者，適合比較廢鋼長條建材鏈，製程/產品與中鋼不同；2006東和鋼鐵官方H型鋼產品用於廠房橋梁，可比較結構鋼需求，不能用其型鋼毛利直接代表中鋼鋼捲。",
+        "period": "2025全年；2026H1、Q3、十月自結；截至12/2查找之各項目進度",
+        "sources": [
+          "2002-annual",
+          "2002-q3",
+          "2002-call",
+          "2002-agm",
+          "2002-board",
+          "2002-fin",
+          "2002-qa",
+          "2002-dragon",
+          "2002-peer2006"
+        ],
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "limitations": [
+          "各案實際商用/驗收及客戶獲利未揭者按項目保留，不以過期預定日冒稱完成",
+          "中龍沿革與年報工程階段日期不一致，未確定相同範圍前保留衝突",
+          "9/23法說獨立官方文字QA未找到、影片未看；官網FAQ不是法說問答",
+          "只實讀所列年報/財報範圍，不聲稱233頁年報與100頁財報全讀",
+          "未核對完整近三年逐季數字，網站負責原數與計算",
+          "全市場監看仍有歷史缺口，完成本公司查找不前移全球截止"
+        ],
+        "reviewed_at": "2026-12-02",
+        "peers": [
+          {
+            "company_code": "2014",
+            "reason": "中鴻集團內熱冷軋比較，非獨立樣本"
+          },
+          {
+            "company_code": "2015",
+            "reason": "豐興電爐長條鋼，原料及產品差異需調整"
+          },
+          {
+            "company_code": "2006",
+            "reason": "東和型鋼結構需求比較，非鋼捲直接同質"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2002-annual",
+          "title": "2025中鋼年報",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/stock115_03.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-annual.pdf",
+          "file_sha256": "185c4c86f808ed4ba2a369738fa15c34d49a02819efb89716ebec783e83e24a8",
+          "read_scope": "PDF156–171、200–209、216–222相關業務、研發、資本支出及風險；206頁原圖核對，非233頁逐頁全文"
+        },
+        {
+          "source_id": "2002-q3",
+          "title": "2026Q3合併財報暨核閱報告",
+          "url": "https://www.csc.com.tw/csc/ss/fin/pdf/fin_report115_Q3.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-Q3.pdf",
+          "file_sha256": "e2ee9825c6fdcd0b5306fd950007dc6cdc407ab42bc0fdad0c231c61900d7e80",
+          "read_scope": "PDF2–11、73–74、77–78；第3頁核閱報告原圖核讀，77頁分部表圖另驗；非100頁全文"
+        },
+        {
+          "source_id": "2002-call",
+          "title": "2026/9/23法說",
+          "url": "https://www.csc.com.tw/csc/ss/pst/pdf/2026Sep23.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-09-23",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-官方監看/2002-company-latest-call.pdf",
+          "file_sha256": "f801da2a4a8fa92512c1d4265c2a6a35c70164bcae909fea45837665a94883e4",
+          "read_scope": "35頁全文，21、34頁表格原圖已核；未看影片；檔名0922非開會日"
+        },
+        {
+          "source_id": "2002-agm",
+          "title": "2026/5/22股東常會議事錄",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-06-08",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-agm.pdf",
+          "file_sha256": "1da22a8859d34539d2c959d649b565b4903cb4d42b7cf6d60b7cb2e7477a537b",
+          "read_scope": "PDF1–3問答及承認案，1頁原圖核讀；4–12頁附件以縮圖辨識，未將75頁附件全算核讀"
+        },
+        {
+          "source_id": "2002-board",
+          "title": "董事會新聞稿",
+          "url": "https://www.csc.com.tw/csc/cg/boa.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/board.html",
+          "file_sha256": "dab664af2416a41fb47c675e0eb66d1056d2a2d7c54e11076473ca32c4541b45",
+          "read_scope": "2025/11/12至2026/11/6已公開投資案條目全文，已排除HTML註解舊稿重複"
+        },
+        {
+          "source_id": "2002-fin",
+          "title": "2026十月自結合併損益",
+          "url": "https://www.csc.com.tw/csc/ss/fin/fin.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/fin.html",
+          "file_sha256": "40390dae3a03e4aaec5c50bc7666ae253e9f8bc5334ce76d696a7a43b38b1254",
+          "read_scope": "2026/10月單月/前十月自結、損益原因及產品營收；非查核年度數"
+        },
+        {
+          "source_id": "2002-qa",
+          "title": "股東常見問答",
+          "url": "https://www.csc.com.tw/csc/ss/qa/sqa_index.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/qa.html",
+          "file_sha256": "1faa1a4196a5285f039cc7a5b0cec7039c2635d667884c5364a79804cde98d37",
+          "read_scope": "股務/主要股東/2026Q3財務/外銷條目全文；不是9/23法說獨立原始Q&A"
+        },
+        {
+          "source_id": "2002-dragon",
+          "title": "中龍公司沿革",
+          "url": "https://www.dragonsteel.com.tw/abo/abo_his2.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/dragon.html",
+          "file_sha256": "bb013b6944444c3aa1afa4e2fcd5cb58205ec585533c511185cc39333e1106e8",
+          "read_scope": "2024/2025工程紀錄；與年報2026計畫日期差異保留，不強行認為同一案"
+        },
+        {
+          "source_id": "2002-peer2006",
+          "title": "東和鋼鐵產品用途",
+          "url": "https://www.tunghosteel.com/product/detail/-1",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/peer2006.html",
+          "file_sha256": "4a0f82bb1a52017078e18f97b0002ea227e804f2eaf607a1c886b228d34bd799",
+          "read_scope": "H型鋼及型鋼用於廠房橋梁等官方產品定位；僅供同業選擇理由"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2002最新完整基線_20261202_截止132605.json",
+      "research_completed_at": "2026-12-02T21:34:54.093300+08:00",
+      "whole_company_count": 1,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261202-2002-v1-earnings",
+      "task_id": "daily-backfill-20261202-min1",
+      "project_id": "2002-company-research",
+      "company_code": "2002",
+      "company_name": "中鋼",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:99174e5a56998c31c269e3b0330083c348bb3a0df249b060750392cf274176a8",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:b894bd736eb04c08fd444839fcdd81b46a3cbe6e1488a6d46ae6b324d00bb40a",
+      "expected_overview_version": "sha256:f5894a158b05c70d6a2a49f6be0413686d54095cabd1fc4e2088967d6d2c2309",
+      "old_content": {
+        "text": "2026 年 1–8 月自結營業利益約 40.8 億元，2025 同期為虧損約 33.5 億元；公司歸因鋼品銷量增加。八月單月另受單位毛利改善帶動，股利收入則較前月減少。",
+        "period": "2025／2026 年同期自結資料",
+        "sources": [
+          "fin"
+        ]
+      },
+      "new_content": {
+        "text": "獲利機制主要為鋼材售價減煤礦鐵礦、能源、製造及折舊成本的利差，另有非鋼鐵工程、工業材料、綠電及礦業股利等。2025年報稱鋼品量減、售價降幅大於成本降幅造成毛利和營益轉差；合併業外另受礦業股利減少影響，個體則受子公司及關聯企業損益不利，兩種口徑不能互換。\n9/23法說對Q1稱原料成本增幅大於鋼價、Q2鋼價提升利差及銷量改善；這是當時半年分析。最新11/6通過Q3財報：前九月營收256671858仟元、營業利益4546863仟元、歸母淨利743726仟元、EPS0.05元；Q3單季歸母1121018仟元/EPS0.07元，並非把累計當單季。鋼鐵部門前九月仍營業虧損4004131仟元，非鋼鐵部門利益9399794仟元，沖銷後集團營益4546863仟元，不能稱鋼鐵部門已全面轉盈。外部收入鋼鐵189753478仟元、非鋼鐵66918380仟元，部門間收入應消除。\n前九月營業現金流17978024仟元，較去年41200784仟元低；當期存貨增加吸收現金8840773仟元，去年則存貨減少釋出現金16218263仟元。獲利改善不等於現金流同步成長。期末表列現金24638814仟元與現流表24413219仟元差額為銀行透支225595仟元，非數據錯誤。財報為核閱非年度查核，第3頁結論未列保留事項，不套用其他公司保留核閱說法。\n官網最新自結固定2026/10：單月營收32039940仟元、營業利益601819仟元；前十月營益5148682仟元、稅前4913589仟元。公司稱月增因鋼鐵銷量與單位毛利改善，礦業股利減少使業外不利；累計改善主因銷量，業外同期無重大差異。自結、Q3核閱與2025查核期間分開，不以月數推算未公布EPS。數字取得、季度銜接及計算仍由網站負責。",
+        "period": "2025全年；2026H1、Q3、十月自結；截至12/2查找之各項目進度",
+        "sources": [
+          "2002-annual",
+          "2002-q3",
+          "2002-call",
+          "2002-agm",
+          "2002-board",
+          "2002-fin",
+          "2002-qa",
+          "2002-dragon",
+          "2002-peer2006"
+        ],
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "limitations": [
+          "各案實際商用/驗收及客戶獲利未揭者按項目保留，不以過期預定日冒稱完成",
+          "中龍沿革與年報工程階段日期不一致，未確定相同範圍前保留衝突",
+          "9/23法說獨立官方文字QA未找到、影片未看；官網FAQ不是法說問答",
+          "只實讀所列年報/財報範圍，不聲稱233頁年報與100頁財報全讀",
+          "未核對完整近三年逐季數字，網站負責原數與計算",
+          "全市場監看仍有歷史缺口，完成本公司查找不前移全球截止"
+        ],
+        "reviewed_at": "2026-12-02"
+      },
+      "sources": [
+        {
+          "source_id": "2002-annual",
+          "title": "2025中鋼年報",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/stock115_03.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-annual.pdf",
+          "file_sha256": "185c4c86f808ed4ba2a369738fa15c34d49a02819efb89716ebec783e83e24a8",
+          "read_scope": "PDF156–171、200–209、216–222相關業務、研發、資本支出及風險；206頁原圖核對，非233頁逐頁全文"
+        },
+        {
+          "source_id": "2002-q3",
+          "title": "2026Q3合併財報暨核閱報告",
+          "url": "https://www.csc.com.tw/csc/ss/fin/pdf/fin_report115_Q3.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-Q3.pdf",
+          "file_sha256": "e2ee9825c6fdcd0b5306fd950007dc6cdc407ab42bc0fdad0c231c61900d7e80",
+          "read_scope": "PDF2–11、73–74、77–78；第3頁核閱報告原圖核讀，77頁分部表圖另驗；非100頁全文"
+        },
+        {
+          "source_id": "2002-call",
+          "title": "2026/9/23法說",
+          "url": "https://www.csc.com.tw/csc/ss/pst/pdf/2026Sep23.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-09-23",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-官方監看/2002-company-latest-call.pdf",
+          "file_sha256": "f801da2a4a8fa92512c1d4265c2a6a35c70164bcae909fea45837665a94883e4",
+          "read_scope": "35頁全文，21、34頁表格原圖已核；未看影片；檔名0922非開會日"
+        },
+        {
+          "source_id": "2002-agm",
+          "title": "2026/5/22股東常會議事錄",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-06-08",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-agm.pdf",
+          "file_sha256": "1da22a8859d34539d2c959d649b565b4903cb4d42b7cf6d60b7cb2e7477a537b",
+          "read_scope": "PDF1–3問答及承認案，1頁原圖核讀；4–12頁附件以縮圖辨識，未將75頁附件全算核讀"
+        },
+        {
+          "source_id": "2002-board",
+          "title": "董事會新聞稿",
+          "url": "https://www.csc.com.tw/csc/cg/boa.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/board.html",
+          "file_sha256": "dab664af2416a41fb47c675e0eb66d1056d2a2d7c54e11076473ca32c4541b45",
+          "read_scope": "2025/11/12至2026/11/6已公開投資案條目全文，已排除HTML註解舊稿重複"
+        },
+        {
+          "source_id": "2002-fin",
+          "title": "2026十月自結合併損益",
+          "url": "https://www.csc.com.tw/csc/ss/fin/fin.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/fin.html",
+          "file_sha256": "40390dae3a03e4aaec5c50bc7666ae253e9f8bc5334ce76d696a7a43b38b1254",
+          "read_scope": "2026/10月單月/前十月自結、損益原因及產品營收；非查核年度數"
+        },
+        {
+          "source_id": "2002-qa",
+          "title": "股東常見問答",
+          "url": "https://www.csc.com.tw/csc/ss/qa/sqa_index.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/qa.html",
+          "file_sha256": "1faa1a4196a5285f039cc7a5b0cec7039c2635d667884c5364a79804cde98d37",
+          "read_scope": "股務/主要股東/2026Q3財務/外銷條目全文；不是9/23法說獨立原始Q&A"
+        },
+        {
+          "source_id": "2002-dragon",
+          "title": "中龍公司沿革",
+          "url": "https://www.dragonsteel.com.tw/abo/abo_his2.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/dragon.html",
+          "file_sha256": "bb013b6944444c3aa1afa4e2fcd5cb58205ec585533c511185cc39333e1106e8",
+          "read_scope": "2024/2025工程紀錄；與年報2026計畫日期差異保留，不強行認為同一案"
+        },
+        {
+          "source_id": "2002-peer2006",
+          "title": "東和鋼鐵產品用途",
+          "url": "https://www.tunghosteel.com/product/detail/-1",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/peer2006.html",
+          "file_sha256": "4a0f82bb1a52017078e18f97b0002ea227e804f2eaf607a1c886b228d34bd799",
+          "read_scope": "H型鋼及型鋼用於廠房橋梁等官方產品定位；僅供同業選擇理由"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2002最新完整基線_20261202_截止132605.json",
+      "research_completed_at": "2026-12-02T21:34:54.093300+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261202-2002-v1-developments",
+      "task_id": "daily-backfill-20261202-min1",
+      "project_id": "2002-company-research",
+      "company_code": "2002",
+      "company_name": "中鋼",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:99174e5a56998c31c269e3b0330083c348bb3a0df249b060750392cf274176a8",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:29bef1af96ef7b0c2a2c13e71edf198d51e05f4778b3a92c6b8cfbe456ecff3a",
+      "expected_overview_version": "sha256:f5894a158b05c70d6a2a49f6be0413686d54095cabd1fc4e2088967d6d2c2309",
+      "old_content": {
+        "text": "公司將汽車與再生電力材料、再生電力及儲能設施列為機會項目；本輪未取得各項目的投產或訂單證據，僅列待追蹤方向。",
+        "period": "官網機會清單；未載各案日期",
+        "sources": [
+          "climate"
+        ]
+      },
+      "new_content": {
+        "text": "以固定項目分開追蹤28項年報研發、12項重大資本支出及10項轉型/投資方向。研發完成日期不是商用日，投資額不是營收；未揭逐項獲利、客戶或實際完工者明列缺漏。\n0.1mm電磁鋼已具量產能力，無人機與機器人馬達完成開發驗證，鐵芯示範線和百萬顆能力不是已有百萬顆訂單；公司預期2027起無人機電磁鋼逐步放量。車用1.3GPa研發至1.5GPa目標、溫連軋0.25mm研發與0.1mm成品能力為不同製程/規格，不能互相當延期或同案完成。\n年報CDQ一期明示2025/2完成；其餘2026/3、4、6、10等設備預定日期，查讀年報、9月法說、最新董事會及中龍沿革仍未得到同範圍驗收，不只因已過日期就改已完工。中龍沿革2024料場完工、2025一號爐大修，與年報2026增建/換新目標口徑可能不同，保留衝突及核對待辦。\n新增重要投資：11/6董事會通過SOFC暨碳捕捉利用10億7921萬8千元，計畫2026/12–2028/12；5月三四號燒結設備更新19億8708萬元至2029/6。這些是歷史資料補齊，非12/2新公告，不重複列近期事件。",
+        "period": "2025全年；2026H1、Q3、十月自結；截至12/2查找之各項目進度",
+        "sources": [
+          "2002-annual",
+          "2002-q3",
+          "2002-call",
+          "2002-agm",
+          "2002-board",
+          "2002-fin",
+          "2002-qa",
+          "2002-dragon",
+          "2002-peer2006"
+        ],
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "limitations": [
+          "各案實際商用/驗收及客戶獲利未揭者按項目保留，不以過期預定日冒稱完成",
+          "中龍沿革與年報工程階段日期不一致，未確定相同範圍前保留衝突",
+          "9/23法說獨立官方文字QA未找到、影片未看；官網FAQ不是法說問答",
+          "只實讀所列年報/財報範圍，不聲稱233頁年報與100頁財報全讀",
+          "未核對完整近三年逐季數字，網站負責原數與計算",
+          "全市場監看仍有歷史缺口，完成本公司查找不前移全球截止"
+        ],
+        "reviewed_at": "2026-12-02",
+        "projects": [
+          {
+            "project_id": "2002-rd-vacuum",
+            "name": "真空滲碳抗粗晶鎳鉻鉬鋼",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "車用高性能零件；未揭個案具名客戶",
+            "status": "960°C產品已開發，1050°C真空滲碳鋼續研",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-980",
+            "name": "980級熱軋複相鋼",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "汽車輕量化；未揭個案具名客戶",
+            "status": "已完成實驗室成分製程設計，非量產完成",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-scrap",
+            "name": "轉爐重料廢鋼吹煉",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "高廢鋼比煉鋼；未揭個案具名客戶",
+            "status": "試煉重料最高27%，終點溫度成分合格",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-bf-model",
+            "name": "低碳高爐反應可視",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "煉鐵模擬；未揭個案具名客戶",
+            "status": "軟體驗收及簡化條件模擬，非全氫商用",
+            "commercial_timing": "年報研發預定 2029-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-thin",
+            "name": "薄頂規溫連軋",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "電磁鋼；未揭個案具名客戶",
+            "status": "0.35mm全系列連軋已建，朝0.25mm開發；與成品0.1mm技術口徑不同",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-rd-auto",
+            "name": "超高強度車鋼智慧成形",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "汽車部件；未揭個案具名客戶",
+            "status": "1.3GPa已開發、聯盟及A+計畫；9月朝1.5GPa",
+            "commercial_timing": "年報研發預定 2027-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-rd-scr",
+            "name": "中低溫SCR觸媒",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "鋼廠脫硝；未揭個案具名客戶",
+            "status": "板狀量產線已建，小規模現場驗證；產品已量產推廣",
+            "commercial_timing": "年報研發預定 2026-04研發目標，非所有廠場全面商用日；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-chem",
+            "name": "高效節能化學品",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "電解清洗、酸洗；未揭個案具名客戶",
+            "status": "清洗/抑制/促進劑驗證中",
+            "commercial_timing": "年報研發預定 2027-11；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-refractory",
+            "name": "煉鋼預注件耐材",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "煉鋼擋牆導流磚；未揭個案具名客戶",
+            "status": "擋牆配方現場試用，導流磚配方模具設計",
+            "commercial_timing": "年報研發預定 2028-07；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-core",
+            "name": "自黏鐵芯示範方案",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "無人機及機器人馬達；未揭個案具名客戶",
+            "status": "加工/量測/檢測技術研發；9月完成馬達驗證與示範線，非已有百萬顆訂單",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-rd-co2",
+            "name": "鋼化聯產先導運維",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "CO/CO2產製及利用；未揭個案具名客戶",
+            "status": "吸附劑替代、除硫除氧公斤試製、先導線調整",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-capture",
+            "name": "低能耗煙氣捕碳",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "製程煙氣減碳；未揭個案具名客戶",
+            "status": "煙氣6–28%成本分析、吸收劑及熱回收設計，先導再生能耗2.79GJ/噸CO2",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-h2nh3",
+            "name": "混氫混氨燃燒",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "工業爐低碳燃料；未揭個案具名客戶",
+            "status": "混氫40%超60爐次示範；混氨20%測試NOx，不代表全廠氫能轉換",
+            "commercial_timing": "年報研發預定 2027-08；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-fluoride",
+            "name": "生化廢水除氟",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "煉焦廢水處理；未揭個案具名客戶",
+            "status": "七種藥劑篩選、成本及生化影響評估",
+            "commercial_timing": "年報研發預定 2027-07；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-mercury",
+            "name": "RHF煙氣除汞",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "環保製程；未揭個案具名客戶",
+            "status": "模場風量/儀器、活性碳注入與成本驗證",
+            "commercial_timing": "年報研發預定 2027-07；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-carbon-small",
+            "name": "中碳小粒徑超高功率材料",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "先進碳材料客戶；未揭個案具名客戶",
+            "status": "量產最佳化與推廣中，客戶未具名",
+            "commercial_timing": "年報研發預定 2026Q4；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-graphite",
+            "name": "中碳人造石墨量產",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "碳材料客戶；未揭個案具名客戶",
+            "status": "研磨表面處理已建、關鍵設備建置",
+            "commercial_timing": "年報研發預定 2026Q2年報目標，最新驗收未找到；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-supercap",
+            "name": "中碳超電容碳材",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "高電壓超電容；未揭個案具名客戶",
+            "status": "產品推廣與原料改質，產線規劃",
+            "commercial_timing": "年報研發預定 2026Q4；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-crucible",
+            "name": "中碳長晶坩堝",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "半導體長晶；未揭個案具名客戶",
+            "status": "8–12吋產品開發及設備建置",
+            "commercial_timing": "年報研發預定 2026Q4；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-slag",
+            "name": "中聯鋼渣水泥膠結",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "道路海事與建材；未揭個案具名客戶",
+            "status": "多元應用技術及效能驗證",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-byproduct",
+            "name": "中聯製程副產物減碳",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "轉爐石固碳、道路爐石；未揭個案具名客戶",
+            "status": "碳足跡與效能評估",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-weld-ai",
+            "name": "中鋼構BOX銲接AI",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "鋼結構；未揭個案具名客戶",
+            "status": "多層多道專家系統及軌跡優化",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-weld-vision",
+            "name": "中鋼構銲道視覺",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "協作機器手臂；未揭個案具名客戶",
+            "status": "填角銲道辨識測試",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-bcr",
+            "name": "中鋼構BCR/BCP自動銲接",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "箱型柱；未揭個案具名客戶",
+            "status": "自動翻轉設備建置",
+            "commercial_timing": "年報研發預定 2026-08年報目標，最新驗收未找到；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-water",
+            "name": "中宇結晶軟化",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "自來水硬度處理；未揭個案具名客戶",
+            "status": "學研實驗室及小型模場",
+            "commercial_timing": "年報研發預定 2027-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-co2-use",
+            "name": "中宇減碳利用",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "煙氣CO2轉爐底吹；未揭個案具名客戶",
+            "status": "蒐集資訊評估路徑",
+            "commercial_timing": "年報研發預定 2027-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-desulfur",
+            "name": "中宇酸氣脫硫",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "燒結煙氣；未揭個案具名客戶",
+            "status": "120小時模場SO2>95%、PM2.5>90%，下一階段實場評估",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rd-scr-test",
+            "name": "中宇中低溫板觸媒",
+            "type": "研發／既有業務新產品",
+            "uses_and_customers": "燒結及煉焦脫硝；未揭個案具名客戶",
+            "status": "小量實場應用、數據及模型驗證，後續擴大",
+            "commercial_timing": "年報研發預定 2026-12；非保證商用日",
+            "revenue_contribution": "逐項收入及獲利未揭，研發費用不是營收",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-cdq1",
+            "name": "煉焦爐CDQ一期",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "年報明示已完工",
+            "commercial_timing": "年報實際或預定 2025-02",
+            "revenue_contribution": "年報計畫投資額9429百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-btg1",
+            "name": "BTG9/10一期",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "年報預定，最新實際驗收未找到",
+            "commercial_timing": "年報實際或預定 2026-10",
+            "revenue_contribution": "年報計畫投資額5909百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-cdq2",
+            "name": "煉焦爐CDQ二期",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "預定，最新完工確認未找到",
+            "commercial_timing": "年報實際或預定 2026-03",
+            "revenue_contribution": "年報計畫投資額8202百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-cdq3",
+            "name": "煉焦爐CDQ三期",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "預定",
+            "commercial_timing": "年報實際或預定 2027-06",
+            "revenue_contribution": "年報計畫投資額8032百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-btg2",
+            "name": "BTG9/10二期",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "預定，最新實際驗收未找到",
+            "commercial_timing": "年報實際或預定 2026-10",
+            "revenue_contribution": "年報計畫投資額3277百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-phasec",
+            "name": "直棒鋼Phase-C精整線",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "預定，最新驗收未找到",
+            "commercial_timing": "年報實際或預定 2026-04",
+            "revenue_contribution": "年報計畫投資額3244百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-2plcm",
+            "name": "第二酸洗冷軋線改造",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "預定，最新驗收未找到",
+            "commercial_timing": "年報實際或預定 2026-06",
+            "revenue_contribution": "年報計畫投資額5489百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-denox",
+            "name": "9/10/12號鍋爐脫硝脫硫",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "預定",
+            "commercial_timing": "年報實際或預定 2029-12",
+            "revenue_contribution": "年報計畫投資額2411百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-bf4",
+            "name": "肆號高爐更新",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "2026/2/26董事會通過，非壹號爐除役",
+            "commercial_timing": "年報實際或預定 2029-08",
+            "revenue_contribution": "年報計畫投資額7757百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-cap-dr-yard",
+            "name": "中龍料場室內化增建",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "年報預定；沿革2024完工口徑不同，未確認同階段",
+            "commercial_timing": "年報實際或預定 2026-03",
+            "revenue_contribution": "年報計畫投資額10388百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual",
+              "2002-dragon"
+            ]
+          },
+          {
+            "project_id": "2002-cap-dr-water",
+            "name": "中龍再生水廠工程",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "年報預定，沿革僅見2023動土，最新投用未找到",
+            "commercial_timing": "年報實際或預定 2026-03",
+            "revenue_contribution": "年報計畫投資額2146百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual",
+              "2002-dragon"
+            ]
+          },
+          {
+            "project_id": "2002-cap-dr-bf1",
+            "name": "中龍壹號高爐更新",
+            "type": "既有業務設備／環保／品質投資",
+            "uses_and_customers": "鋼鐵生產、品質或能資源效率；非新增外部客戶訂單",
+            "status": "年報預定；沿革2025大修，不直接視為同一工程全案完工",
+            "commercial_timing": "年報實際或預定 2026-06",
+            "revenue_contribution": "年報計畫投資額7426百萬元；非新增收入，分項獲利未揭",
+            "sources": [
+              "2002-annual",
+              "2002-dragon"
+            ]
+          },
+          {
+            "project_id": "2002-bf1-retire",
+            "name": "產能最適化與壹號高爐除役",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "高值化、集中運轉",
+            "status": "已停機/封存/除役六條設備；全方案仍規劃",
+            "commercial_timing": "最遲2029Q1",
+            "revenue_contribution": "長期每年約10億效益為公司估計，不與各子效益重複加總",
+            "sources": [
+              "2002-board",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-soc-ccu",
+            "name": "SOFC暨碳捕捉利用",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "製程電氣化電力",
+            "status": "11/6董事會通過",
+            "commercial_timing": "2026/12–2028/12",
+            "revenue_contribution": "投資10億7921萬8千元，未揭售電收入",
+            "sources": [
+              "2002-board",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-sinter34",
+            "name": "三四號燒結設備更新",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "燒結礦供應與環保",
+            "status": "5/8董事會通過",
+            "commercial_timing": "2026/6–2029/6",
+            "revenue_contribution": "投資19億8708萬元，非營收",
+            "sources": [
+              "2002-board",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-coke-control",
+            "name": "焦炭產用調控流程",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "穩定高爐焦炭供應",
+            "status": "2025/12/26董事會通過",
+            "commercial_timing": "2026/1–2028/12",
+            "revenue_contribution": "投資15.6億元，非營收",
+            "sources": [
+              "2002-board",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-slab-mould",
+            "name": "一號扁鋼胚鑄模段更新",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "品質與生產彈性",
+            "status": "2025/11/12董事會通過",
+            "commercial_timing": "2026/1–2028/6",
+            "revenue_contribution": "投資6.4億元，未揭收入",
+            "sources": [
+              "2002-board",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-welding-renew",
+            "name": "熱軋酸洗塗油線銲接機",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "成本效率與接單彈性",
+            "status": "2025/11/12董事會通過",
+            "commercial_timing": "2026/1–2028/12",
+            "revenue_contribution": "投資4億元，未揭收入",
+            "sources": [
+              "2002-board",
+              "2002-call"
+            ]
+          },
+          {
+            "project_id": "2002-electrical-ultrathin",
+            "name": "0.1mm電磁鋼及馬達供應鏈",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "EV/無人機/機器人；富田為夥伴，非已確認大額採購客戶",
+            "status": "公司稱具量產能力，馬達已驗證、鐵芯示範線；供應鏈整合中",
+            "commercial_timing": "無人機產品預計2027起放量",
+            "revenue_contribution": "百萬顆等級能力是協助產線能力，非訂單/營收；個案貢獻未揭",
+            "sources": [
+              "2002-call",
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-wind",
+            "name": "中能風場營運",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "離岸風電",
+            "status": "2025發電8.01億度，9月稱可用率85–95%",
+            "commercial_timing": "既有營運；2026預估9.3億度以平均風況為前提",
+            "revenue_contribution": "2026獲利有望成長為預估，未揭本案獲利金額",
+            "sources": [
+              "2002-call",
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-solar",
+            "name": "中鋼光能屋頂光電",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "集團內外屋頂綠電",
+            "status": "2026/8累計103.3MW，2026已設2.3MW",
+            "commercial_timing": "2026預計5.6MW；2033前120MW",
+            "revenue_contribution": "累計售電39.9億元是歷年累計非2026單年營收",
+            "sources": [
+              "2002-call",
+              "2002-annual"
+            ]
+          },
+          {
+            "project_id": "2002-rc",
+            "name": "高再生比鋼品",
+            "type": "轉型／新產品／投資項目",
+            "uses_and_customers": "電腦/伺服器背板、建築與電磁鋼",
+            "status": "RC12/20/30/60/90各品項有驗證，非全鋼種RC90",
+            "commercial_timing": "既有銷售及新規格推廣",
+            "revenue_contribution": "未單列各RC規格營收及獲利",
+            "sources": [
+              "2002-call",
+              "2002-annual"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2002-annual",
+          "title": "2025中鋼年報",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/stock115_03.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-annual.pdf",
+          "file_sha256": "185c4c86f808ed4ba2a369738fa15c34d49a02819efb89716ebec783e83e24a8",
+          "read_scope": "PDF156–171、200–209、216–222相關業務、研發、資本支出及風險；206頁原圖核對，非233頁逐頁全文"
+        },
+        {
+          "source_id": "2002-q3",
+          "title": "2026Q3合併財報暨核閱報告",
+          "url": "https://www.csc.com.tw/csc/ss/fin/pdf/fin_report115_Q3.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-Q3.pdf",
+          "file_sha256": "e2ee9825c6fdcd0b5306fd950007dc6cdc407ab42bc0fdad0c231c61900d7e80",
+          "read_scope": "PDF2–11、73–74、77–78；第3頁核閱報告原圖核讀，77頁分部表圖另驗；非100頁全文"
+        },
+        {
+          "source_id": "2002-call",
+          "title": "2026/9/23法說",
+          "url": "https://www.csc.com.tw/csc/ss/pst/pdf/2026Sep23.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-09-23",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-官方監看/2002-company-latest-call.pdf",
+          "file_sha256": "f801da2a4a8fa92512c1d4265c2a6a35c70164bcae909fea45837665a94883e4",
+          "read_scope": "35頁全文，21、34頁表格原圖已核；未看影片；檔名0922非開會日"
+        },
+        {
+          "source_id": "2002-agm",
+          "title": "2026/5/22股東常會議事錄",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-06-08",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-agm.pdf",
+          "file_sha256": "1da22a8859d34539d2c959d649b565b4903cb4d42b7cf6d60b7cb2e7477a537b",
+          "read_scope": "PDF1–3問答及承認案，1頁原圖核讀；4–12頁附件以縮圖辨識，未將75頁附件全算核讀"
+        },
+        {
+          "source_id": "2002-board",
+          "title": "董事會新聞稿",
+          "url": "https://www.csc.com.tw/csc/cg/boa.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/board.html",
+          "file_sha256": "dab664af2416a41fb47c675e0eb66d1056d2a2d7c54e11076473ca32c4541b45",
+          "read_scope": "2025/11/12至2026/11/6已公開投資案條目全文，已排除HTML註解舊稿重複"
+        },
+        {
+          "source_id": "2002-fin",
+          "title": "2026十月自結合併損益",
+          "url": "https://www.csc.com.tw/csc/ss/fin/fin.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/fin.html",
+          "file_sha256": "40390dae3a03e4aaec5c50bc7666ae253e9f8bc5334ce76d696a7a43b38b1254",
+          "read_scope": "2026/10月單月/前十月自結、損益原因及產品營收；非查核年度數"
+        },
+        {
+          "source_id": "2002-qa",
+          "title": "股東常見問答",
+          "url": "https://www.csc.com.tw/csc/ss/qa/sqa_index.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/qa.html",
+          "file_sha256": "1faa1a4196a5285f039cc7a5b0cec7039c2635d667884c5364a79804cde98d37",
+          "read_scope": "股務/主要股東/2026Q3財務/外銷條目全文；不是9/23法說獨立原始Q&A"
+        },
+        {
+          "source_id": "2002-dragon",
+          "title": "中龍公司沿革",
+          "url": "https://www.dragonsteel.com.tw/abo/abo_his2.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/dragon.html",
+          "file_sha256": "bb013b6944444c3aa1afa4e2fcd5cb58205ec585533c511185cc39333e1106e8",
+          "read_scope": "2024/2025工程紀錄；與年報2026計畫日期差異保留，不強行認為同一案"
+        },
+        {
+          "source_id": "2002-peer2006",
+          "title": "東和鋼鐵產品用途",
+          "url": "https://www.tunghosteel.com/product/detail/-1",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/peer2006.html",
+          "file_sha256": "4a0f82bb1a52017078e18f97b0002ea227e804f2eaf607a1c886b228d34bd799",
+          "read_scope": "H型鋼及型鋼用於廠房橋梁等官方產品定位；僅供同業選擇理由"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2002最新完整基線_20261202_截止132605.json",
+      "research_completed_at": "2026-12-02T21:34:54.093300+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261202-2002-v1-transition",
+      "task_id": "daily-backfill-20261202-min1",
+      "project_id": "2002-company-research",
+      "company_code": "2002",
+      "company_name": "中鋼",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:99174e5a56998c31c269e3b0330083c348bb3a0df249b060750392cf274176a8",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:06312ba83b4aa1763fddc8ce1067d4105ee2f73495df85f40a3ac5448598249b",
+      "expected_overview_version": "sha256:f5894a158b05c70d6a2a49f6be0413686d54095cabd1fc4e2088967d6d2c2309",
+      "old_content": {
+        "text": "低碳鋼材、製程節能及智慧化是公司列出的轉型方向；仍以鋼鐵產業為核心，減碳布局不能直接等同獲利已改善。",
+        "period": "官網氣候風險與機會說明",
+        "sources": [
+          "climate"
+        ]
+      },
+      "new_content": {
+        "text": "高值化精緻鋼廠與綠色技術/能資源為雙主軸，數位、低碳、供應鏈轉型旨在改善差異化與成本。最遲2029Q1壹號高爐除役、鐵水產能815萬噸及粗鋼880萬噸為規劃，長期年效益約10億元為公司估計；不是現已減產完成，也不和人事/製程子效益重複加總。\n中能2025實發8.01億度、2026預估9.3億度需平均風況前提，風機維護及風量均影響獲利。光電103.3MW是2026/8累計，歷年售電39.9億元非本年營收。2030減排25.3%、2050碳中和為路徑，捕碳、富氫及全氫成熟度與資金成本有不確定性。5/22股東會公司稱碳費優惠核准、以2025排放估年支出1.7–1.75億元，仍是估計非實繳額，並稱低碳鋼吸收成本；未將進口碳費制度或全氫技術當全部已落實。\n風險包括煤鐵礦成本與鋼價不同步、供給過剩/低價進口、各區貿易配額及下游客戶訂單、外幣、碳費及資本投資回收。9月法說因歐洲配額縮減計畫高值化及多元市場補量，是公司方向預估，不把當時各國關稅文字當今日仍有效法律。Q3尚未列帳設備採購建造約73億元、未使用信用狀約63億元及原料未履約約32億美元為承諾，非全部已支付損失或當期費用。\n未在官方會議列、IR現行/歷史索引、股東FAQ及官網限定搜尋找到9/23獨立原始文字Q&A，未看影片；股東常會1–2頁原始問答已讀，涵蓋減碳技術、投資審查及稽核。公司未揭各新產品訂單、獲利及最新具名法人共識，本次保留缺漏，不以產業題材補假定營收。",
+        "period": "2025全年；2026H1、Q3、十月自結；截至12/2查找之各項目進度",
+        "sources": [
+          "2002-annual",
+          "2002-q3",
+          "2002-call",
+          "2002-agm",
+          "2002-board",
+          "2002-fin",
+          "2002-qa",
+          "2002-dragon",
+          "2002-peer2006"
+        ],
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "limitations": [
+          "各案實際商用/驗收及客戶獲利未揭者按項目保留，不以過期預定日冒稱完成",
+          "中龍沿革與年報工程階段日期不一致，未確定相同範圍前保留衝突",
+          "9/23法說獨立官方文字QA未找到、影片未看；官網FAQ不是法說問答",
+          "只實讀所列年報/財報範圍，不聲稱233頁年報與100頁財報全讀",
+          "未核對完整近三年逐季數字，網站負責原數與計算",
+          "全市場監看仍有歷史缺口，完成本公司查找不前移全球截止"
+        ],
+        "reviewed_at": "2026-12-02"
+      },
+      "sources": [
+        {
+          "source_id": "2002-annual",
+          "title": "2025中鋼年報",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/stock115_03.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-annual.pdf",
+          "file_sha256": "185c4c86f808ed4ba2a369738fa15c34d49a02819efb89716ebec783e83e24a8",
+          "read_scope": "PDF156–171、200–209、216–222相關業務、研發、資本支出及風險；206頁原圖核對，非233頁逐頁全文"
+        },
+        {
+          "source_id": "2002-q3",
+          "title": "2026Q3合併財報暨核閱報告",
+          "url": "https://www.csc.com.tw/csc/ss/fin/pdf/fin_report115_Q3.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-Q3.pdf",
+          "file_sha256": "e2ee9825c6fdcd0b5306fd950007dc6cdc407ab42bc0fdad0c231c61900d7e80",
+          "read_scope": "PDF2–11、73–74、77–78；第3頁核閱報告原圖核讀，77頁分部表圖另驗；非100頁全文"
+        },
+        {
+          "source_id": "2002-call",
+          "title": "2026/9/23法說",
+          "url": "https://www.csc.com.tw/csc/ss/pst/pdf/2026Sep23.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-09-23",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-官方監看/2002-company-latest-call.pdf",
+          "file_sha256": "f801da2a4a8fa92512c1d4265c2a6a35c70164bcae909fea45837665a94883e4",
+          "read_scope": "35頁全文，21、34頁表格原圖已核；未看影片；檔名0922非開會日"
+        },
+        {
+          "source_id": "2002-agm",
+          "title": "2026/5/22股東常會議事錄",
+          "url": "https://www.csc.com.tw/csc/ss/bd/pdf/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "publisher": "中鋼／集團官方",
+          "published_at": "2026-06-08",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-agm.pdf",
+          "file_sha256": "1da22a8859d34539d2c959d649b565b4903cb4d42b7cf6d60b7cb2e7477a537b",
+          "read_scope": "PDF1–3問答及承認案，1頁原圖核讀；4–12頁附件以縮圖辨識，未將75頁附件全算核讀"
+        },
+        {
+          "source_id": "2002-board",
+          "title": "董事會新聞稿",
+          "url": "https://www.csc.com.tw/csc/cg/boa.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/board.html",
+          "file_sha256": "dab664af2416a41fb47c675e0eb66d1056d2a2d7c54e11076473ca32c4541b45",
+          "read_scope": "2025/11/12至2026/11/6已公開投資案條目全文，已排除HTML註解舊稿重複"
+        },
+        {
+          "source_id": "2002-fin",
+          "title": "2026十月自結合併損益",
+          "url": "https://www.csc.com.tw/csc/ss/fin/fin.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/fin.html",
+          "file_sha256": "40390dae3a03e4aaec5c50bc7666ae253e9f8bc5334ce76d696a7a43b38b1254",
+          "read_scope": "2026/10月單月/前十月自結、損益原因及產品營收；非查核年度數"
+        },
+        {
+          "source_id": "2002-qa",
+          "title": "股東常見問答",
+          "url": "https://www.csc.com.tw/csc/ss/qa/sqa_index.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/qa.html",
+          "file_sha256": "1faa1a4196a5285f039cc7a5b0cec7039c2635d667884c5364a79804cde98d37",
+          "read_scope": "股務/主要股東/2026Q3財務/外銷條目全文；不是9/23法說獨立原始Q&A"
+        },
+        {
+          "source_id": "2002-dragon",
+          "title": "中龍公司沿革",
+          "url": "https://www.dragonsteel.com.tw/abo/abo_his2.html",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/dragon.html",
+          "file_sha256": "bb013b6944444c3aa1afa4e2fcd5cb58205ec585533c511185cc39333e1106e8",
+          "read_scope": "2024/2025工程紀錄；與年報2026計畫日期差異保留，不強行認為同一案"
+        },
+        {
+          "source_id": "2002-peer2006",
+          "title": "東和鋼鐵產品用途",
+          "url": "https://www.tunghosteel.com/product/detail/-1",
+          "publisher": "中鋼／集團官方",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次公開日，不以查閱日代替；年報MOPS索引上傳2026/4/21僅另存索引",
+          "accessed_at": "2026-12-02",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/peer2006.html",
+          "file_sha256": "4a0f82bb1a52017078e18f97b0002ea227e804f2eaf607a1c886b228d34bd799",
+          "read_scope": "H型鋼及型鋼用於廠房橋梁等官方產品定位；僅供同業選擇理由"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2002最新完整基線_20261202_截止132605.json",
+      "research_completed_at": "2026-12-02T21:34:54.093300+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    }
+  ],
+  "before_official_record": {
+    "name": "中鋼",
+    "reviewed_at": "2026-10-02",
+    "sources": {
+      "fin": {
+        "title": "2026 八月自結合併損益與產品營收",
+        "url": "https://www.csc.com.tw/csc_c/ss/fin/fin.html",
+        "publisher": "中國鋼鐵",
+        "published_at": null,
+        "accessed_at": "2026-10-02"
+      },
+      "climate": {
+        "title": "氣候變遷風險、機會與低碳轉型",
+        "url": "https://www.csc.com.tw/csc/esg/env/env1.html",
+        "publisher": "中國鋼鐵",
+        "published_at": null,
+        "accessed_at": "2026-10-02"
+      }
+    },
+    "business": {
+      "text": "核心業務是鋼鐵產品，集團另有非鐵材料、營建及貿易等收入；應分開觀察鋼材銷量、單位毛利及業外收入。",
+      "period": "2026 年 1–8 月",
+      "sources": [
+        "fin"
+      ]
+    },
+    "earnings": {
+      "text": "2026 年 1–8 月自結營業利益約 40.8 億元，2025 同期為虧損約 33.5 億元；公司歸因鋼品銷量增加。八月單月另受單位毛利改善帶動，股利收入則較前月減少。",
+      "period": "2025／2026 年同期自結資料",
+      "sources": [
+        "fin"
+      ]
+    },
+    "transition": {
+      "text": "低碳鋼材、製程節能及智慧化是公司列出的轉型方向；仍以鋼鐵產業為核心，減碳布局不能直接等同獲利已改善。",
+      "period": "官網氣候風險與機會說明",
+      "sources": [
+        "climate"
+      ]
+    },
+    "developments": {
+      "text": "公司將汽車與再生電力材料、再生電力及儲能設施列為機會項目；本輪未取得各項目的投產或訂單證據，僅列待追蹤方向。",
+      "period": "官網機會清單；未載各案日期",
+      "sources": [
+        "climate"
+      ]
+    },
+    "limitations": [
+      "月自結資料不是年度查核財報；完整近三年比較及分部獲利待補。",
+      "財務網頁會滾動更新，本文固定記錄當次讀取的 2026 八月期間。",
+      "氣候策略頁未提供各項新案的時程，不能認定已量產或有實際財務貢獻。"
+    ]
+  },
+  "before_overview_sha256": "sha256:f5894a158b05c70d6a2a49f6be0413686d54095cabd1fc4e2088967d6d2c2309",
+  "adopted_record_sha256": "sha256:236024cc85d8bc392fca704af44489dd249927602abc1b4422a5e23c4b7f1041",
+  "source_evidence_verification": {
+    "2002-annual": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-annual.pdf",
+      "sha256": "sha256:185c4c86f808ed4ba2a369738fa15c34d49a02819efb89716ebec783e83e24a8",
+      "expected_hash_matched": true
+    },
+    "2002-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-Q3.pdf",
+      "sha256": "sha256:e2ee9825c6fdcd0b5306fd950007dc6cdc407ab42bc0fdad0c231c61900d7e80",
+      "expected_hash_matched": true
+    },
+    "2002-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-官方監看/2002-company-latest-call.pdf",
+      "sha256": "sha256:f801da2a4a8fa92512c1d4265c2a6a35c70164bcae909fea45837665a94883e4",
+      "expected_hash_matched": true
+    },
+    "2002-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/csc-agm.pdf",
+      "sha256": "sha256:1da22a8859d34539d2c959d649b565b4903cb4d42b7cf6d60b7cb2e7477a537b",
+      "expected_hash_matched": true
+    },
+    "2002-board": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/board.html",
+      "sha256": "sha256:dab664af2416a41fb47c675e0eb66d1056d2a2d7c54e11076473ca32c4541b45",
+      "expected_hash_matched": true
+    },
+    "2002-fin": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/fin.html",
+      "sha256": "sha256:40390dae3a03e4aaec5c50bc7666ae253e9f8bc5334ce76d696a7a43b38b1254",
+      "expected_hash_matched": true
+    },
+    "2002-qa": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/qa.html",
+      "sha256": "sha256:1faa1a4196a5285f039cc7a5b0cec7039c2635d667884c5364a79804cde98d37",
+      "expected_hash_matched": true
+    },
+    "2002-dragon": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/dragon.html",
+      "sha256": "sha256:bb013b6944444c3aa1afa4e2fcd5cb58205ec585533c511185cc39333e1106e8",
+      "expected_hash_matched": true
+    },
+    "2002-peer2006": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-02-2002/peer2006.html",
+      "sha256": "sha256:4a0f82bb1a52017078e18f97b0002ea227e804f2eaf607a1c886b228d34bd799",
+      "expected_hash_matched": true
+    }
+  },
+  "adoption_rules": {
+    "company_reviewed_at_preserved": "2026-10-02",
+    "all_old_source_ids_preserved": true,
+    "lookup_completion_separate_from_legacy_date": true,
+    "project_ids": [
+      "2002-rd-vacuum",
+      "2002-rd-980",
+      "2002-rd-scrap",
+      "2002-rd-bf-model",
+      "2002-rd-thin",
+      "2002-rd-auto",
+      "2002-rd-scr",
+      "2002-rd-chem",
+      "2002-rd-refractory",
+      "2002-rd-core",
+      "2002-rd-co2",
+      "2002-rd-capture",
+      "2002-rd-h2nh3",
+      "2002-rd-fluoride",
+      "2002-rd-mercury",
+      "2002-rd-carbon-small",
+      "2002-rd-graphite",
+      "2002-rd-supercap",
+      "2002-rd-crucible",
+      "2002-rd-slag",
+      "2002-rd-byproduct",
+      "2002-rd-weld-ai",
+      "2002-rd-weld-vision",
+      "2002-rd-bcr",
+      "2002-rd-water",
+      "2002-rd-co2-use",
+      "2002-rd-desulfur",
+      "2002-rd-scr-test",
+      "2002-cap-cdq1",
+      "2002-cap-btg1",
+      "2002-cap-cdq2",
+      "2002-cap-cdq3",
+      "2002-cap-btg2",
+      "2002-cap-phasec",
+      "2002-cap-2plcm",
+      "2002-cap-denox",
+      "2002-cap-bf4",
+      "2002-cap-dr-yard",
+      "2002-cap-dr-water",
+      "2002-cap-dr-bf1",
+      "2002-bf1-retire",
+      "2002-soc-ccu",
+      "2002-sinter34",
+      "2002-coke-control",
+      "2002-slab-mould",
+      "2002-welding-renew",
+      "2002-electrical-ultrathin",
+      "2002-wind",
+      "2002-solar",
+      "2002-rc"
+    ],
+    "project_count": 50,
+    "project_types": {
+      "研發／既有業務新產品": 28,
+      "既有業務設備／環保／品質投資": 12,
+      "轉型／新產品／投資項目": 10
+    },
+    "steel_segment_loss_not_consolidated_profit": true,
+    "unknown_customers_and_date_conflicts_preserved": true,
+    "SOFC_historical_not_today_event": true,
+    "historical_meetings_not_added_to_recent": true,
+    "financial_tables_not_modified": true,
+    "today_new_company_completed_once": 1,
+    "carryover_completed_this_batch": 0,
+    "carryover_remaining": 21,
+    "cutoff_not_advanced": true
+  }
+}
