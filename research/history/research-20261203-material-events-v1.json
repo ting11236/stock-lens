@@ -1,0 +1,1436 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261203-material-events-v1",
+    "ready": true,
+    "created_at": "2026-12-03T14:16:17.619401+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:5e0028b96a69f8ea82ae920e9d83b66c0af138956c896ebc8240038c27a85103",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "company_event_count": 4,
+    "validation": {
+      "official_full_bodies_read": true,
+      "baseline_verified": true,
+      "claims_vs_facts_separated": true,
+      "same_project_not_double_counted": true,
+      "conditions_and_missing_revenue_explicit": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-material-events-v1-2317-transition",
+      "task_id": "change-2317.TW|2026-12-02|181350|1",
+      "project_id": "2317-cyber-20261202",
+      "company_code": "2317",
+      "company_name": "鴻海",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:69bc771af61e88aeba70fe088ebafffb89d6997f98e08121886836cbe85b60cc",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:6b046326c8a33afecec0d73ddf8e3bef3e03d31ad1be991c085fc4aff7a435a2",
+      "expected_old_section_version": "sha256:04533cd06586cc5ccb095b1d519b451076b5eff8b9ada88deaae6c7db0ead3a8",
+      "old_content": {
+        "text": "公司將 AI 列為新五年轉型策略的核心，從電子代工延伸到 AI 伺服器及資料中心整合。轉型方向已提出，成果仍須持續對照財報。\n\n2026/11/25公告、11/24定價之海外可轉債：發行總額12.5億美元，面額20萬美元或更高10萬美元倍數，按面額100%發行；票息0%，但到期／約定賣回採年收益率1.95%、半年複利，零票息不代表資金成本為零。預訂2026/12/1發行、2031/12/1到期，為五年期；用途為海外採購資金，擬於新加坡交易所掛牌。\n轉換條件：每股轉換價新臺幣260.48元，固定匯率每美元32.946元；以新發普通股交付，發行滿三個月後可依條件轉換。公司估計若全數轉換，當年度股本稀釋比率約1.11%，這是有條件公司估計，不是已發生轉換或研究端新計算。第二、第四週年及下市／控制權變更等依條款可賣回，價格按本金及約定收益率；發行滿三年後連續20交易日股價達「提前贖回金額乘當時轉換價格、除債券面額」所得數的150%等條件可贖回，並非公司無條件隨時撤債。\n研究影響：應更新融資成本、外幣債務／潛在股權稀釋與資金時程；截至固定截止僅定價且發行日未到，不稱已收足現金、已完成轉股或用募資額當營收。實際發行、採購支用及未來轉換依後續公告；不以AI策略推測款項全部投向特定AI訂單。",
+        "period": "2026-03 策略說明；2026-11-25實質事件增補",
+        "sources": [
+          "fy",
+          "2317-official-20261125-63944"
+        ],
+        "event_id": "2317-20261125-overseas-cb-pricing",
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-material-events-v4-2317-transition",
+        "research_completion": "event_lookup_complete_with_disclosed_gaps"
+      },
+      "new_content": {
+        "text": "公司將 AI 列為新五年轉型策略的核心，從電子代工延伸到 AI 伺服器及資料中心整合。轉型方向已提出，成果仍須持續對照財報。\n\n2026/11/25公告、11/24定價之海外可轉債：發行總額12.5億美元，面額20萬美元或更高10萬美元倍數，按面額100%發行；票息0%，但到期／約定賣回採年收益率1.95%、半年複利，零票息不代表資金成本為零。預訂2026/12/1發行、2031/12/1到期，為五年期；用途為海外採購資金，擬於新加坡交易所掛牌。\n轉換條件：每股轉換價新臺幣260.48元，固定匯率每美元32.946元；以新發普通股交付，發行滿三個月後可依條件轉換。公司估計若全數轉換，當年度股本稀釋比率約1.11%，這是有條件公司估計，不是已發生轉換或研究端新計算。第二、第四週年及下市／控制權變更等依條款可賣回，價格按本金及約定收益率；發行滿三年後連續20交易日股價達「提前贖回金額乘當時轉換價格、除債券面額」所得數的150%等條件可贖回，並非公司無條件隨時撤債。\n研究影響：應更新融資成本、外幣債務／潛在股權稀釋與資金時程；截至固定截止僅定價且發行日未到，不稱已收足現金、已完成轉股或用募資額當營收。實際發行、採購支用及未來轉換依後續公告；不以AI策略推測款項全部投向特定AI訂單。\n\n【2026/12/2事件增量；以上為既有歷史範圍】\n12/2鴻海公告集團部分資訊系統遭攻擊，White Armor於暗網宣稱取得55GB敏感資料。55GB及資料敏感性是攻擊者宣稱，不是本次已獨立證實的外洩量、範圍或客戶損失。公司稱受侵害伺服器已完成防護及漏洞修補，資訊服務正常、對財務業務無影響；這是公告當時公司評估，不等於已完成全部鑑識、沒有資料外洩或所有風險消失。\n公司將續做全面檢查與強化防護，保險理賠欄列無；未揭受影響伺服器/客戶/資料種類、解密情況、調查結論及金額損失，不能把未揭金額改為零。這是具體風險事件，影響研究的資安、營運持續及資料責任追蹤；不推測特定AI客戶已受害，也不把既有海外可轉債款項用途與此事連結。以上既有融資段落仍為當時公告範圍，本次未重新查核可轉債實際發行狀態。",
+        "period": "2026-03 策略說明；2026-11-25實質事件增補；2026-12-02官方公告時點",
+        "sources": [
+          "fy",
+          "2317-official-20261125-63944",
+          "2317-event-20261202"
+        ],
+        "event_id": "2317-20261125-overseas-cb-pricing",
+        "update_id": "research-20261125-material-events-v4-2317-transition",
+        "research_completion": "event_lookup_complete_with_disclosed_gaps",
+        "scope": "material_event_increment_only"
+      },
+      "sources": [
+        {
+          "source_id": "2317-event-20261202",
+          "title": "有關集團部分資訊系統遭受攻擊之說明",
+          "publisher": "鴻海／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-02",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+          "file_sha256": "ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+          "json_pointers": [
+            "/events/68"
+          ],
+          "event_keys": [
+            "2317.TW|2026-12-02|181350|1"
+          ],
+          "read_scope": "所列公告完整正文；同一投資與融資案合併比對"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件更新完整基線_20261203_2317.json",
+      "research_completed_at": "2026-12-03T14:16:17.619401+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "2317.TW|2026-12-02|181350|1",
+      "event_keys": [
+        "2317.TW|2026-12-02|181350|1"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-material-events-v1-3311-developments",
+      "task_id": "change-3311.TW|2026-12-02|190645|1",
+      "project_id": "3311-malaysia-expansion-20261202",
+      "company_code": "3311",
+      "company_name": "閎暉",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:690b8226a925195aa7e44361bcedcf038afcf1cf092df4a72458ebca11a79c1a",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "12/2母子公司董事會通過馬來西亞Silitech Technology Corporation Sdn. Bhd.擴廠及配套增資，四則公告合併為同一投資/融資計畫，不能加總成四筆新增廠房或收入。子公司自地委建暫估3500萬美元（公司換算約11.5億新台幣），承包商、合約條件、完成與商用時點尚待公告。目的為未來業務發展，未揭明確產能、具名客戶或預估營收/獲利，不能稱已取得11.5億訂單。\n母公司擬認購子公司不超過147000000股、每股馬幣1元，投資上限3500萬美元；子公司增資供擴廠、母持股100%，屬集團內資金安排不產生合併外部營收。母公司另擬現金增資不超過3000萬普通股、面額總額不超過3億元；發行價格、實際募集額、基準/繳款日須待申報生效等程序，3億元是面額不是已募得現金，也不是完整資金需求。\n公告投資比例表列占資產119.72%、母公司業主權益146.25%、營運資金-635442仟元，另稱擬以自有資金、銀行借款、現增或其他工具支應；須與正式財報及融資方案口徑核對，不能只以門檻推定已違約。研究需追蹤資金缺口/股權稀釋、最終工程額、融資到位、施工與實際產能；本次董事會決議不當已收款/已完工。",
+        "period": "2026-12-02官方公告時點",
+        "sources": [
+          "3311-event-20261202"
+        ],
+        "scope": "material_event_increment_only",
+        "projects": [
+          {
+            "project_id": "3311-malaysia-expansion-20261202",
+            "name": "馬來西亞擴廠與配套募資",
+            "type": "實質進度更新",
+            "status": "董事會/申請/修正階段；詳正文未完成條件",
+            "uses_and_customers": "見正文；未揭具名新增採購客戶",
+            "commercial_timing": "未揭露確定商用日",
+            "revenue_contribution": "未揭露，投資額/申請非收入",
+            "sources": [
+              "3311-event-20261202"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "3311-event-20261202",
+          "title": "本公司董事會決議對子公司Silitech Technology Corporation Sdn. Bhd.現金增資／公告本公司董事會決議辦理現金增資發行普通股／代子公司Silitech Technology Corporation Sdn. Bhd. 公告董事會通過興建廠房案／代子公司Silitech Technology Corporation Sdn. Bhd. 公告董事會決議辦理現金增資發行普通股",
+          "publisher": "閎暉／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-02",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+          "file_sha256": "ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+          "json_pointers": [
+            "/events/74",
+            "/events/75",
+            "/events/76",
+            "/events/77"
+          ],
+          "event_keys": [
+            "3311.TW|2026-12-02|190645|1",
+            "3311.TW|2026-12-02|190712|2",
+            "3311.TW|2026-12-02|190736|3",
+            "3311.TW|2026-12-02|190755|4"
+          ],
+          "read_scope": "所列公告完整正文；同一投資與融資案合併比對"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件更新完整基線_20261203_3311.json",
+      "research_completed_at": "2026-12-03T14:16:17.619401+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "3311.TW|2026-12-02|190645|1",
+      "event_keys": [
+        "3311.TW|2026-12-02|190645|1",
+        "3311.TW|2026-12-02|190712|2",
+        "3311.TW|2026-12-02|190736|3",
+        "3311.TW|2026-12-02|190755|4"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-material-events-v1-7795-developments",
+      "task_id": "change-7795.TW|2026-12-02|150849|1",
+      "project_id": "7795-nikko-toyota-plant",
+      "company_code": "7795",
+      "company_name": "長廣",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:6a8a9d2973484e58e261559f521cfc8ee94474bc096274d75a9cb8edecf4950f",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "12/2日本子公司Nikko-Materials董事會因實際建廠需求追加愛知縣豐田地區自地委建廠房預算，含土地與相關工程總額由日幣9362424仟元提高至9808474仟元，均未稅。這是3/31及4/1原案的總預算修正，非另建第二座廠，也不是本次全部新增投資額。\nDaiwa House Industry為非關係承包商，範圍包含土地購置及開發申請、整地測量、設備移設、土建及舊廠復原，按進度付款。基於2026/1物價估計，後續物價變動仍可能協議調整；依公告尚待母公司董事會決議，不能稱母子雙方均已完成核准。未揭確切投產日、產能或新客戶訂單、增量營收及回收期，勿以工程預算替代營收。後續追蹤母董事會、最終價款與驗收。",
+        "period": "2026-12-02官方公告時點",
+        "sources": [
+          "7795-event-20261202"
+        ],
+        "scope": "material_event_increment_only",
+        "projects": [
+          {
+            "project_id": "7795-nikko-toyota-plant",
+            "name": "日本Nikko豐田廠預算修正",
+            "type": "實質進度更新",
+            "status": "董事會/申請/修正階段；詳正文未完成條件",
+            "uses_and_customers": "見正文；未揭具名新增採購客戶",
+            "commercial_timing": "未揭露確定商用日",
+            "revenue_contribution": "未揭露，投資額/申請非收入",
+            "sources": [
+              "7795-event-20261202"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "7795-event-20261202",
+          "title": "代重要子公司日本Nikko-Materials Co., Ltd.公告自地委建廠房總預算增加案",
+          "publisher": "長廣／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-02",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+          "file_sha256": "ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+          "json_pointers": [
+            "/events/19"
+          ],
+          "event_keys": [
+            "7795.TW|2026-12-02|150849|1"
+          ],
+          "read_scope": "所列公告完整正文；同一投資與融資案合併比對"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件更新完整基線_20261203_7795.json",
+      "research_completed_at": "2026-12-03T14:16:17.619401+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "7795.TW|2026-12-02|150849|1",
+      "event_keys": [
+        "7795.TW|2026-12-02|150849|1"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-material-events-v1-6446-developments",
+      "task_id": "change-6446.TW|2026-12-02|173308|1",
+      "project_id": "6446-besremi-argentina-et",
+      "company_code": "6446",
+      "company_name": "藥華藥",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_overview_version": "sha256:aaa3d188a4b3c61c8521e1650eaf2548e4ca85c37bfc193b0834f1a99bacfe13",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "old_content": null,
+      "new_content": {
+        "text": "12/2藥華藥公告BESREMi（ropeginterferon alfa-2b/P1101）已向阿根廷ANMAT提出原發性血小板過多症（ET）新增適應症申請，下一階段為主管機關審查，時間與是否核准以正式通知為準。這是提出申請，不是已取得阿根廷ET上市核准或已開始該適應症銷售。\n公司稱阿根廷成人真性紅血球增多症（PV）已於2025/6核准，PV與本次ET不能混為同一核准範圍；2023已授權Pint-Pharma在包括阿根廷等拉美市場申請與商業化，屬既有合作延伸。公司因市場行銷策略未公開累積研發費用，未揭此案新增授權金、上市價格、營收或獲利時程，不以他國已准ET推定阿根廷必准。研究更新地區/適應症矩陣及審查進度，保留核准及商用風險，非臨床療效或個人用藥建議。",
+        "period": "2026-12-02官方公告時點",
+        "sources": [
+          "6446-event-20261202"
+        ],
+        "scope": "material_event_increment_only",
+        "projects": [
+          {
+            "project_id": "6446-besremi-argentina-et",
+            "name": "阿根廷BESREMi新增ET適應症申請",
+            "type": "實質進度更新",
+            "status": "董事會/申請/修正階段；詳正文未完成條件",
+            "uses_and_customers": "見正文；未揭具名新增採購客戶",
+            "commercial_timing": "未揭露確定商用日",
+            "revenue_contribution": "未揭露，投資額/申請非收入",
+            "sources": [
+              "6446-event-20261202"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "6446-event-20261202",
+          "title": "本公司新藥BESREMi（Ropeginterferon alfa-2b）向 阿根廷國家藥品、食品暨醫療科技管理局（ANMAT）申請 新增適應症，新增適應症為原發性血小板過多症（ET）",
+          "publisher": "藥華藥／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-02",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+          "file_sha256": "ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+          "json_pointers": [
+            "/events/53"
+          ],
+          "event_keys": [
+            "6446.TW|2026-12-02|173308|1"
+          ],
+          "read_scope": "所列公告完整正文；同一投資與融資案合併比對"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件更新完整基線_20261203_6446.json",
+      "research_completed_at": "2026-12-03T14:16:17.619401+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "6446.TW|2026-12-02|173308|1",
+      "event_keys": [
+        "6446.TW|2026-12-02|173308|1"
+      ]
+    }
+  ],
+  "before_official_records": {
+    "2317.TW": {
+      "name": "鴻海",
+      "reviewed_at": "2026-10-02",
+      "sources": {
+        "fy": {
+          "title": "2025 全年與第四季財報新聞稿",
+          "url": "https://www.honhai.com/en-us/press-center/events/foxconn-events/1978",
+          "publisher": "鴻海",
+          "published_at": "2026-03-16",
+          "accessed_at": "2026-10-02"
+        },
+        "q2": {
+          "title": "2025 第二季財報及 AI 基礎建設布局",
+          "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/1812",
+          "publisher": "鴻海",
+          "published_at": "2025-08-14",
+          "accessed_at": "2026-10-02"
+        },
+        "2317-official-20261125-63944": {
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "title": "公告本公司第115年度海外第一次無擔保可轉換公司債 完成定價",
+          "publisher": "公開資訊觀測站／公司公告",
+          "published_at": "2026-11-25",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-25-官方監看/區間公告及正文.json",
+          "json_pointer": "/events/5",
+          "official_statement": "公開資訊觀測站 本資料由 (上市公司) 2317 鴻海 公司提供 序號 1 發言日期 115/11/25 發言時間 06:39:44 發言人 巫俊毅 發言人職稱 副總經理 發言人電話 2268-3466 主旨 公告本公司第115年度海外第一次無擔保可轉換公司債 完成定價 符合條款 第 51 款 事實發生日 115/11/24 說明 1.事實發生日:115/11/24 2.公司名稱:鴻海精密工業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:本公司115年度海外第一次無擔保轉換公司債完成定價 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項): 依據：金融監督管理委員會民國115年8月17日金管證發字第1150351914號函及民國 115年11月12日金管證發字第1150360760號函 公告事項： 一、海外公司債發行總額、債券每張金額、發行價格及預定發行日期： 本次發行總額：美金1,250,000,000元 債券每張面額：美金200,000元或如超過美金200,000元，為美金100,000元的整數倍數 發行價格：依面額100%發行 預定發行日期：115年12月1日 二、發行利率：票面利率為年利率0% 三、海外公司債償還方法及期限： (一)償還方法：除本公司債已被提前贖回、購回並經註銷或債券持有人行使轉換權利 情況外，本公司債於到期日，將由本公司依面額加計年利率1.95%之收益率(每半年計 息一次)，以美金將本公司債全數償還。 (二)期限：自發行日起滿五年之日為到期日，到期日為120年12月1日。 四、轉換辦法及重要約定事項： (一)轉換標的：債券持有人得於轉換期間內(定義如後)，按轉換價格，申請將本公司 債轉換為本公司新發行之普通股。 (二)轉換期間：除已提前贖回、購回並經註銷、債券持有人行使轉換權、法令規定及 本公司債受託契約(以下簡稱「受託契約」)另行約定之停止過戶期間外，於本公司債 發行日後屆滿三個月之翌日起至(1)到期日前30日止或(2)債券持有人行使賣回權之日 或本公司行使贖回權之日(不含到期日)前第5個營業日止，債券持有人得向本公司請 求將本公司債轉換為本公司新發行之普通股股份。 前項依法停止過戶期間不得轉換之限制，不包括股東常會及股東臨時會之停止過戶期 間，其餘現行法令規定之停止過戶期間如下： 1.如本公司辦理無償配股、配發現金股息或現金增資時，自本公司無償配股停止過戶 日首日、現金股息停止過戶日首日或現金增資認股停止過戶日首日前十五個營業日起 ，至前述權利分派基準日止。 2.如本公司辦理減資，自本公司辦理減資之減資基準日起至減資換發股票開始交易日 前一日止。 3.如本公司辦理股票變更面額，自本公司辦理股票變更面額之停止轉換起始日至新股 換發股票開始交易日前一日止。 4.其他依中華民國法律或台灣證券交易所規定之停止過戶期間。 前述有關中華民國停止過戶期間之法令如有變更時，應依修訂後法令理。 (三)轉換價格：新台幣260.48元。 (四)轉換普通股股數：轉換時，以本公司債發行面額乘以定價日決定之新台幣兌美金 匯率(訂為1美元兌換新台幣32.946元，下稱「固定匯率」)，再除以請求轉換時之每 股轉換價格，計算出可轉換為本公司之普通股股數。如有不足一股時，其餘數將以現 金支付，計算至新台幣元為止，以下四捨五入。 (五)轉換價格之調整：轉換價格應依受託契約相關反稀釋條款調整之。 (六)債券持有人賣回權：除下列情事發生，債券持有人不得要求本公司於到期日前將 其持有之本公司債贖回。 1.本公司之普通股股票於台灣證券交易所終止上市時，債券持有人得請求本公司依提 前賣回價格（定義如後）將持有之本公司債全部而非部分贖回。 2.本公司有受託契約所定義之控制權變動之情事，債券持有人得要求本公司以提前賣 回價格（定義如後）將持有之本公司債全部而非部分贖回。 3. 如本公司債發行天期逾三年者，除已被提前贖回、買回並經註銷或債券持有人行 使轉換權外，債券持有人得於本公司債發行第二周年日及第四周年日，要求發行公司 以提前賣回價格將本公司債全部或部分贖回。 提前賣回價格為本公司債於前述相關事項發生時，本公司依本公司債之債券面額加計 年利率1.95%之收益率（每半年計算一次），以發行日到相關事項發生時當天之經過 日數（依每年360日及每月30日為基礎）計算的金額。 (七)本公司贖回權： 本公司於下列情況，得提前贖回本公司債： 1.在發行第三年週年日起，如本公司普通股在台灣證券交易所之收盤價格連續二十個 交易日（如遇除權或除息者，於除權或除息交易日至除權或除息基準日之間，採用之 收盤價格，應先設算為除權或除息前之價格）達提前贖回金額（定義如後）乘以當時 轉換價格再除以本公司債面額後所得總數之150%時，本公司得以提前贖回金額將本公 司債全部或部分贖回； 2.超過百分之九十之本公司債已被贖回、購回並經註銷或經債券持有人行使轉換權利 時，本公司得以提前贖回金額（定義如後）將本公司債全部而非部分贖回； 3.當中華民國稅務法令變更，致使本公司於發行日後因本公司債而稅務負擔增加或必 須支付額外之利息費用或增加成本時，本公司得以提前贖回金額（定義如後）將本公 司債全部而非部分贖回。公司債持有人得選擇不由本公司提前贖回其持有之本公司債 ，但作此選擇之公司債持有人即不得享有任何額外之金額或額外稅賦之補償。 提前贖回金額為本公司債於前述相關事項發生時，本公司依本公司債之債券面額加計 年利率1.95%之收益率（每半年計息一次），以發行日到相關事項發生時當天之經過 日數（依每年360日及每月30日為基礎）計算的金額。 五、發行及交易地點:新加坡交易所 六、資金運用計劃及預計可能產生效益： (一)資金運用計畫：支應海外購料所需資金 (二)預計產生效益：減少利息支出 七、對股東權益之主要影響： 本次所發行之海外無擔保轉換公司債若於今年度全數轉換，股本稀釋比率約為1.11%， 對原股東股權稀釋比例效果尚屬有限。 以上資料均由各公司依發言當時所屬市場別之規定申報後，由本系統對外公佈，資料如有虛偽不實，均由該公司負責。",
+          "official_request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "63944",
+            "spoke_date": "20261125",
+            "co_id": "2317",
+            "TYPEK": "sii"
+          },
+          "published_timestamp": "2026-11-25T06:39:44+08:00"
+        }
+      },
+      "business": {
+        "text": "電子製造與系統整合業務涵蓋雲端網路、智慧消費電子、電腦與零組件；AI 伺服器為近年的重要業務。",
+        "period": "2025 年營運回顧",
+        "sources": [
+          "fy",
+          "q2"
+        ]
+      },
+      "earnings": {
+        "text": "2025 年歸屬母公司淨利約 1,893 億元，EPS 13.61 元。2025 Q4 雲端網路產品營收首度在消費電子旺季超過智慧消費電子；這代表營收結構改變，不能直接推算兩者獲利占比。",
+        "period": "2025 年／2025 Q4",
+        "sources": [
+          "fy"
+        ]
+      },
+      "transition": {
+        "text": "公司將 AI 列為新五年轉型策略的核心，從電子代工延伸到 AI 伺服器及資料中心整合。轉型方向已提出，成果仍須持續對照財報。\n\n2026/11/25公告、11/24定價之海外可轉債：發行總額12.5億美元，面額20萬美元或更高10萬美元倍數，按面額100%發行；票息0%，但到期／約定賣回採年收益率1.95%、半年複利，零票息不代表資金成本為零。預訂2026/12/1發行、2031/12/1到期，為五年期；用途為海外採購資金，擬於新加坡交易所掛牌。\n轉換條件：每股轉換價新臺幣260.48元，固定匯率每美元32.946元；以新發普通股交付，發行滿三個月後可依條件轉換。公司估計若全數轉換，當年度股本稀釋比率約1.11%，這是有條件公司估計，不是已發生轉換或研究端新計算。第二、第四週年及下市／控制權變更等依條款可賣回，價格按本金及約定收益率；發行滿三年後連續20交易日股價達「提前贖回金額乘當時轉換價格、除債券面額」所得數的150%等條件可贖回，並非公司無條件隨時撤債。\n研究影響：應更新融資成本、外幣債務／潛在股權稀釋與資金時程；截至固定截止僅定價且發行日未到，不稱已收足現金、已完成轉股或用募資額當營收。實際發行、採購支用及未來轉換依後續公告；不以AI策略推測款項全部投向特定AI訂單。",
+        "period": "2026-03 策略說明；2026-11-25實質事件增補",
+        "sources": [
+          "fy",
+          "2317-official-20261125-63944"
+        ],
+        "event_id": "2317-20261125-overseas-cb-pricing",
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-material-events-v4-2317-transition",
+        "research_completion": "event_lookup_complete_with_disclosed_gaps"
+      },
+      "developments": {
+        "text": "2025 年公告與東元合作發展模組化資料中心方案，並規劃活化俄亥俄州基地生產雲端網路產品；此處記錄公告計畫，尚未核實後續完工及營收貢獻。",
+        "period": "2025-08 公告",
+        "sources": [
+          "q2"
+        ]
+      },
+      "limitations": [
+        "本輪以 2025 全年與部分公告建立初稿；2026 半年報及完整近三年比較尚待補齊。",
+        "產品類別營收並非產品類別淨利，未取得完整分部獲利拆解。"
+      ]
+    },
+    "3311.TW": null,
+    "7795.TW": null,
+    "6446.TW": null
+  },
+  "before_overviews": {
+    "2317.TW": {
+      "name": "鴻海",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "臺灣50業務",
+      "source_row": 9,
+      "business": "電子製造服務，涵蓋消費電子、運算、雲端網路及零組件",
+      "direction": "GPU／ASIC AI伺服器、美國產能及電動車布局",
+      "profit_mechanism": "製造與系統整合毛利；大量營收不代表同幅淨利增長",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "本次財務篩選未觸發；非無風險認定",
+      "urls": [
+        "https://www.honhai.com.tw/zh-tw/press-center/press-releases/latest-news/2094",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 68596.15493,
+        "fy2025": 81031.04763,
+        "q32025": 20589.491270000002,
+        "q42025": 26063.72027,
+        "q12026": 21195.33391,
+        "q22026": 25258.944330000002,
+        "ttm": 93107.48978,
+        "h1_operating_profit": 1704.51721,
+        "h1_nonoperating": -15.54101,
+        "h1_pretax": 1688.9761999999998,
+        "h1_parent_profit": 1098.9322,
+        "h1_operating_margin": 0.0366923623523722,
+        "h1_nonoperating_share": -0.00920143812565269,
+        "fy2025_parent_profit": 1893.5385199999998,
+        "q22026_parent_profit": 599.73771,
+        "screening": "未觸發本次篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 46454.27824,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 68596.15493,
+            "net_income": 1527.0506599999999,
+            "eps": 11.01,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 34377.836090000004,
+            "net_income": 864.68612,
+            "eps": 6.23,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 54967.32736,
+            "net_income": 1441.4139699999998,
+            "eps": 10.38,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 81031.04763,
+            "net_income": 1893.5385199999998,
+            "eps": 13.610000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 21195.33391,
+            "net_income": 499.19449,
+            "eps": 3.56,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 46454.27824,
+            "net_income": 1098.9322,
+            "eps": 7.84,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 7.34,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 10.05,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 10.21,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 10.25,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 20589.49127,
+              "eps": 4.15,
+              "net_income": 576.7278499999999
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 26063.720269999998,
+              "eps": 3.2300000000000004,
+              "net_income": 452.12455
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 21195.33391,
+              "eps": 3.56,
+              "net_income": 499.19449
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 25258.94433,
+              "eps": 4.279999999999999,
+              "net_income": 599.73771
+            }
+          ],
+          "ttms": 93107.48978,
+          "ttm_eps": 15.220000000000002,
+          "ttm_parent_profit": 2127.7846,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 93,107.49 億元；每股盈餘 15.22 元；歸母淨利 2,127.78 億元。營收未扣成本與費用，不等於獲利。獲利機制：製造與系統整合毛利；大量營收不代表同幅淨利增長。",
+      "events": [
+        {
+          "event_id": "2317-20261125-overseas-cb-pricing",
+          "type": "海外可轉債定價與稀釋條件",
+          "period": "2026-11-25公告、11/24定價",
+          "status": "決議／定價階段；交付、付款、發行與轉換按公告條件追蹤。",
+          "text": "2026/11/25公告、11/24定價之海外可轉債：發行總額12.5億美元，面額20萬美元或更高10萬美元倍數，按面額100%發行；票息0%，但到期／約定賣回採年收益率1.95%、半年複利，零票息不代表資金成本為零。預訂2026/12/1發行、2031/12/1到期，為五年期；用途為海外採購資金，擬於新加坡交易所掛牌。\n轉換條件：每股轉換價新臺幣260.48元，固定匯率每美元32.946元；以新發普通股交付，發行滿三個月後可依條件轉換。公司估計若全數轉換，當年度股本稀釋比率約1.11%，這是有條件公司估計，不是已發生轉換或研究端新計算。第二、第四週年及下市／控制權變更等依條款可賣回，價格按本金及約定收益率；發行滿三年後連續20交易日股價達「提前贖回金額乘當時轉換價格、除債券面額」所得數的150%等條件可贖回，並非公司無條件隨時撤債。\n研究影響：應更新融資成本、外幣債務／潛在股權稀釋與資金時程；截至固定截止僅定價且發行日未到，不稱已收足現金、已完成轉股或用募資額當營收。實際發行、採購支用及未來轉換依後續公告；不以AI策略推測款項全部投向特定AI訂單。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t05st01"
+          ],
+          "event_date": "2026-11-25",
+          "reviewed_at": "2026-11-25",
+          "batch_id": "research-20261125-material-events-v4"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "法人共識（媒體轉載FactSet）",
+          "period": "2026全年",
+          "scope": "合併營收",
+          "unit": "新台幣億元",
+          "low": 107680.4266,
+          "high": null,
+          "published_at": "2026-08-13",
+          "limitations": "中位數107680.4266億元，最低97120.3736、最高112697.116；非公司財測。來源較早者更新未確認，不可稱10月最新共識。",
+          "urls": [
+            "https://news.cnyes.com/news/print/6575035"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "type": "公司定性展望",
+          "period": "2026全年",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": "2026-08-12",
+          "limitations": "全年強勁成長；此來源未給可用整體營收金額",
+          "urls": [
+            "https://www.honhai.com.tw/zh-tw/press-center/press-releases/latest-news/2094"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "2317",
+            "name": "鴻海",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 56225.76474,
+            "liabilities": 35029.8889,
+            "equity": 21195.87584,
+            "parent_equity": 19079.36607,
+            "cash": 9630.02077,
+            "current_assets": 43784.73822,
+            "current_liabilities": 30774.771920000003,
+            "listed_borrowings": 12402.2733,
+            "listed_leases": 418.38471,
+            "operating_cashflow": -691.2228299999999,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2330&companyId=2454&companyId=2308&companyId=2317&companyId=3711",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2330&companyId=2454&companyId=2308&companyId=2317&companyId=3711",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "2317",
+            "name": "鴻海",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 51046.72223,
+            "liabilities": 31339.08868,
+            "equity": 19707.633550000002,
+            "parent_equity": 17727.71627,
+            "cash": 10164.39967,
+            "current_assets": 39618.27499,
+            "current_liabilities": 27108.48518,
+            "listed_borrowings": 12053.34727,
+            "listed_leases": 399.66794,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2330&companyId=2454&companyId=2308&companyId=2317&companyId=3711",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2330&companyId=2454&companyId=2308&companyId=2317&companyId=3711",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    },
+    "3311.TW": {
+      "name": "閎暉",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "其他上市業務",
+      "source_row": 551,
+      "business": "機構件及人機介面相關產品",
+      "direction": "日本FDK能源電力投資，2026年8月認購可轉債；最新持股與合併方式待核",
+      "profit_mechanism": "機構產品毛利及投資收益；FDK不能未核就全部併入營收",
+      "status": "業務概述已整理；新案細節待補核",
+      "screening": "H1業外占稅前利益≥50%；策略投資／可轉換公司債",
+      "urls": [
+        "https://www.silitech.com/ch/Aboutus_detail.aspx?ID=9bda6802-c07a-4b8d-a745-3f13f772248c",
+        "https://www.silitech.com/ch/news.aspx",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 24.142030000000002,
+        "fy2025": 23.45073,
+        "q32025": 6.14647,
+        "q42025": 5.30802,
+        "q12026": 5.27357,
+        "q22026": 6.57491,
+        "ttm": 23.302970000000002,
+        "h1_operating_profit": -0.04109,
+        "h1_nonoperating": 0.9046200000000001,
+        "h1_pretax": 0.86353,
+        "h1_parent_profit": 0.8443200000000001,
+        "h1_operating_margin": -0.00346795538330655,
+        "h1_nonoperating_share": 1.04758375505194,
+        "fy2025_parent_profit": 1.34332,
+        "q22026_parent_profit": 0.34577,
+        "screening": "H1業外占稅前利益≥50%",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 11.84848,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 24.142030000000002,
+            "net_income": 0.55078,
+            "eps": 0.81,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 11.99624,
+            "net_income": 0.37643000000000004,
+            "eps": 0.55,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 18.14271,
+            "net_income": 0.8459200000000001,
+            "eps": 1.15,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 23.45073,
+            "net_income": 1.34332,
+            "eps": 1.67,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 5.27357,
+            "net_income": 0.49855000000000005,
+            "eps": 0.5,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 11.84848,
+            "net_income": 0.8443200000000001,
+            "eps": 0.8400000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": -6.1,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 0.94,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 1.47,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 1.75,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 6.146470000000001,
+              "eps": 0.5999999999999999,
+              "net_income": 0.4694900000000001
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 5.308019999999999,
+              "eps": 0.52,
+              "net_income": 0.49739999999999995
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 5.27357,
+              "eps": 0.5,
+              "net_income": 0.49855000000000005
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 6.57491,
+              "eps": 0.3400000000000001,
+              "net_income": 0.34577
+            }
+          ],
+          "ttms": 23.302970000000002,
+          "ttm_eps": 1.9599999999999997,
+          "ttm_parent_profit": 1.81121,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 23.30 億元；每股盈餘 1.96 元；歸母淨利 1.81 億元。營收未扣成本與費用，不等於獲利。獲利機制：機構產品毛利及投資收益；FDK不能未核就全部併入營收。",
+      "events": [
+        {
+          "period": "2026-08-26",
+          "type": "策略投資／可轉換公司債",
+          "status": "公司公告標題確認；執行金額與合併方式待核",
+          "text": "認購日本FDK可轉換公司債深化能源布局；2025公開收購原擬45%不能直接當最新持股或已全額合併營收。",
+          "urls": [
+            "https://www.silitech.com/ch/news.aspx"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026H1",
+          "type": "業外占比高",
+          "status": "數值篩選；原因待核對",
+          "text": "業外淨額0.90億元，占稅前利益104.8%；並不代表全為一次性利益。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.silitech.com/ch/Aboutus_detail.aspx?ID=9bda6802-c07a-4b8d-a745-3f13f772248c",
+            "https://www.silitech.com/ch/news.aspx"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "3311",
+            "name": "閎暉",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 52.0722,
+            "liabilities": 15.51629,
+            "equity": 36.555910000000004,
+            "parent_equity": 36.555910000000004,
+            "cash": 6.17061,
+            "current_assets": 15.443150000000001,
+            "current_liabilities": 14.80702,
+            "listed_borrowings": 7.1,
+            "listed_leases": 0.0,
+            "operating_cashflow": -0.8086200000000001,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=3311&companyId=3312&companyId=3321&companyId=3338&companyId=3346",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=3311&companyId=3312&companyId=3321&companyId=3338&companyId=3346",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "3311",
+            "name": "閎暉",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 50.14821,
+            "liabilities": 13.761790000000001,
+            "equity": 36.38642,
+            "parent_equity": 36.38642,
+            "cash": 6.98646,
+            "current_assets": 16.463060000000002,
+            "current_liabilities": 13.05261,
+            "listed_borrowings": 6.3,
+            "listed_leases": 0.0,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=3311&companyId=3312&companyId=3321&companyId=3338&companyId=3346",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=3311&companyId=3312&companyId=3321&companyId=3338&companyId=3346",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    },
+    "7795.TW": {
+      "name": "長廣",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "其他上市業務",
+      "source_row": 936,
+      "business": "IC載板及電路板真空壓膜設備",
+      "direction": "多段式真空壓膜、自動切膜預貼及先進載板應用延伸；新品收入另核",
+      "profit_mechanism": "設備及售後服務毛利；驗收、技術規格、研發及客戶擴產影響",
+      "status": "業務概述已整理；新案細節待補核",
+      "screening": "本次財務篩選未觸發；非無風險認定",
+      "urls": [
+        "https://www.eternal-epm.com/zh-hans/products-services/",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 22.33812,
+        "fy2025": 18.9789,
+        "q32025": 3.98009,
+        "q42025": 6.34995,
+        "q12026": 4.17748,
+        "q22026": 4.7245,
+        "ttm": 19.232020000000002,
+        "h1_operating_profit": 1.39188,
+        "h1_nonoperating": 0.06659999999999999,
+        "h1_pretax": 1.45848,
+        "h1_parent_profit": 0.69062,
+        "h1_operating_margin": 0.156356226367617,
+        "h1_nonoperating_share": 0.0456639789369755,
+        "fy2025_parent_profit": 2.19974,
+        "q22026_parent_profit": 0.52964,
+        "screening": "未觸發本次篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 8.90198,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 22.33812,
+            "net_income": 2.98754,
+            "eps": 4.22,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 8.648859999999999,
+            "net_income": 1.11143,
+            "eps": 1.57,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 12.62895,
+            "net_income": 1.41342,
+            "eps": 2.0,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 18.9789,
+            "net_income": 2.19974,
+            "eps": 3.11,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 4.17748,
+            "net_income": 0.16098,
+            "eps": 0.21000000000000002,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 8.90198,
+            "net_income": 0.69062,
+            "eps": 0.8800000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2022-Q4": {
+            "eps": 17.33,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 5.66,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 3.9800900000000006,
+              "eps": 0.42999999999999994,
+              "net_income": 0.30199
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 6.34995,
+              "eps": 1.1099999999999999,
+              "net_income": 0.7863199999999999
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 4.17748,
+              "eps": 0.21000000000000002,
+              "net_income": 0.16098
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 4.7245,
+              "eps": 0.6700000000000002,
+              "net_income": 0.52964
+            }
+          ],
+          "ttms": 19.23202,
+          "ttm_eps": 2.42,
+          "ttm_parent_profit": 1.77893,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 19.23 億元；每股盈餘 2.42 元；歸母淨利 1.78 億元。營收未扣成本與費用，不等於獲利。獲利機制：設備及售後服務毛利；驗收、技術規格、研發及客戶擴產影響。",
+      "events": [],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.eternal-epm.com/zh-hans/products-services/"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "7795",
+            "name": "長廣",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 40.16816,
+            "liabilities": 11.74685,
+            "equity": 28.421310000000002,
+            "parent_equity": 28.421310000000002,
+            "cash": 23.43589,
+            "current_assets": 36.66762,
+            "current_liabilities": 8.47383,
+            "listed_borrowings": 0.54235,
+            "listed_leases": 1.22581,
+            "operating_cashflow": 3.21612,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=7795&companyId=7799&companyId=7803&companyId=7812&companyId=7818",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=7795&companyId=7799&companyId=7803&companyId=7812&companyId=7818",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "7795",
+            "name": "長廣",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 25.82444,
+            "liabilities": 9.93367,
+            "equity": 15.89077,
+            "parent_equity": 15.89077,
+            "cash": 11.3192,
+            "current_assets": 22.6808,
+            "current_liabilities": 7.00092,
+            "listed_borrowings": 2.83818,
+            "listed_leases": 1.11802,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=7795&companyId=7799&companyId=7803&companyId=7812&companyId=7818",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=7795&companyId=7799&companyId=7803&companyId=7812&companyId=7818",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    },
+    "6446.TW": {
+      "name": "藥華藥",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "臺灣50業務",
+      "source_row": 45,
+      "business": "新藥研發與BESREMi等藥品商業化",
+      "direction": "2026年8月公司公告美國BESREMi ET核准；加拿大布局及新劑型",
+      "profit_mechanism": "藥品銷售毛利，扣除研發及商業化費用；核准不等於立即實現預估營收",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "H1業外增幅篩選；藥品核准／收購；併購；產品核准",
+      "urls": [
+        "https://us.pharmaessentia.com/news/",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 97.34814,
+        "fy2025": 156.34777,
+        "q32025": 38.93772,
+        "q42025": 48.812380000000005,
+        "q12026": 51.21378,
+        "q22026": 68.55431,
+        "ttm": 207.51819,
+        "h1_operating_profit": 52.4249,
+        "h1_nonoperating": 2.91693,
+        "h1_pretax": 55.34183,
+        "h1_parent_profit": 46.79591,
+        "h1_operating_margin": 0.43772009723124106,
+        "h1_nonoperating_share": 0.0527075089493788,
+        "fy2025_parent_profit": 50.45167,
+        "q22026_parent_profit": 25.29964,
+        "screening": "H1業外增幅篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 119.76809,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 97.34814,
+            "net_income": 29.65503,
+            "eps": 8.96,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 68.59767000000001,
+            "net_income": 20.95808,
+            "eps": 6.3,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 107.53538999999999,
+            "net_income": 35.68885,
+            "eps": 9.66,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 156.34777,
+            "net_income": 50.45167,
+            "eps": 13.64,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 51.21378,
+            "net_income": 21.49627,
+            "eps": 5.79,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 119.76809,
+            "net_income": 46.79591,
+            "eps": 11.35,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": -8.04,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": -10.8,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": -4.84,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": -1.93,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 38.937719999999985,
+              "eps": 3.3600000000000003,
+              "net_income": 14.730770000000003
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 48.812380000000005,
+              "eps": 3.9800000000000004,
+              "net_income": 14.762819999999998
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 51.21378,
+              "eps": 5.79,
+              "net_income": 21.49627
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 68.55431,
+              "eps": 5.56,
+              "net_income": 25.29964
+            }
+          ],
+          "ttms": 207.51819,
+          "ttm_eps": 18.69,
+          "ttm_parent_profit": 76.2895,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 207.52 億元；每股盈餘 18.69 元；歸母淨利 76.29 億元。營收未扣成本與費用，不等於獲利。獲利機制：藥品銷售毛利，扣除研發及商業化費用；核准不等於立即實現預估營收。",
+      "events": [
+        {
+          "period": "2026-08-31",
+          "type": "藥品核准／收購",
+          "status": "已核對公司新聞",
+          "text": "公司公告BESREMi於美國新增ET適應症核准；6月另公告收購加拿大FORUS。核准與商業化營收需分開追蹤。",
+          "urls": [
+            "https://us.pharmaessentia.com/news/"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026-06-11",
+          "type": "併購",
+          "status": "公司已公告；合併時點另核",
+          "text": "公告取得加拿大FORUS 100%股權，交易估值3650萬美元，擴充當地通路。團隊過往累積銷售未當公司本期收入。",
+          "urls": [
+            "https://us.pharmaessentia.com/pharmaessentia-expands-north-american-commercial-footprint-with-acquisition-of-canadian-partner-forus-therapeutics/"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026-08-31",
+          "type": "產品核准",
+          "status": "公司公告美國核准；收入另核",
+          "text": "公司公告BESREMi成人ET適應症获FDA核准。與既有PV適應症分開；核准及可供應並非已實現新增收入。",
+          "urls": [
+            "https://us.pharmaessentia.com/fda-approves-pharmaessentias-besremi-ropeginterferon-alfa-2b-njft-for-adults-with-essential-thrombocythemia-a-rare-blood-cancer/"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026H1 vs 2025H1",
+          "type": "業外增加",
+          "status": "數值篩選；原因待核對",
+          "text": "業外由-6.45億元變為2.92億元；增額≥1億元且超過去年絕對值。未確認全屬非經常性。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://us.pharmaessentia.com/news/"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "6446",
+            "name": "藥華藥",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 441.10958,
+            "liabilities": 72.94881000000001,
+            "equity": 368.16077,
+            "parent_equity": 368.16077,
+            "cash": 244.70683,
+            "current_assets": 335.8888,
+            "current_liabilities": 63.63881,
+            "listed_borrowings": 0.41845000000000004,
+            "listed_leases": 9.7409,
+            "operating_cashflow": 41.28873,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=4958&companyId=2892&companyId=2880&companyId=2368&companyId=6446",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=4958&companyId=2892&companyId=2880&companyId=2368&companyId=6446",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "6446",
+            "name": "藥華藥",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 374.11294,
+            "liabilities": 54.35963,
+            "equity": 319.75331,
+            "parent_equity": 319.75331,
+            "cash": 226.92972,
+            "current_assets": 290.43718,
+            "current_liabilities": 46.807030000000005,
+            "listed_borrowings": 0.44834,
+            "listed_leases": 8.0522,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=4958&companyId=2892&companyId=2880&companyId=2368&companyId=6446",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=4958&companyId=2892&companyId=2880&companyId=2368&companyId=6446",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "2317.TW": "sha256:8a9bbdc5a07b5225002f9466e28274de333b79e64e3d3dc7c2b8ea2bc92af0b4",
+    "3311.TW": "sha256:5d204cced7943994fb72129d15105bde8cbac8e46491a514d6453c821fa72875",
+    "7795.TW": "sha256:0d1a93ea1b7c2941a1a750ccd42a100bde9be0c404295d13a64df793a3ebe397",
+    "6446.TW": "sha256:e295781a4d59e1f24400ba88d500abf61dd28c15b15bb7d32ede99b8e2edd2b0"
+  },
+  "official_source_verification": [
+    {
+      "source_id": "2317-event-20261202",
+      "source_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+      "source_sha256": "sha256:ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+      "event_keys_matched": [
+        "2317.TW|2026-12-02|181350|1"
+      ],
+      "statement_sha256": [
+        "sha256:5a6d2e4d4096b585754fe2e591d3fda04da3f2b9f3bf3e5052d063422fbe588e"
+      ]
+    },
+    {
+      "source_id": "3311-event-20261202",
+      "source_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+      "source_sha256": "sha256:ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+      "event_keys_matched": [
+        "3311.TW|2026-12-02|190645|1",
+        "3311.TW|2026-12-02|190712|2",
+        "3311.TW|2026-12-02|190736|3",
+        "3311.TW|2026-12-02|190755|4"
+      ],
+      "statement_sha256": [
+        "sha256:e49854a5b7341b6537b8ac895d7ee9c4a77524f0d8e03af4039a771b3b90a8ac",
+        "sha256:ab88224cae2b187f11b3f5bcb3e3b5721a23cdc2db5449ccec23ca1ef6c45704",
+        "sha256:70e63c69990b5c489f17d41fa326d774c6babe7bc5546f10cc387c354cba91d1",
+        "sha256:5a0452f6668bf40bff10e3971a0854da50f28140be7f79cad8d8289662a741f5"
+      ]
+    },
+    {
+      "source_id": "7795-event-20261202",
+      "source_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+      "source_sha256": "sha256:ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+      "event_keys_matched": [
+        "7795.TW|2026-12-02|150849|1"
+      ],
+      "statement_sha256": [
+        "sha256:e409cff4107dc7a013a36fbe0f770b1f88656d8140b7fafc6b0fcbce9241b847"
+      ]
+    },
+    {
+      "source_id": "6446-event-20261202",
+      "source_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-官方監看/區間公告及正文.json",
+      "source_sha256": "sha256:ee9816ad2e233190e16d534d41482b13d46f0ff68c615fdd5047f6f5ffb77b4a",
+      "event_keys_matched": [
+        "6446.TW|2026-12-02|173308|1"
+      ],
+      "statement_sha256": [
+        "sha256:ddfa9efd6ecb60078a2b52b92dda96b7d8fb6d5c7c1d10e45007e34e657fafd7"
+      ]
+    }
+  ],
+  "adoption_rules": {
+    "only_delivered_sections_changed": true,
+    "prior_text_sources_projects_preserved": true,
+    "company_reviewed_at_preserved": true,
+    "whole_company_count": 0,
+    "company_event_count": 4,
+    "underlying_event_count": 4,
+    "announcements": 7,
+    "unverified_55GB_claim_not_fact": true,
+    "3311_capital_par_not_proceeds": true,
+    "7795_budget_revision_not_second_factory": true,
+    "6446_application_not_approval": true,
+    "cutoff_not_advanced": true
+  }
+}
