@@ -1,0 +1,804 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261203-1707-v1",
+    "ready": true,
+    "created_at": "2026-12-03T13:49:30.449160+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:9114fd87cedd571b29445122efeaa49f6b5a70d712a53567f4433b429acf4772",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "fixed_project_count": 11,
+    "validation": {
+      "official_sources_read": true,
+      "baseline_verified": true,
+      "prior_security_event_preserved": true,
+      "clinical_authorization_not_marketing_approval": true,
+      "table_images_verified": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-1707-v1-business",
+      "task_id": "daily-backfill-20261203-min1",
+      "project_id": "1707-company-research",
+      "company_code": "1707",
+      "company_name": "葡萄王",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:3546886f2232c9ffd31b58a533ea1d0ec14b33a85a6452277e7eb23a6e48e352",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:ed29177477c82bfa16fbe4483998e9987d1d9dd63bdedf069b820b26db698fee",
+      "expected_overview_version": "sha256:790814422faf09d812fee627129f22cfbb9ffe7c5d9cdf7a2edcd9dc4984e332",
+      "old_content": {
+        "text": "業務由台灣葡萄王自有保健品牌及 ODM／OEM、葡眾直銷、上海葡萄王組成。上海亦經營飲料食品經銷與自販機。2026 上半年葡眾占合併營收約 73%，台灣母公司與上海約 15%、12%；這是營收結構，並非各業務的獲利占比。",
+        "period": "2026 上半年",
+        "sources": [
+          "ir"
+        ]
+      },
+      "new_content": {
+        "text": "葡萄王的核心為發酵原料、配方與劑型製造及品牌/通路經營。台灣母公司自有保健品牌、ODM/OEM及PIC/S服務；持股60%的葡眾以會員直銷為主要通路；上海葡萄王100%持有，另做飲料食品經銷及智能自販機，不能只當中國保健品工廠。上游膠囊、添加物及包材，中游培養發酵、調合/殺菌與充填包裝，再進代工品牌或直銷零售。康爾喜屬菌叢/消化道保健、995及餐包營養補充、樟芝益等保健飲品，不將保健功能當疾病治療核准。\n年報2025產品類別保健食品76%、代工10%、通路6%、化妝品5%、飲料2%等，與財報直銷/經銷/代工/通路部門及法說三公司口徑不同。H1三事業營收約15%/73%/12%與歸母淨利貢獻約10%/92%/-2%為公司圖表，不混用。Q3部門直銷主要含葡眾及母公司為其研製產品，非單一法人收入。年報無超過10%銷貨客戶，法說P客戶仍匿名。\n同業選擇（研究判斷）：8436大江為保健食品及保養品研製代工，可比較ODM接單與產能；但屬上櫃、通路結構與葡眾直銷不同，不因列同業啟動上櫃全面補齊。1734杏輝為藥品/保健食品/化妝品，可比較製造與研發，但藥品組合不同，不能以其藥品估值直接套葡萄王。",
+        "period": "2025全年；2026H1法說及前三季財報；截至12/3查找之公開計畫",
+        "sources": [
+          "ir",
+          "1707-annual",
+          "1707-q3",
+          "1707-call1",
+          "1707-agm",
+          "1707-peer-tci",
+          "1707-peer-sinphar"
+        ],
+        "limitations": [
+          "GKAC首例收案/臨床結果與商業化未核實，不推上市許可或療效",
+          "逐線驗收、利用率、各新品客戶/營收/利潤未揭露",
+          "9/17獨立原始QA未找到，未看影片；5/26股東會無提問",
+          "既有資安事件保留，未核到最終影響範圍，不推零損失",
+          "年報只讀所列範圍，非178頁全文；無可靠具名法人EPS共識不自估"
+        ],
+        "reviewed_at": "2026-12-03",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1707-annual",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "title": "2025年報",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/annual.pdf",
+          "file_sha256": "fa69b163496adc2c2809e1a6973897def5f5635551272d020ebbca1d3215de93",
+          "read_scope": "PDF147–148、154–155、157、166–168相關業務/產品/原料/財務/資本支出；其餘未冒稱全文"
+        },
+        {
+          "source_id": "1707-q3",
+          "url": "https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/q3.pdf",
+          "file_sha256": "35a82e3c8ae4c663a21ae279f7a5d45db64b4c82dfabdf77f84423fb0b3314dc",
+          "read_scope": "PDF3、5–6、8–9、50–51、53–54全文；54分部表原圖核對；與11/27原件SHA相同"
+        },
+        {
+          "source_id": "1707-call1",
+          "url": "https://www.grapeking.com.tw/investor/conference/download/file1/xV0DbaMeb3KR/2026.pdf",
+          "title": "2026/9/17法說中文簡報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-09-17",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/call1.pdf",
+          "file_sha256": "d96e28ff36724d4e63ccccf8c1fa03fea2cfcdbe3233985f9024c33e144eb75e",
+          "read_scope": "9/17中文31頁全文，4頁事業比重原圖核對，未看影片"
+        },
+        {
+          "source_id": "1707-agm",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/shareholders-meeting/download/L5dypk8W13qa/%E8%91%A1%E8%90%84%E7%8E%8B%E7%94%9F%E6%8A%80%28%E8%82%A1%29%E5%85%AC%E5%8F%B8115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E7%94%A8%E5%8D%B0%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf",
+          "title": "2026/5/26股東會議事錄",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/agm.pdf",
+          "file_sha256": "e53a86d10f01dcb7d345d1bb19c46247f4d6fedbd267f6d1d43d3a17e2abdc41",
+          "read_scope": "1–3頁原圖核讀，明載無股東提問；4頁營業報告，未將28頁附件全數算查核"
+        },
+        {
+          "source_id": "1707-peer-tci",
+          "title": "大江基本資料",
+          "url": "https://www.tci-bio.com/zh-hant/investor/%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99/",
+          "publisher": "大江生醫",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方基本資料中8436上櫃及保健食品/保養品研製銷售定位（網頁查讀）"
+        },
+        {
+          "source_id": "1707-peer-sinphar",
+          "title": "杏輝集團公司介紹",
+          "url": "https://sinphar.com/relation",
+          "publisher": "杏輝",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方1734上市及藥品/保健食品/化妝品業務介紹（網頁查讀）"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1707最新完整基線_20261203_截止132640.json",
+      "research_completed_at": "2026-12-03T13:49:30.449160+08:00",
+      "whole_company_count": 1,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-1707-v1-earnings",
+      "task_id": "daily-backfill-20261203-min1",
+      "project_id": "1707-company-research",
+      "company_code": "1707",
+      "company_name": "葡萄王",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:3546886f2232c9ffd31b58a533ea1d0ec14b33a85a6452277e7eb23a6e48e352",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:345c9c4aa4c4b040109fe8e27ab9133a0f48277df794552d45234706ef682340",
+      "expected_overview_version": "sha256:790814422faf09d812fee627129f22cfbb9ffe7c5d9cdf7a2edcd9dc4984e332",
+      "old_content": {
+        "text": "2023–2025 年合併營收約 106.35、111.60、102.52 億元，歸母淨利約 14.53、14.48、12.18 億元。2026 上半年營收 46.92 億元、營業利益 7.48 億元、歸母淨利 4.07 億元，較去年同期下滑；母公司代工成長仍未抵銷葡眾營收減少。",
+        "period": "2023–2025 年／2026 上半年",
+        "sources": [
+          "ir"
+        ]
+      },
+      "new_content": {
+        "text": "主要獲利仍來自直銷與自有品牌、代工製造的毛利扣除通路獎金及銷管/研發費，而非新藥收入。9月法說稱H1葡眾衰退使集團營收年減2.7%、歸母年減14.9%；台灣代工成長未抵銷直銷下滑。上海H1成長14.8%包含經銷，不全是代工。\n最新Q3原件與11/27留存SHA完全相同，並非本次新更正。前九月營收6840697仟元、營業利益1149949仟元、歸母618598仟元/EPS4.18元；Q3單季歸母211622仟元/EPS1.43元，與累計分開。前九月直銷外部收入4988492仟元/部門利益1035163仟元；代工外部738100仟元（台灣535679、上海202421）/利益36763仟元，去年代工外部787674仟元，不能將H1台灣代工成長直接外推整年前九月集團代工都成長。通路外部649226仟元不是發酵產品新增收入。部門間收入1128191仟元應沖銷。\n營業現金流503122仟元較去年1007823仟元低，支付所得稅710961仟元對比65850仟元、其他應付款變動亦不同，不把現流差全歸因營收。期末現金2763425仟元，並非H1簡報的3539百萬元；9月財報尚未完成工程合約未付17833仟元是承諾，非已付費用。財報核閱結論未列保留事項，核閱不等於年度查核。數字季度銜接與計算仍由網站負責。",
+        "period": "2025全年；2026H1法說及前三季財報；截至12/3查找之公開計畫",
+        "sources": [
+          "ir",
+          "1707-annual",
+          "1707-q3",
+          "1707-call1",
+          "1707-agm",
+          "1707-peer-tci",
+          "1707-peer-sinphar"
+        ],
+        "limitations": [
+          "GKAC首例收案/臨床結果與商業化未核實，不推上市許可或療效",
+          "逐線驗收、利用率、各新品客戶/營收/利潤未揭露",
+          "9/17獨立原始QA未找到，未看影片；5/26股東會無提問",
+          "既有資安事件保留，未核到最終影響範圍，不推零損失",
+          "年報只讀所列範圍，非178頁全文；無可靠具名法人EPS共識不自估"
+        ],
+        "reviewed_at": "2026-12-03",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1707-annual",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "title": "2025年報",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/annual.pdf",
+          "file_sha256": "fa69b163496adc2c2809e1a6973897def5f5635551272d020ebbca1d3215de93",
+          "read_scope": "PDF147–148、154–155、157、166–168相關業務/產品/原料/財務/資本支出；其餘未冒稱全文"
+        },
+        {
+          "source_id": "1707-q3",
+          "url": "https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/q3.pdf",
+          "file_sha256": "35a82e3c8ae4c663a21ae279f7a5d45db64b4c82dfabdf77f84423fb0b3314dc",
+          "read_scope": "PDF3、5–6、8–9、50–51、53–54全文；54分部表原圖核對；與11/27原件SHA相同"
+        },
+        {
+          "source_id": "1707-call1",
+          "url": "https://www.grapeking.com.tw/investor/conference/download/file1/xV0DbaMeb3KR/2026.pdf",
+          "title": "2026/9/17法說中文簡報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-09-17",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/call1.pdf",
+          "file_sha256": "d96e28ff36724d4e63ccccf8c1fa03fea2cfcdbe3233985f9024c33e144eb75e",
+          "read_scope": "9/17中文31頁全文，4頁事業比重原圖核對，未看影片"
+        },
+        {
+          "source_id": "1707-agm",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/shareholders-meeting/download/L5dypk8W13qa/%E8%91%A1%E8%90%84%E7%8E%8B%E7%94%9F%E6%8A%80%28%E8%82%A1%29%E5%85%AC%E5%8F%B8115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E7%94%A8%E5%8D%B0%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf",
+          "title": "2026/5/26股東會議事錄",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/agm.pdf",
+          "file_sha256": "e53a86d10f01dcb7d345d1bb19c46247f4d6fedbd267f6d1d43d3a17e2abdc41",
+          "read_scope": "1–3頁原圖核讀，明載無股東提問；4頁營業報告，未將28頁附件全數算查核"
+        },
+        {
+          "source_id": "1707-peer-tci",
+          "title": "大江基本資料",
+          "url": "https://www.tci-bio.com/zh-hant/investor/%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99/",
+          "publisher": "大江生醫",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方基本資料中8436上櫃及保健食品/保養品研製銷售定位（網頁查讀）"
+        },
+        {
+          "source_id": "1707-peer-sinphar",
+          "title": "杏輝集團公司介紹",
+          "url": "https://sinphar.com/relation",
+          "publisher": "杏輝",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方1734上市及藥品/保健食品/化妝品業務介紹（網頁查讀）"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1707最新完整基線_20261203_截止132640.json",
+      "research_completed_at": "2026-12-03T13:49:30.449160+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-1707-v1-developments",
+      "task_id": "daily-backfill-20261203-min1",
+      "project_id": "1707-company-research",
+      "company_code": "1707",
+      "company_name": "葡萄王",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:3546886f2232c9ffd31b58a533ea1d0ec14b33a85a6452277e7eb23a6e48e352",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:7fb3957531a6194d510de94bd034e4b0815406db363795c36138f3c6dee8c1b3",
+      "expected_overview_version": "sha256:790814422faf09d812fee627129f22cfbb9ffe7c5d9cdf7a2edcd9dc4984e332",
+      "old_content": {
+        "text": "UVACO 馬來西亞營運中心已於 2026-08-17 開幕，首波推出六項商品。樟芝植物新藥 GKAC 已獲 FDA 核准進行二期人體臨床試驗，簡報預計 2026 Q4 開始收案、三年完成；屬臨床開發階段，並非上市許可，未核實 Q3 樣品及醫院合約完成情形。",
+        "period": "2026-09-17 已公布進度及計畫",
+        "sources": [
+          "ir"
+        ]
+      },
+      "new_content": {
+        "text": "固定11項分開追蹤發酵廠/乾燥自製、Slim can、GKAC、UVACO海外與外用品、代工素材、自有品牌、上海產線及通路、GK BIO。\n9月稱平鎮湧豐一期與龍潭二期完工、2026將投產，原委外乾燥預計收回自製，尚未找到同範圍逐線利用率與實際節省成本；不能把土建完工等於所有產線滿載。2026資本支出653百萬元與Q4液劑/Slim can約1億元均為當時規劃，非全部已支付。\nGKAC僅FDA准進二期IND，9月預計Q4收案、三年二期；未找到實際首例收案、樣品/醫院合約完成或商業授權金。保健食品既有銷售不等於GKAC藥品已上市，試驗許可不是療效結論，亦不採簡報癌症預防等推廣文字作核准適應症。\nUVACO馬來西亞8/17已開幕，首波六品及後續兩年逾30品分開；產品分食品/NOT/MAL審核，取得部分證照不代表33品全部核准。GK BIO合作與UVACO直銷為不同實體。以上為歷史補齊，不在12/3假列新事件。",
+        "period": "2025全年；2026H1法說及前三季財報；截至12/3查找之公開計畫",
+        "sources": [
+          "ir",
+          "1707-annual",
+          "1707-q3",
+          "1707-call1",
+          "1707-agm",
+          "1707-peer-tci",
+          "1707-peer-sinphar"
+        ],
+        "limitations": [
+          "GKAC首例收案/臨床結果與商業化未核實，不推上市許可或療效",
+          "逐線驗收、利用率、各新品客戶/營收/利潤未揭露",
+          "9/17獨立原始QA未找到，未看影片；5/26股東會無提問",
+          "既有資安事件保留，未核到最終影響範圍，不推零損失",
+          "年報只讀所列範圍，非178頁全文；無可靠具名法人EPS共識不自估"
+        ],
+        "reviewed_at": "2026-12-03",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "projects": [
+          {
+            "project_id": "1707-yungfeng-phase1",
+            "name": "平鎮湧豐一期",
+            "type": "既有業務產能",
+            "uses_and_customers": "發酵/保健品生產及乾燥自製",
+            "status": "9月公司稱已完工、2026將投入生產",
+            "commercial_timing": "2026計畫；逐線驗收/稼動未揭",
+            "revenue_contribution": "年報2025支付0.37億非全案總額；新增營收未單列",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-longtan-phase2",
+            "name": "龍潭二期",
+            "type": "既有業務產能",
+            "uses_and_customers": "發酵素材及乾燥自製",
+            "status": "9月公司稱完工，乾燥原委外擬收回",
+            "commercial_timing": "2026投產計畫，未得全案實際生產佐證",
+            "revenue_contribution": "年報2025支付3.61億元與當期現流表範圍不同，不混用",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-slimcan",
+            "name": "液劑更新及Slim can",
+            "type": "既有業務擴產",
+            "uses_and_customers": "擴大液劑代工接單範圍，客戶未具名",
+            "status": "9月簡報規劃Q4投資",
+            "commercial_timing": "2026Q4預計支出，未確認已完工量產",
+            "revenue_contribution": "規劃1億元支出非訂單或營收",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-gkac",
+            "name": "GKAC樟芝植物新藥",
+            "type": "新藥研發",
+            "uses_and_customers": "非酒精性脂肪肝試驗開發，非一般保健食品療效認證",
+            "status": "公司稱FDA准進二期IND，非藥品上市核准",
+            "commercial_timing": "9/17目標Q3樣品/醫院合約、Q4收案、規劃三年二期；實際收案尚未找到",
+            "revenue_contribution": "沒有已核准銷售收入、授權金及獲利預估；不將癌症防治宣傳當核准適應症",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-uvaco-my",
+            "name": "UVACO馬來西亞直銷",
+            "type": "海外市場",
+            "uses_and_customers": "直銷會員保健品；與GK BIO原料/代工合作分開",
+            "status": "2月AJL牌照、8/17中心開幕首波6品；規劃33品，12品申請中部分已獲准",
+            "commercial_timing": "2026/8營運，兩年30餘品為計畫",
+            "revenue_contribution": "未揭獨立收入、損益兩平或回收期，千人活動非付費會員實績",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-uvaco-external",
+            "name": "UVACO外用品",
+            "type": "既有業務新產品",
+            "uses_and_customers": "由個人保養延伸生活用品",
+            "status": "H1 11項，營收265百萬元",
+            "commercial_timing": "既有商用、後續新品日未揭",
+            "revenue_contribution": "H1葡眾占比7.7%，非集團獲利占比",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-odm-materials",
+            "name": "獨家發酵原料與九劑型代工",
+            "type": "既有業務拓展",
+            "uses_and_customers": "菇菌/益生菌素材、亞歐美ODM/OEM；P客戶匿名不補名",
+            "status": "GKA專屬產能、原料註冊與成品代工雙軌",
+            "commercial_timing": "逐案時程未揭",
+            "revenue_contribution": "H1台灣代工370百萬、P客戶占30%為代工分母，不是全公司營收",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-brand-upgrade",
+            "name": "自有品牌與通路新品",
+            "type": "既有業務新產品",
+            "uses_and_customers": "護眼/關節/女性/兒童銀髮保健，電商電銷與實體零售",
+            "status": "年報2026通路版本升級與配方研究",
+            "commercial_timing": "逐品上市及認證依產品，不推全部已通過",
+            "revenue_contribution": "逐品銷量、毛利、付費轉換未揭",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-shanghai-soda",
+            "name": "上海玻璃瓶碳酸飲料線",
+            "type": "既有業務新產品及產能",
+            "uses_and_customers": "飲料代工客戶",
+            "status": "年報稱2025年初試產投產",
+            "commercial_timing": "2025，非2026新建案",
+            "revenue_contribution": "未單列產線收入與利用率",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-shanghai-distribution",
+            "name": "上海經銷/智能自販機",
+            "type": "通路與商模拓展",
+            "uses_and_customers": "統一泡麵飲料等品牌經銷，拓新品牌食品",
+            "status": "9月稱上海代工26%、經銷71%、自販機3%",
+            "commercial_timing": "已有業務，未揭每台回收期",
+            "revenue_contribution": "上海營收成長不等於發酵代工同步成長",
+            "sources": [
+              "1707-call1",
+              "1707-annual"
+            ]
+          },
+          {
+            "project_id": "1707-gkbio-asean",
+            "name": "GK BIO東協合作",
+            "type": "投資及海外拓展",
+            "uses_and_customers": "與全宇合作保健品原料/代工與通路，非UVACO直銷同一公司",
+            "status": "年報持股35%",
+            "commercial_timing": "既有合作",
+            "revenue_contribution": "2025 GK BIO淨利83042仟元、認列利益28939仟元，與營收不可重算",
+            "sources": [
+              "1707-annual"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "1707-annual",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "title": "2025年報",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/annual.pdf",
+          "file_sha256": "fa69b163496adc2c2809e1a6973897def5f5635551272d020ebbca1d3215de93",
+          "read_scope": "PDF147–148、154–155、157、166–168相關業務/產品/原料/財務/資本支出；其餘未冒稱全文"
+        },
+        {
+          "source_id": "1707-q3",
+          "url": "https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/q3.pdf",
+          "file_sha256": "35a82e3c8ae4c663a21ae279f7a5d45db64b4c82dfabdf77f84423fb0b3314dc",
+          "read_scope": "PDF3、5–6、8–9、50–51、53–54全文；54分部表原圖核對；與11/27原件SHA相同"
+        },
+        {
+          "source_id": "1707-call1",
+          "url": "https://www.grapeking.com.tw/investor/conference/download/file1/xV0DbaMeb3KR/2026.pdf",
+          "title": "2026/9/17法說中文簡報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-09-17",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/call1.pdf",
+          "file_sha256": "d96e28ff36724d4e63ccccf8c1fa03fea2cfcdbe3233985f9024c33e144eb75e",
+          "read_scope": "9/17中文31頁全文，4頁事業比重原圖核對，未看影片"
+        },
+        {
+          "source_id": "1707-agm",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/shareholders-meeting/download/L5dypk8W13qa/%E8%91%A1%E8%90%84%E7%8E%8B%E7%94%9F%E6%8A%80%28%E8%82%A1%29%E5%85%AC%E5%8F%B8115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E7%94%A8%E5%8D%B0%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf",
+          "title": "2026/5/26股東會議事錄",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/agm.pdf",
+          "file_sha256": "e53a86d10f01dcb7d345d1bb19c46247f4d6fedbd267f6d1d43d3a17e2abdc41",
+          "read_scope": "1–3頁原圖核讀，明載無股東提問；4頁營業報告，未將28頁附件全數算查核"
+        },
+        {
+          "source_id": "1707-peer-tci",
+          "title": "大江基本資料",
+          "url": "https://www.tci-bio.com/zh-hant/investor/%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99/",
+          "publisher": "大江生醫",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方基本資料中8436上櫃及保健食品/保養品研製銷售定位（網頁查讀）"
+        },
+        {
+          "source_id": "1707-peer-sinphar",
+          "title": "杏輝集團公司介紹",
+          "url": "https://sinphar.com/relation",
+          "publisher": "杏輝",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方1734上市及藥品/保健食品/化妝品業務介紹（網頁查讀）"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1707最新完整基線_20261203_截止132640.json",
+      "research_completed_at": "2026-12-03T13:49:30.449160+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261203-1707-v1-transition",
+      "task_id": "daily-backfill-20261203-min1",
+      "project_id": "1707-company-research",
+      "company_code": "1707",
+      "company_name": "葡萄王",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:3546886f2232c9ffd31b58a533ea1d0ec14b33a85a6452277e7eb23a6e48e352",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:aeecf98f9ae40eba47a99f5ae264e576a949f16217a491cb741808bedb3a9748",
+      "expected_overview_version": "sha256:790814422faf09d812fee627129f22cfbb9ffe7c5d9cdf7a2edcd9dc4984e332",
+      "old_content": {
+        "text": "公司以發酵素材、九大劑型代工服務擴展亞歐美客戶，葡眾推動 UVACO 品牌升級及海外直銷。台灣代工營收由 2023 年 4.07 億元增至 2025 年 7.13 億元；研究判讀為核心技術與通路延伸，不能據此認定新藥或海外市場已成為主要獲利來源。\n\n葡眾委外會員資料異常存取：2026/11/24公告，重要子公司葡眾接獲委外商統一資訊通知，加密會員資料發現未經授權異常存取；當時仍無法釐清資料是否受影響及範圍。已啟動資安應變、要求委外商調查原因與影響、進行檢視強化，並規劃電子平台及簡訊防詐提醒。加密不等於已證實資料安全，異常存取也不能直接寫成已確認全部個資外洩。公司評估財務、業務與營運無重大影響，是當時評估，不等於零損失或事件已結案；保險理賠列不適用，未披露人數、受影響欄位、解密狀況、賠償或最終調查結果。\n須與11/4公告分開：11/4母公司「購健康」平台事件的委外商是順立智慧Cyberbiz，事實發生日11/2；11/24葡眾案是統一資訊、會員資料，主體與供應商不同，不能重複當同一事件的已完成處置，也不移植另一事件的求償安排。兩案都尚未在本次取得資料中確認最終影響範圍。\n為何影響研究：葡眾是母公司持股60%的合併子公司及重要會員銷售通路；Q3附註顯示前三季收入4,980,679仟元及淨利974,677仟元是該子公司公司間交易銷除前彙總數，不能當集團外部新增收入或全額母公司淨利。這些是事件前期間實績，只說明通路重要性，不用來估算資安損失或將先前營收下滑歸因11月事件。實質新增風險是委外資料安全、會員信任與防詐、後續調查／可能責任，不以法定重大訊息標籤本身作理由。\n已查原始公告與指定公司11/24至固定cutoff 11/27 13:34:45.191歷史列表，未見本案後續新增官方公告；這只限指定區間，不宣稱全市場／全歷史無缺漏。未來追蹤調查、受影響範圍、會員通知完成與有無具體財務影響；本輪僅完成本事件查核，未重做全公司研究。",
+        "period": "2023–2026-09；2026/11/24事件；背景財報截至9/30；查核截至11/27固定cutoff",
+        "sources": [
+          "ir",
+          "1707-event-20261124",
+          "1707-q3-scope",
+          "1707-followup-index",
+          "1707-official-history"
+        ],
+        "reviewed_at": "2026-11-27",
+        "research_completion": "event_lookup_complete_with_disclosed_gaps",
+        "update_id": "research-20261127-evening-events-v2-1707"
+      },
+      "new_content": {
+        "text": "公司以發酵素材、九大劑型代工服務擴展亞歐美客戶，葡眾推動 UVACO 品牌升級及海外直銷。台灣代工營收由 2023 年 4.07 億元增至 2025 年 7.13 億元；研究判讀為核心技術與通路延伸，不能據此認定新藥或海外市場已成為主要獲利來源。\n\n葡眾委外會員資料異常存取：2026/11/24公告，重要子公司葡眾接獲委外商統一資訊通知，加密會員資料發現未經授權異常存取；當時仍無法釐清資料是否受影響及範圍。已啟動資安應變、要求委外商調查原因與影響、進行檢視強化，並規劃電子平台及簡訊防詐提醒。加密不等於已證實資料安全，異常存取也不能直接寫成已確認全部個資外洩。公司評估財務、業務與營運無重大影響，是當時評估，不等於零損失或事件已結案；保險理賠列不適用，未披露人數、受影響欄位、解密狀況、賠償或最終調查結果。\n須與11/4公告分開：11/4母公司「購健康」平台事件的委外商是順立智慧Cyberbiz，事實發生日11/2；11/24葡眾案是統一資訊、會員資料，主體與供應商不同，不能重複當同一事件的已完成處置，也不移植另一事件的求償安排。兩案都尚未在本次取得資料中確認最終影響範圍。\n為何影響研究：葡眾是母公司持股60%的合併子公司及重要會員銷售通路；Q3附註顯示前三季收入4,980,679仟元及淨利974,677仟元是該子公司公司間交易銷除前彙總數，不能當集團外部新增收入或全額母公司淨利。這些是事件前期間實績，只說明通路重要性，不用來估算資安損失或將先前營收下滑歸因11月事件。實質新增風險是委外資料安全、會員信任與防詐、後續調查／可能責任，不以法定重大訊息標籤本身作理由。\n已查原始公告與指定公司11/24至固定cutoff 11/27 13:34:45.191歷史列表，未見本案後續新增官方公告；這只限指定區間，不宣稱全市場／全歷史無缺漏。未來追蹤調查、受影響範圍、會員通知完成與有無具體財務影響；本輪僅完成本事件查核，未重做全公司研究。\n\n【12/3全公司補齊之增量判讀；以上保留11/27已核事件原文】\n核心轉型是發酵素材國際化、ODM/OEM與UVACO海外通路，而非新藥已取代直銷獲利。風險為台灣直銷成熟與消費保守、代工客戶組合、上海經銷低毛利結構、海外產品准證及會員經營、設備折舊/利用率與GKAC臨床不確定性。9月規劃2026配息率70%不等於已決議或保證配息。\n本次取得之Q3與11/27同版，先前資安事件風險不撤回，也不將前九月營收下滑歸因11月才發生的資安事件。11/2母公司購健康與11/24葡眾委外資料案仍分開；本次未取得最終鑑識/賠償範圍，不寫結案或無個資影響。\n9/17官方31頁簡報、官網法說列表及限定官方搜尋未找到獨立原始文字QA，未看影片；5/26議事錄1–3頁明載無股東提問。完成公開資料查找並揭露缺漏，不宣稱所有未知事項已有答案。",
+        "period": "2025全年；2026H1法說及前三季財報；截至12/3查找之公開計畫",
+        "sources": [
+          "ir",
+          "1707-event-20261124",
+          "1707-q3-scope",
+          "1707-followup-index",
+          "1707-official-history",
+          "1707-annual",
+          "1707-q3",
+          "1707-call1",
+          "1707-agm",
+          "1707-peer-tci",
+          "1707-peer-sinphar"
+        ],
+        "limitations": [
+          "GKAC首例收案/臨床結果與商業化未核實，不推上市許可或療效",
+          "逐線驗收、利用率、各新品客戶/營收/利潤未揭露",
+          "9/17獨立原始QA未找到，未看影片；5/26股東會無提問",
+          "既有資安事件保留，未核到最終影響範圍，不推零損失",
+          "年報只讀所列範圍，非178頁全文；無可靠具名法人EPS共識不自估"
+        ],
+        "reviewed_at": "2026-12-03",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1707-annual",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "title": "2025年報",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/annual.pdf",
+          "file_sha256": "fa69b163496adc2c2809e1a6973897def5f5635551272d020ebbca1d3215de93",
+          "read_scope": "PDF147–148、154–155、157、166–168相關業務/產品/原料/財務/資本支出；其餘未冒稱全文"
+        },
+        {
+          "source_id": "1707-q3",
+          "url": "https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-11-06",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/q3.pdf",
+          "file_sha256": "35a82e3c8ae4c663a21ae279f7a5d45db64b4c82dfabdf77f84423fb0b3314dc",
+          "read_scope": "PDF3、5–6、8–9、50–51、53–54全文；54分部表原圖核對；與11/27原件SHA相同"
+        },
+        {
+          "source_id": "1707-call1",
+          "url": "https://www.grapeking.com.tw/investor/conference/download/file1/xV0DbaMeb3KR/2026.pdf",
+          "title": "2026/9/17法說中文簡報",
+          "publisher": "葡萄王生技",
+          "published_at": "2026-09-17",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/call1.pdf",
+          "file_sha256": "d96e28ff36724d4e63ccccf8c1fa03fea2cfcdbe3233985f9024c33e144eb75e",
+          "read_scope": "9/17中文31頁全文，4頁事業比重原圖核對，未看影片"
+        },
+        {
+          "source_id": "1707-agm",
+          "url": "https://www.grapeking.com.tw/investor/shareholder/shareholders-meeting/download/L5dypk8W13qa/%E8%91%A1%E8%90%84%E7%8E%8B%E7%94%9F%E6%8A%80%28%E8%82%A1%29%E5%85%AC%E5%8F%B8115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E7%94%A8%E5%8D%B0%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf",
+          "title": "2026/5/26股東會議事錄",
+          "publisher": "葡萄王生技",
+          "published_at": null,
+          "publication_missing_reason": "官網未列首次發布日；股東會日期與刊印/上傳日分開",
+          "accessed_at": "2026-12-03",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/agm.pdf",
+          "file_sha256": "e53a86d10f01dcb7d345d1bb19c46247f4d6fedbd267f6d1d43d3a17e2abdc41",
+          "read_scope": "1–3頁原圖核讀，明載無股東提問；4頁營業報告，未將28頁附件全數算查核"
+        },
+        {
+          "source_id": "1707-peer-tci",
+          "title": "大江基本資料",
+          "url": "https://www.tci-bio.com/zh-hant/investor/%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99/",
+          "publisher": "大江生醫",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方基本資料中8436上櫃及保健食品/保養品研製銷售定位（網頁查讀）"
+        },
+        {
+          "source_id": "1707-peer-sinphar",
+          "title": "杏輝集團公司介紹",
+          "url": "https://sinphar.com/relation",
+          "publisher": "杏輝",
+          "published_at": null,
+          "publication_missing_reason": "頁面無首次日期",
+          "accessed_at": "2026-12-03",
+          "read_scope": "官方1734上市及藥品/保健食品/化妝品業務介紹（網頁查讀）"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1707最新完整基線_20261203_截止132640.json",
+      "research_completed_at": "2026-12-03T13:49:30.449160+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    }
+  ],
+  "before_official_record": {
+    "name": "葡萄王",
+    "reviewed_at": "2026-10-03",
+    "sources": {
+      "ir": {
+        "title": "2026-09-17 法說簡報（第 2、7–15、20、23、27 頁）",
+        "url": "https://www.grapeking.com.tw/investor/conference/download/file1/xV0DbaMeb3KR/2026.pdf",
+        "publisher": "葡萄王",
+        "published_at": "2026-09-17",
+        "accessed_at": "2026-10-03"
+      },
+      "1707-event-20261124": {
+        "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+        "title": "代本公司重要子公司葡眾企業股份有限公司說明資安事件",
+        "publisher": "公開資訊觀測站／公司正式申報",
+        "published_at": "2026-11-24",
+        "accessed_at": "2026-11-27",
+        "source_evidence_file": "研究進度/來源留存/2026-11-27-晚間事件/1707.html",
+        "file_sha256": "8b3b466dcc3e7c689fe3c9ea812065b3c3e8e95326c9352309787fffc98fe573",
+        "read_scope": "指定原始公告全文，seq_no=1，發言時間155906"
+      },
+      "1707-q3-scope": {
+        "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&co_id=1707&year=115&mtype=A&dtype=AI1",
+        "title": "2026Q3合併財報相關合併範圍與背景",
+        "publisher": "公開資訊觀測站／公司正式申報",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-11-27",
+        "source_evidence_file": "研究進度/來源留存/2026-11-27-晚間事件/1707-q3.pdf",
+        "file_sha256": "35a82e3c8ae4c663a21ae279f7a5d45db64b4c82dfabdf77f84423fb0b3314dc",
+        "read_scope": "2908 PDF5、21–23、47、58–59、61及21–22原圖；1707 PDF18–20及18、20原圖。只限事件相關範圍，不宣稱全報告重讀。"
+      },
+      "1707-followup-index": {
+        "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+        "title": "指定公司11/24–11/27官方歷史列表",
+        "publisher": "公開資訊觀測站／公司正式申報",
+        "published_at": null,
+        "accessed_at": "2026-11-27",
+        "source_evidence_file": "研究進度/來源留存/2026-11-27-晚間兩公司官方公告/1707-list-20261124-27.html",
+        "file_sha256": "3c151fb7c7fde895e4a9aa96f313b4675d5b572769facfa4abccdb09a032e0c4",
+        "read_scope": "逐筆日期、標題、發言時間與固定cutoff核對，未見本案後續公告",
+        "published_at_reason": "動態歷史查詢列表未提供獨立發布日；各公告日期另列，查閱日為2026-11-27。"
+      },
+      "1707-official-history": {
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+        "title": "兩公司留存官方公告，葡萄王11/4及11/24分案",
+        "publisher": "公開資訊觀測站／公司正式申報",
+        "published_at": null,
+        "accessed_at": "2026-11-27",
+        "source_evidence_file": "研究進度/來源留存/2026-11-27-晚間兩公司官方公告/兩公司官方公告全文.json",
+        "file_sha256": "53fbd8489d5527e1c0a25a15a7f5a902427375f2f5469b37b96a6a51a9588dae",
+        "read_scope": "葡萄王11/4及11/24正文核對；特力本次11/24原案，未宣稱其他9案全部核讀",
+        "published_at_reason": "留存檔為多筆歷史官方公告匯出，無單一發布日；個別事件仍按11/4與11/24原發布日。",
+        "snapshot_date": "2026-11-27"
+      }
+    },
+    "business": {
+      "text": "業務由台灣葡萄王自有保健品牌及 ODM／OEM、葡眾直銷、上海葡萄王組成。上海亦經營飲料食品經銷與自販機。2026 上半年葡眾占合併營收約 73%，台灣母公司與上海約 15%、12%；這是營收結構，並非各業務的獲利占比。",
+      "period": "2026 上半年",
+      "sources": [
+        "ir"
+      ]
+    },
+    "earnings": {
+      "text": "2023–2025 年合併營收約 106.35、111.60、102.52 億元，歸母淨利約 14.53、14.48、12.18 億元。2026 上半年營收 46.92 億元、營業利益 7.48 億元、歸母淨利 4.07 億元，較去年同期下滑；母公司代工成長仍未抵銷葡眾營收減少。",
+      "period": "2023–2025 年／2026 上半年",
+      "sources": [
+        "ir"
+      ]
+    },
+    "transition": {
+      "text": "公司以發酵素材、九大劑型代工服務擴展亞歐美客戶，葡眾推動 UVACO 品牌升級及海外直銷。台灣代工營收由 2023 年 4.07 億元增至 2025 年 7.13 億元；研究判讀為核心技術與通路延伸，不能據此認定新藥或海外市場已成為主要獲利來源。\n\n葡眾委外會員資料異常存取：2026/11/24公告，重要子公司葡眾接獲委外商統一資訊通知，加密會員資料發現未經授權異常存取；當時仍無法釐清資料是否受影響及範圍。已啟動資安應變、要求委外商調查原因與影響、進行檢視強化，並規劃電子平台及簡訊防詐提醒。加密不等於已證實資料安全，異常存取也不能直接寫成已確認全部個資外洩。公司評估財務、業務與營運無重大影響，是當時評估，不等於零損失或事件已結案；保險理賠列不適用，未披露人數、受影響欄位、解密狀況、賠償或最終調查結果。\n須與11/4公告分開：11/4母公司「購健康」平台事件的委外商是順立智慧Cyberbiz，事實發生日11/2；11/24葡眾案是統一資訊、會員資料，主體與供應商不同，不能重複當同一事件的已完成處置，也不移植另一事件的求償安排。兩案都尚未在本次取得資料中確認最終影響範圍。\n為何影響研究：葡眾是母公司持股60%的合併子公司及重要會員銷售通路；Q3附註顯示前三季收入4,980,679仟元及淨利974,677仟元是該子公司公司間交易銷除前彙總數，不能當集團外部新增收入或全額母公司淨利。這些是事件前期間實績，只說明通路重要性，不用來估算資安損失或將先前營收下滑歸因11月事件。實質新增風險是委外資料安全、會員信任與防詐、後續調查／可能責任，不以法定重大訊息標籤本身作理由。\n已查原始公告與指定公司11/24至固定cutoff 11/27 13:34:45.191歷史列表，未見本案後續新增官方公告；這只限指定區間，不宣稱全市場／全歷史無缺漏。未來追蹤調查、受影響範圍、會員通知完成與有無具體財務影響；本輪僅完成本事件查核，未重做全公司研究。",
+      "period": "2023–2026-09；2026/11/24事件；背景財報截至9/30；查核截至11/27固定cutoff",
+      "sources": [
+        "ir",
+        "1707-event-20261124",
+        "1707-q3-scope",
+        "1707-followup-index",
+        "1707-official-history"
+      ],
+      "reviewed_at": "2026-11-27",
+      "research_completion": "event_lookup_complete_with_disclosed_gaps",
+      "update_id": "research-20261127-evening-events-v2-1707"
+    },
+    "developments": {
+      "text": "UVACO 馬來西亞營運中心已於 2026-08-17 開幕，首波推出六項商品。樟芝植物新藥 GKAC 已獲 FDA 核准進行二期人體臨床試驗，簡報預計 2026 Q4 開始收案、三年完成；屬臨床開發階段，並非上市許可，未核實 Q3 樣品及醫院合約完成情形。",
+      "period": "2026-09-17 已公布進度及計畫",
+      "sources": [
+        "ir"
+      ]
+    },
+    "limitations": [
+      "未取得各業務可比的獨立獲利占比；營收結構不等於獲利結構。",
+      "新廠投產與 GKAC 臨床收案的後續實際進度仍待補查。"
+    ]
+  },
+  "before_overview_sha256": "sha256:790814422faf09d812fee627129f22cfbb9ffe7c5d9cdf7a2edcd9dc4984e332",
+  "adopted_record_sha256": "sha256:7e9f363d804c4605a9b97eb91103b4ab320e7d2c9b0d3b738a1d4d104361f5a0",
+  "source_evidence_verification": {
+    "1707-annual": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/annual.pdf",
+      "sha256": "sha256:fa69b163496adc2c2809e1a6973897def5f5635551272d020ebbca1d3215de93",
+      "expected_hash_matched": true
+    },
+    "1707-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/q3.pdf",
+      "sha256": "sha256:35a82e3c8ae4c663a21ae279f7a5d45db64b4c82dfabdf77f84423fb0b3314dc",
+      "expected_hash_matched": true
+    },
+    "1707-call1": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/call1.pdf",
+      "sha256": "sha256:d96e28ff36724d4e63ccccf8c1fa03fea2cfcdbe3233985f9024c33e144eb75e",
+      "expected_hash_matched": true
+    },
+    "1707-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-03-1707/agm.pdf",
+      "sha256": "sha256:e53a86d10f01dcb7d345d1bb19c46247f4d6fedbd267f6d1d43d3a17e2abdc41",
+      "expected_hash_matched": true
+    },
+    "1707-peer-tci": {
+      "verification": "official_web_source_metadata_only_no_local_hash"
+    },
+    "1707-peer-sinphar": {
+      "verification": "official_web_source_metadata_only_no_local_hash"
+    }
+  },
+  "adoption_rules": {
+    "project_ids": [
+      "1707-yungfeng-phase1",
+      "1707-longtan-phase2",
+      "1707-slimcan",
+      "1707-gkac",
+      "1707-uvaco-my",
+      "1707-uvaco-external",
+      "1707-odm-materials",
+      "1707-brand-upgrade",
+      "1707-shanghai-soda",
+      "1707-shanghai-distribution",
+      "1707-gkbio-asean"
+    ],
+    "project_count": 11,
+    "company_reviewed_at_preserved": "2026-10-03",
+    "old_security_events_preserved": true,
+    "whole_company_count": 1,
+    "carryover_count": 0,
+    "cutoff_not_advanced": true
+  }
+}
