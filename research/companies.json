@@ -19750,5 +19750,428 @@
       "task_id": "change-6446.TW|2026-12-02|173308|1",
       "research_completion": "event_lookup_complete_with_disclosed_gaps"
     }
+  },
+  "1710.TW": {
+    "name": "東聯",
+    "reviewed_at": null,
+    "research_completion": "partial",
+    "sources": {
+      "1710-q3": {
+        "title": "2026Q3合併核閱財報",
+        "url": "https://www.oucc.com.tw/storage/system/investor/PDF/financial_statements/merger/2026-3.pdf",
+        "publisher": "東聯化學／公開資訊觀測站",
+        "published_at": null,
+        "publication_missing_reason": "首次上傳日期未明列；財報核閱日11/12、股東會5/19不當首次發布日",
+        "accessed_at": "2026-12-03",
+        "source_evidence_file": "研究進度/來源留存/2026-12-03-1710/q3.pdf",
+        "file_sha256": "ac1a355c2c9f25dbbe673a7ec0c1e397b55ac5b3fe5c872b23994827c5eebfef",
+        "read_scope": "PDF3–4、6、8–9、11、43–44、47；47分部表原圖核對"
+      },
+      "1710-call": {
+        "title": "2026/9/22法人說明會簡報",
+        "url": "https://www.oucc.com.tw/storage/system/investor/PDF/investor_conference_information/20260922.pdf",
+        "publisher": "東聯化學／公開資訊觀測站",
+        "published_at": "2026-09-22",
+        "publication_missing_reason": null,
+        "accessed_at": "2026-12-03",
+        "source_evidence_file": "研究進度/來源留存/2026-12-03-1710/call.pdf",
+        "file_sha256": "807f1c3a23693dfe899b6f48b2aa7734352ac06c77d7a986efc96a755f9fb8bf",
+        "read_scope": "2026/9/22簡報18頁全文、8頁用途圖；未聽MP3，封底Q&A非文字逐字稿"
+      },
+      "1710-annual": {
+        "title": "2025年報",
+        "url": "https://doc.twse.com.tw/pdf/2025_1710_20260519F04_20261203_141746.pdf",
+        "publisher": "東聯化學／公開資訊觀測站",
+        "published_at": null,
+        "publication_missing_reason": "首次上傳日期未明列；財報核閱日11/12、股東會5/19不當首次發布日",
+        "accessed_at": "2026-12-03",
+        "source_evidence_file": "研究進度/來源留存/2026-12-03-1710/annual.pdf",
+        "file_sha256": "3426c57a6e331158f2036983e424ecbd2ab10781438cfcacea481219840ffda2",
+        "read_scope": "PDF58–60、66–68、70–71、80–85業務/客戶/原料/財務/資本支出/研發；84研發表原圖核對；非89頁全文"
+      },
+      "1710-agm": {
+        "title": "2026/5/19股東會議事錄",
+        "url": "https://doc.twse.com.tw/pdf/2026_1710_20260519F05_20261203_141746.pdf",
+        "publisher": "東聯化學／公開資訊觀測站",
+        "published_at": null,
+        "publication_missing_reason": "首次上傳日期未明列；財報核閱日11/12、股東會5/19不當首次發布日",
+        "accessed_at": "2026-12-03",
+        "source_evidence_file": "研究進度/來源留存/2026-12-03-1710/agm.pdf",
+        "file_sha256": "d66be1e245fca138a40628acbbec61e67617b48f040a05c9852a8f8775519c95",
+        "read_scope": "2026/5/19議事錄PDF1–3，含股東兩題及公司回覆；未將20頁附件算全文"
+      },
+      "1710-peer-npc": {
+        "url": "https://www.npc.com.tw/npcfile/public/report/year/20250630101704952.pdf",
+        "title": "南亞2024年報",
+        "publisher": "南亞",
+        "accessed_at": "2026-12-03",
+        "read_scope": "官方EG產品與一貫化業務定位，僅同業選擇，不稱全公司查核"
+      },
+      "1710-peer-cmfc": {
+        "url": "https://www.cmfc.com.tw/product_tw_1.php",
+        "title": "中纖石化產品介紹",
+        "publisher": "中國人造纖維",
+        "accessed_at": "2026-12-03",
+        "read_scope": "MEG/DEG/TEG/EO產品用途網頁"
+      }
+    },
+    "business": {
+      "text": "東聯以高雄林園及江蘇揚州為生產基地，乙烯氧化形成EO/EG，再延伸EA、EB、EC、EOD、PEA與EDA特用化學品；另有氧、氮、氬、CO2工業氣體。EG用於聚酯纖維/PET，EO衍生表活用於清潔、紡織與建材，EA用於電子清洗/水泥/個人用品，EB為溶劑，EC為聚碳酸酯與電池電解液原料，PEA用於風機葉片/環氧樹脂/防護塗層。氣體既供內部亦經管線或液態供工業、電子、食品與醫療等，非所有產品都屬半導體材料。\n上游乙烯以中油等供應，EO自製供下游，氨及丁醇外購；原料/能源與中國同業供給影響價差。年報2025 EG營收66%、特化27%、氣體7%，與9月簡報H1之58/34/8分母期間不同。2025匿名甲客戶占14%，不可補成任意具名公司。Q3長約EG客戶載遠東新世紀、台南紡織、新光合纖，EC用途/客戶包括奇美，不等於匿名甲客戶身分已確認。\n相似同業（研究判斷）：1303南亞有EG及一貫化聚酯鏈，可比較EG價差但集團電子材料組合不同；1407中纖有MEG/DEG/TEG/EO產品，可比較聚酯上游景氣，紡纖/投資組合不同。不可將任一家公司整體估值直接套用東聯。",
+      "period": "2025全年、2026H1法說及前三季財報；截至12/3公開查找",
+      "sources": [
+        "1710-q3",
+        "1710-call",
+        "1710-annual",
+        "1710-agm",
+        "1710-peer-npc",
+        "1710-peer-cmfc"
+      ],
+      "limitations": [
+        "9/22獨立原始文字QA未找到，音訊未聽，非所有問答均已取得",
+        "逐項研發完成、驗證/具名客戶及營收未揭；2026/12研發目標不等於商用",
+        "工程範圍不同，未核實廣義儲運與EB全案驗收；名目產能非實際產量",
+        "未提供可靠具名法人EPS預估；研究不自算估值",
+        "只核所列官方範圍，非89頁年報/54頁財報逐頁查核"
+      ],
+      "reviewed_at": "2026-12-03",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "update_id": "research-20261203-1710-v1-business"
+    },
+    "earnings": {
+      "text": "獲利機制為EG原料產品價差、特化規格/客製附加價值與工業氣體供應，受能源、折舊、融資及稼動影響。2025營收22253718仟元、營業虧損902475仟元，年報指出EG/特化售價下降等壓力，政府補助減少另屬營業外。\n2026Q3單季營收7665349仟元、營業利益464527、歸母283877/EPS0.32；前三季營收18242498、營業利益295315、稅前128802、總淨利35579、歸母177305/EPS0.20。非控制權益為負141726，因此總淨利與歸母淨利不相同。\n前三季EG部門營收11205633/利益負96942，特化5747091/91033，氣體1278947/305817（均仟元），投資其他10827/負4674及調整81。整體轉盈不能寫成EG已全面恢復獲利；氣體雖營收較少，對利益重要。\n營業淨現流出266750仟元對去年流入552024，存貨、預付款及應收占用；未完工程/待驗設備現金支出793447，不只現流表購置設備1977就說無擴產。期末現金1628407，利息費用252465；現金增加包含籌資，不當經營現流改善。\n11/12核閱為保留結論：權益法投資財報未經核閱，當期投資9197仟元、前三季損失份額37920。投資性不動產改公允價值追溯重編為強調事項，與保留原因不同；附註載2026本期損益無影響，不能稱轉盈靠當期土地重估利益。跨年資產數須用重編可比口徑。數字取得、銜接與計算由網站處理。",
+      "period": "2025全年、2026H1法說及前三季財報；截至12/3公開查找",
+      "sources": [
+        "1710-q3",
+        "1710-call",
+        "1710-annual",
+        "1710-agm",
+        "1710-peer-npc",
+        "1710-peer-cmfc"
+      ],
+      "limitations": [
+        "9/22獨立原始文字QA未找到，音訊未聽，非所有問答均已取得",
+        "逐項研發完成、驗證/具名客戶及營收未揭；2026/12研發目標不等於商用",
+        "工程範圍不同，未核實廣義儲運與EB全案驗收；名目產能非實際產量",
+        "未提供可靠具名法人EPS預估；研究不自算估值",
+        "只核所列官方範圍，非89頁年報/54頁財報逐頁查核"
+      ],
+      "reviewed_at": "2026-12-03",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "update_id": "research-20261203-1710-v1-earnings"
+    },
+    "developments": {
+      "text": "以22個固定項目追蹤12項研發、4項資本工程及6項法說發展方向，交叉項目不重加預算。年報研發多以2026/12為完成目標，指研發進度而非客戶認證/量產/收入保證；電解液實驗室預計20000仟元，其他產品研究預算與設備工程總額分開。\n原料儲運年報廣義總額1340000仟元；Q3特定乙烯儲槽工程契約調整為725188、累計支付651879，仍列未完工程/待驗設備。不可把兩種範圍當版本衝突或說全案已驗收。ASU第五套及冷卻水塔預計2027/4，汰舊與淨增量不同。9月名目產能不代表實際產量、訂單或單位利潤。\n高純度電子化學、超低Df、UV、CCU與智慧供氣為公司開發方向。未揭具名半導體新客戶/商用收入者明列未知，不補成台積電已認證或AI訂單。以上屬歷史資料補齊，不冒充12/3新重大事件。",
+      "period": "2025全年、2026H1法說及前三季財報；截至12/3公開查找",
+      "sources": [
+        "1710-q3",
+        "1710-call",
+        "1710-annual",
+        "1710-agm",
+        "1710-peer-npc",
+        "1710-peer-cmfc"
+      ],
+      "limitations": [
+        "9/22獨立原始文字QA未找到，音訊未聽，非所有問答均已取得",
+        "逐項研發完成、驗證/具名客戶及營收未揭；2026/12研發目標不等於商用",
+        "工程範圍不同，未核實廣義儲運與EB全案驗收；名目產能非實際產量",
+        "未提供可靠具名法人EPS預估；研究不自算估值",
+        "只核所列官方範圍，非89頁年報/54頁財報逐頁查核"
+      ],
+      "reviewed_at": "2026-12-03",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "projects": [
+        {
+          "project_id": "1710-rd-eopo",
+          "name": "EOPO特規聚醚多元醇",
+          "uses_and_customers": "高規樹脂",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出300仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-pea",
+          "name": "聚醚胺新品",
+          "uses_and_customers": "風力葉片、防水塗料及高強度結構",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出300仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-pcdl",
+          "name": "環保PCDL二醇",
+          "uses_and_customers": "含CO2之H200用於PU高階塑料",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出500仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-hydrogenation",
+          "name": "選擇性氫化",
+          "uses_and_customers": "建立反應系統及自有技術",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出500仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-hdo",
+          "name": "1,6己二醇製程",
+          "uses_and_customers": "PCDL原料、聚酯與增塑劑等",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出500仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-electronic",
+          "name": "電子化學品",
+          "uses_and_customers": "HPEC/HPDMC、PCB清洗等；非已獲半導體大客戶認證",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出500仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-battery",
+          "name": "鋰電池電解液與測試實驗室",
+          "uses_and_customers": "HPEC/HPDMC搭配添加劑；電池測試平台",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出20000仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-ammonium",
+          "name": "低毒性四級銨電子化學品",
+          "uses_and_customers": "取代TMAH之研發目標，非已全量替代",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出200仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-cement",
+          "name": "水泥混凝土添加劑",
+          "uses_and_customers": "減水保坍、黏抑制與發泡助劑等",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出1000仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-surfactant",
+          "name": "功能性表面活性劑配方",
+          "uses_and_customers": "日用/工業清洗、消泡、乳化等",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出500仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-environment",
+          "name": "環境友善材料系列",
+          "uses_and_customers": "生物可分解聚酯、含CO2及rPET表活/Polyol、CO2吸附後建材添加劑",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出1500仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-rd-custom-eod",
+          "name": "客製高值EOD/POD",
+          "uses_and_customers": "UV固化用聚醚及低泡EO/PO共聚表活",
+          "status": "年報研發計畫，未取得逐項完成/客戶驗證公告",
+          "commercial_timing": "公司預計2026/12完成研發，不等於同期商用",
+          "revenue_contribution": "預計研發支出1000仟元；逐項營收/毛利與客戶未揭",
+          "sources": [
+            "1710-annual"
+          ]
+        },
+        {
+          "project_id": "1710-storage",
+          "name": "洲際原料儲運設施",
+          "uses_and_customers": "乙烯原料儲運",
+          "status": "Q3仍揭部分工程為未完工程/待驗設備，不能認定全案如期完成；廣義總案與725188仟元工程合約範圍不同",
+          "commercial_timing": "年報預定2026/3，實際依驗收/公告另查",
+          "revenue_contribution": "規劃總額1340000仟元；無可直接分配之新增收入",
+          "sources": [
+            "1710-annual",
+            "1710-call",
+            "1710-q3"
+          ]
+        },
+        {
+          "project_id": "1710-eb",
+          "name": "EB去瓶頸",
+          "uses_and_customers": "溶劑及塗料油墨",
+          "status": "9月簡報列EB名目產能12萬噸，非全案驗收或實際銷量證明",
+          "commercial_timing": "年報預定2026/1，實際依驗收/公告另查",
+          "revenue_contribution": "規劃總額86000仟元；無可直接分配之新增收入",
+          "sources": [
+            "1710-annual",
+            "1710-call",
+            "1710-q3"
+          ]
+        },
+        {
+          "project_id": "1710-asu5",
+          "name": "ASU第五套空分",
+          "uses_and_customers": "氧氮氬工業氣體、汰換舊設備",
+          "status": "規劃建置，不將替舊容量全算淨增加",
+          "commercial_timing": "年報預定2027/4，實際依驗收/公告另查",
+          "revenue_contribution": "規劃總額1000000仟元；無可直接分配之新增收入",
+          "sources": [
+            "1710-annual",
+            "1710-call",
+            "1710-q3"
+          ]
+        },
+        {
+          "project_id": "1710-tower",
+          "name": "GT1205冷卻水塔",
+          "uses_and_customers": "公用工程穩定及效率",
+          "status": "工程規劃，非獨立對外銷售新產品",
+          "commercial_timing": "年報預定2027/4，實際依驗收/公告另查",
+          "revenue_contribution": "規劃總額100000仟元；無可直接分配之新增收入",
+          "sources": [
+            "1710-annual",
+            "1710-call",
+            "1710-q3"
+          ]
+        },
+        {
+          "project_id": "1710-fine-electronics",
+          "name": "精細電子化學品",
+          "uses_and_customers": "高純度溶劑/濕式製程及CMP用途；與年報電子研發交叉追蹤，不重加預算",
+          "status": "9月公司發展方向，未揭逐案訂單及完整驗證",
+          "commercial_timing": "逐項商用日未揭；既有電子級CO2與新超高純開發分開",
+          "revenue_contribution": "未單列新增營收；不由名目產能估算",
+          "sources": [
+            "1710-call"
+          ]
+        },
+        {
+          "project_id": "1710-low-df",
+          "name": "超低Df基板材料",
+          "uses_and_customers": "高速傳輸/AI及6G材料研發",
+          "status": "9月公司發展方向，未揭逐案訂單及完整驗證",
+          "commercial_timing": "逐項商用日未揭；既有電子級CO2與新超高純開發分開",
+          "revenue_contribution": "未單列新增營收；不由名目產能估算",
+          "sources": [
+            "1710-call"
+          ]
+        },
+        {
+          "project_id": "1710-uv-resin",
+          "name": "精密UV樹脂",
+          "uses_and_customers": "晶圓保護、LED及PCB用途；與客製EOD研發相連",
+          "status": "9月公司發展方向，未揭逐案訂單及完整驗證",
+          "commercial_timing": "逐項商用日未揭；既有電子級CO2與新超高純開發分開",
+          "revenue_contribution": "未單列新增營收；不由名目產能估算",
+          "sources": [
+            "1710-call"
+          ]
+        },
+        {
+          "project_id": "1710-co2-purity",
+          "name": "CCU及超高純CO2",
+          "uses_and_customers": "既有回收再利用延伸半導體更高純度，非全部已有認證",
+          "status": "9月公司發展方向，未揭逐案訂單及完整驗證",
+          "commercial_timing": "逐項商用日未揭；既有電子級CO2與新超高純開發分開",
+          "revenue_contribution": "未單列新增營收；不由名目產能估算",
+          "sources": [
+            "1710-call"
+          ]
+        },
+        {
+          "project_id": "1710-mineralization",
+          "name": "礦化固碳材料",
+          "uses_and_customers": "爐石水泥等建材添加，非已認列碳權收入",
+          "status": "9月公司發展方向，未揭逐案訂單及完整驗證",
+          "commercial_timing": "逐項商用日未揭；既有電子級CO2與新超高純開發分開",
+          "revenue_contribution": "未單列新增營收；不由名目產能估算",
+          "sources": [
+            "1710-call"
+          ]
+        },
+        {
+          "project_id": "1710-smart-gas",
+          "name": "智慧供氣",
+          "uses_and_customers": "IoT/AI氣體供應管理，非獨立對外軟體銷售",
+          "status": "9月公司發展方向，未揭逐案訂單及完整驗證",
+          "commercial_timing": "逐項商用日未揭；既有電子級CO2與新超高純開發分開",
+          "revenue_contribution": "未單列新增營收；不由名目產能估算",
+          "sources": [
+            "1710-call"
+          ]
+        }
+      ],
+      "update_id": "research-20261203-1710-v1-developments"
+    },
+    "transition": {
+      "text": "轉型主軸是由基礎石化價差延伸特化/電子材料、氣體與回收CO2再利用，Q3分部可見氣體獲利較穩，但EG仍虧、特化改善尚受供需與能源制約。高值化方向不等於所有新案已有商業成果。風險包括中油/外購原料、產品過剩、價格/匯率、在建工程折舊與資金占用、研發觸媒/純化/客戶應用驗證，以及未核閱轉投資。\n5/19股東會有兩題，詢問電子級CO2競爭與何時轉盈配息。公司回覆強調回收CO2、自製EC及綠色化學品；品質優勢為公司說法而非獨立認證排名。當時對轉盈的期待需由後續Q3實績更新，不當保證配息。議事錄中的當時國際政經說法不當今日已核事實。\n9/22法說18頁已讀，但Q&A封底不是問答逐字稿。查公司法說列表、9/22文件及限定官方搜尋未找到獨立原始文字QA；官網有音訊線索，未聽音訊，明列缺漏。未取得逐案商用、實際工程完工與具名客戶，仍保留未知，不用研究推論填成公司預估。",
+      "period": "2025全年、2026H1法說及前三季財報；截至12/3公開查找",
+      "sources": [
+        "1710-q3",
+        "1710-call",
+        "1710-annual",
+        "1710-agm",
+        "1710-peer-npc",
+        "1710-peer-cmfc"
+      ],
+      "limitations": [
+        "9/22獨立原始文字QA未找到，音訊未聽，非所有問答均已取得",
+        "逐項研發完成、驗證/具名客戶及營收未揭；2026/12研發目標不等於商用",
+        "工程範圍不同，未核實廣義儲運與EB全案驗收；名目產能非實際產量",
+        "未提供可靠具名法人EPS預估；研究不自算估值",
+        "只核所列官方範圍，非89頁年報/54頁財報逐頁查核"
+      ],
+      "reviewed_at": "2026-12-03",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "update_id": "research-20261203-1710-v1-transition"
+    },
+    "lookup_completion": "completed_lookup_with_disclosed_gaps",
+    "lookup_completed_at": "2026-12-03T14:24:02.146435+08:00",
+    "lookup_origin_date": "2026-10-29",
+    "lookup_task_id": "missed-quota-20261029-min1",
+    "lookup_completion_unit": "整家公司公開資料查找完成附缺漏",
+    "limitations": [
+      "Q3保留核閱涉及權益法投資未核閱，與投資不動產重編強調事項分開。",
+      "工程總案與個別契約不重複加總；研發與商用進度分開。",
+      "9/22簡報封底Q&A不是原始文字問答，未聽MP3；股東會兩題回覆按已讀範圍列示。"
+    ],
+    "meeting_research": {
+      "event_date": "2026-09-22",
+      "kind": "法說會",
+      "status": "meeting_complete_with_disclosed_gaps",
+      "reviewed_at": "2026-12-03",
+      "original_qa_verified": false,
+      "batch_id": "research-20261203-1710-v1"
+    }
   }
 }
