@@ -20317,5 +20317,512 @@
       "task_id": "monitor-review-2323.TW|2026-12-02|174650|1",
       "research_completion": "event_lookup_complete_with_disclosed_gaps"
     }
+  },
+  "2105.TW": {
+    "name": "正新",
+    "reviewed_at": null,
+    "research_completion": "partial",
+    "sources": {
+      "2105-annual": {
+        "title": "2025年報",
+        "publisher": "正新／公開資訊觀測站",
+        "url": "https://www.cst.com.tw/upload/year_report/2605061452060000001.pdf",
+        "published_at": null,
+        "publication_missing_reason": "首次上傳日期未獨立核定；會議/核閱/來源檔名日期不混為發布日期",
+        "accessed_at": "2026-12-04",
+        "source_evidence_file": "研究進度/來源留存/2026-12-04-2105/annual.pdf",
+        "file_sha256": "fd095f1cff8322145bfec8281780eff1296e081aba5225e1ca94ce2ee3b1d86f",
+        "read_scope": "PDF77–86、94、96業務/研發/產品/客戶/原料/資本支出；96研發表原圖；非105頁全文"
+      },
+      "2105-q3": {
+        "title": "2026Q3合併核閱財報",
+        "publisher": "正新／公開資訊觀測站",
+        "url": "https://www.cst.com.tw/upload/financial_report/2611100652070000001.pdf",
+        "published_at": null,
+        "publication_missing_reason": "首次上傳日期未獨立核定；會議/核閱/來源檔名日期不混為發布日期",
+        "accessed_at": "2026-12-04",
+        "source_evidence_file": "研究進度/來源留存/2026-12-04-2105/q3.pdf",
+        "file_sha256": "58e471ec6f4af58831fe5ba7004f33be2becac125cc301451f020dc319043666",
+        "read_scope": "PDF4–6、9–10、12–13、46、61–64核閱/獲利/現流/承諾/分部；61表原圖；非73頁全文"
+      },
+      "2105-call": {
+        "title": "2026/8/25法說中文簡報",
+        "publisher": "正新／公開資訊觀測站",
+        "url": "https://www.cst.com.tw/upload/file/%E6%AD%A3%E6%96%B0%E6%A9%A1%E8%86%A02026%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf",
+        "published_at": "2026-08-25",
+        "publication_missing_reason": null,
+        "accessed_at": "2026-12-04",
+        "source_evidence_file": "研究進度/來源留存/2026-12-04-2105/call.pdf",
+        "file_sha256": "46caca3b061b4d615a498bcecd4b0fb497aea48239dccaab4ba208309074312e",
+        "read_scope": "PDF1–10、28–43本機文字，加官網原件網頁讀14–26近期產品/活動；38原料圖原圖；未聽影片"
+      },
+      "2105-agm": {
+        "title": "2026/5/26股東會議事錄",
+        "publisher": "正新／公開資訊觀測站",
+        "url": "https://doc.twse.com.tw/pdf/2026_2105_20260526F05_20261204_133438.pdf",
+        "published_at": null,
+        "publication_missing_reason": "首次上傳日期未獨立核定；會議/核閱/來源檔名日期不混為發布日期",
+        "accessed_at": "2026-12-04",
+        "source_evidence_file": "研究進度/來源留存/2026-12-04-2105/agm.pdf",
+        "file_sha256": "095e750772da1c25657c9c8fe7dfb96bd96323d7219a896f631eedd3e3e9d5b9",
+        "read_scope": "PDF1–6原圖議事錄本文；39頁附件未全讀，無股東提問記載與臨時動議無，不推影片無其他發言"
+      },
+      "2105-peer-kenda": {
+        "publisher": "建大",
+        "title": "建大產品/集團據點",
+        "url": "https://www.kendatire.com/zh-tw/集團據點/",
+        "published_at": null,
+        "publication_missing_reason": "網頁未標首次發布",
+        "accessed_at": "2026-12-04",
+        "read_scope": "官方汽車/自行車/機車ATV/特殊車輪胎類別及全球據點"
+      },
+      "2105-peer-nankang": {
+        "publisher": "南港輪胎",
+        "title": "南港輪胎產品分類",
+        "url": "https://www.nankang-tyre.com/",
+        "published_at": null,
+        "publication_missing_reason": "網頁未標首次發布",
+        "accessed_at": "2026-12-04",
+        "read_scope": "官方轎車、SUV、雪地、四季、輕卡及二輪產品分類"
+      }
+    },
+    "business": {
+      "text": "正新以CST、MAXXIS及PRESA品牌製造各類輪胎，涵蓋乘用/卡車輻射胎、機車、自行車、內胎與越野競賽等。上游天然/合成橡膠、碳煙、簾布鋼絲及藥品，經混練、成型、加硫與檢測，供OE原廠配套及RE替換經銷市場。六國11生產據點分散區域需求與供應風險；2026/6/30設備日產能1442千條為名目配置，不當實際產量。\n2025年報汽車胎37.68%、卡車13.57%、機車20.43%、自行車13.33%等；2026H1公司自結PCR34.4%、TBR14.4%、MC22.5%、BC13.9%、其他9.9%、內胎4.8%，不可當毛利占比。H1 OE31%/RE69%、大陸48.3%區域銷售為自結口徑，非九月分部稅前利益結構。\n具名配套包括BMW CE04/F800GS、VW Crafter/Caddy5、北美Ford/GM備胎等；對Tesla尺寸的VS-EV是替換市場，不直接稱Tesla OE供應。年報無單一進銷貨對象超過10%；主要原料廠商含台橡、福懋、林園先進及Bekaert等。\n同業（研究判斷）：2106建大產品同含自行車/機車及汽車胎，可比產品組合與海外製造；2101南港可比乘用/SUV/性能胎與品牌替換市場，產品及海外布局不同，不直接等同集團毛利或估值。",
+      "period": "2025年報；2026H1法說與Q3財報；12/4公開查找",
+      "sources": [
+        "2105-annual",
+        "2105-q3",
+        "2105-call",
+        "2105-agm",
+        "2105-peer-kenda",
+        "2105-peer-nankang"
+      ],
+      "limitations": [
+        "逐規格實際量產/客戶驗證與新增營收未揭，研發目標未當實績",
+        "獨立8/25文字QA未找到，影片未看；股東會只核1–6議事本文原圖",
+        "部分子公司/權益法投資未核閱，保留結論不消除",
+        "年報/財報只核所列範圍；無可靠具名法人EPS預估，不自估"
+      ],
+      "reviewed_at": "2026-12-04",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "update_id": "research-20261204-2105-v1-business"
+    },
+    "earnings": {
+      "text": "品牌輪胎製造及通路毛利為核心，獲利受產品規格/大尺寸、OE與替換組合、稼動、橡膠成本與匯率影響。H1原料成本結構生膠27.3%、合成膠25.2%、藥品16%、碳煙14%、尼龍10.4%、鋼絲7.1%；為原料分母，不是營收成本率。\nQ3單季收入25895831仟元、營業利益1559628、歸母1143880/EPS0.35，去年歸母1636898/EPS0.50；營收增加但毛利5354790低於去年5536442，費用3795162高於3475083，不能延用H1改善宣稱每季同步成長。前三季收入74514638、營業利益6400793、總淨利4488607、歸母4558963/EPS1.41，總淨利與歸母因非控制權益不同。\n分部表以前三季台灣正新及瑪吉斯貿易/廈門正新/中國正新與廈門海燕/泰國/其他等劃分，非產品別毛利。主要應報導分部稅前7247254加其他營運部門負1026143、沖銷負707為稅前6220404；不能只加盈利分部就當集團獲利。\n前三季營業淨現流10202083、購置設備2140553、期末現金26651424（仟元），有應收與存貨占用；H1簡報自由現流為公司定義且期間不同。Q3資本承諾1619879是尚未發生支出，不混作已付設備。\n11/9會計師保留核閱：部分非重要子公司及權益法投資未核閱，涉及資產35083619仟元占24%、累計收入17603079占24%，不寫無保留或說已證實錯帳；另部分子公司由其他會計師核閱，與未核閱不同。數字銜接及計算仍由網站負責。",
+      "period": "2025年報；2026H1法說與Q3財報；12/4公開查找",
+      "sources": [
+        "2105-annual",
+        "2105-q3",
+        "2105-call",
+        "2105-agm",
+        "2105-peer-kenda",
+        "2105-peer-nankang"
+      ],
+      "limitations": [
+        "逐規格實際量產/客戶驗證與新增營收未揭，研發目標未當實績",
+        "獨立8/25文字QA未找到，影片未看；股東會只核1–6議事本文原圖",
+        "部分子公司/權益法投資未核閱，保留結論不消除",
+        "年報/財報只核所列範圍；無可靠具名法人EPS預估，不自估"
+      ],
+      "reviewed_at": "2026-12-04",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "update_id": "research-20261204-2105-v1-earnings"
+    },
+    "developments": {
+      "text": "建立30項固定追蹤，區分年報六項研發、產品規格開發、設備更新、印度資金、賽事供應及既有上市產品。Spiral FEA預計2026Q3；32吋登山胎、空腔噪音及RRC模擬2026Q4；Carnivore2027Q4、RAZR XT+2028Q4，均為公司原訂完成量產目標，未找到逐項實際完成公告，不因日期已到推已成功。2026研發投入預計營收4–5%，不是各專案確定預算。\n2026設備更新規劃2275934仟元，Q3付款與合約承諾不同範圍；印度增資1900000仟盧比用途為還借款與營運資金，不稱新工廠產能收入。年報台灣第三分廠2023已生產，非2026近期事件。\n澳洲卡丁指定胎2027–2031供應、北美Toyota2027車款共同開發與既有BMW/Ford等配套分開，未揭價格/保量或單案收入；VS-EV已有海外換胎銷售，VS6認證與M6239/M6240配套是公司簡報主張，不把品牌贊助或獎項轉為銷量。以上歷史補齊不列12/4新重大訊息。",
+      "period": "2025年報；2026H1法說與Q3財報；12/4公開查找",
+      "sources": [
+        "2105-annual",
+        "2105-q3",
+        "2105-call",
+        "2105-agm",
+        "2105-peer-kenda",
+        "2105-peer-nankang"
+      ],
+      "limitations": [
+        "逐規格實際量產/客戶驗證與新增營收未揭，研發目標未當實績",
+        "獨立8/25文字QA未找到，影片未看；股東會只核1–6議事本文原圖",
+        "部分子公司/權益法投資未核閱，保留結論不消除",
+        "年報/財報只核所列範圍；無可靠具名法人EPS預估，不自估"
+      ],
+      "reviewed_at": "2026-12-04",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "projects": [
+        {
+          "project_id": "2105-rd-spiral",
+          "name": "TBR Spiral結構FEA",
+          "uses_and_customers": "卡車胎結構分析",
+          "status": "年報研發計畫，未找到逐項達標/驗收之新官方證據",
+          "commercial_timing": "公司預計完成量產2026Q3，不等於已量產",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-rd-mtb32",
+          "name": "32吋MTB Trail/Enduro",
+          "uses_and_customers": "登山車胎",
+          "status": "年報研發計畫，未找到逐項達標/驗收之新官方證據",
+          "commercial_timing": "公司預計完成量產2026Q4，不等於已量產",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-rd-noise",
+          "name": "PCR空腔共鳴音低減",
+          "uses_and_customers": "乘用車舒適及低噪",
+          "status": "年報研發計畫，未找到逐項達標/驗收之新官方證據",
+          "commercial_timing": "公司預計完成量產2026Q4，不等於已量產",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-rd-rrc",
+          "name": "低重量依存RRC模擬",
+          "uses_and_customers": "低滾阻技術",
+          "status": "年報研發計畫，未找到逐項達標/驗收之新官方證據",
+          "commercial_timing": "公司預計完成量產2026Q4，不等於已量產",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-rd-carnivore",
+          "name": "UT Carnivore新世代",
+          "uses_and_customers": "越野輪胎",
+          "status": "年報研發計畫，未找到逐項達標/驗收之新官方證據",
+          "commercial_timing": "公司預計完成量產2027Q4，不等於已量產",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-rd-razrxt",
+          "name": "美版鋼帶RAZR XT+",
+          "uses_and_customers": "北美越野需求",
+          "status": "年報研發計畫，未找到逐項達標/驗收之新官方證據",
+          "commercial_timing": "公司預計完成量產2028Q4，不等於已量產",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-bcxc",
+          "name": "BC XC全地形越野登山車胎",
+          "uses_and_customers": "自行車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-bcdh",
+          "name": "BC New DH競速下坡車胎",
+          "uses_and_customers": "自行車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-mav1",
+          "name": "MA-V1",
+          "uses_and_customers": "城市通勤",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-ma3di",
+          "name": "MA-3Di",
+          "uses_and_customers": "城市通勤",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-jp125",
+          "name": "日系OE125cc",
+          "uses_and_customers": "機車原廠配套",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-jp150",
+          "name": "日系OE150cc",
+          "uses_and_customers": "機車原廠配套",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-mcr",
+          "name": "MCR輕型打檔賽事",
+          "uses_and_customers": "賽事機車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-razrsc",
+          "name": "ATV RAZR SC",
+          "uses_and_customers": "短場越野",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-utrock",
+          "name": "UT高速越岩",
+          "uses_and_customers": "越野",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-formula10",
+          "name": "學生方程式10吋雨天胎",
+          "uses_and_customers": "學生賽車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-4x4",
+          "name": "4X4崎嶇重載",
+          "uses_and_customers": "越野/重載",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-allseason",
+          "name": "高性能四季胎",
+          "uses_and_customers": "乘用車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-summer-ev",
+          "name": "超高性能夏季電動休旅/轎車胎",
+          "uses_and_customers": "電動車與乘用車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-twtruck",
+          "name": "台系OE輕型卡車胎",
+          "uses_and_customers": "商用車",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-jpsummer",
+          "name": "日系OE休旅/轎車夏季胎",
+          "uses_and_customers": "兩車系規格開發",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-product-regional",
+          "name": "歐向Regional及北美17.5吋露營胎",
+          "uses_and_customers": "區域卡車與露營車兩規格",
+          "status": "年報列計畫開發；不與已成功之相近車型/品名混作全規格完成",
+          "commercial_timing": "未揭獨立商用日期",
+          "revenue_contribution": "未揭單項營收/獲利及具名客戶",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-equipment2026",
+          "name": "2026增設更新設備",
+          "uses_and_customers": "產能效率及自動化",
+          "status": "年報計畫，Q3已付設備款與未執行承諾是不同範圍",
+          "commercial_timing": "年報115年度",
+          "revenue_contribution": "規劃2275934仟元；Q3購置設備現金2140553仟元不當同範圍全部驗收",
+          "sources": [
+            "2105-annual",
+            "2105-q3"
+          ]
+        },
+        {
+          "project_id": "2105-india-capital",
+          "name": "印度Maxxis增資",
+          "uses_and_customers": "償還借款與營運資金",
+          "status": "11/9董事會決議，非對外訂單或新建廠證據",
+          "commercial_timing": "未揭入資完成日",
+          "revenue_contribution": "1900000仟盧比現增計畫，非集團外部新增營收",
+          "sources": [
+            "2105-q3"
+          ]
+        },
+        {
+          "project_id": "2105-kart",
+          "name": "PRESA/MAXXIS卡丁供應",
+          "uses_and_customers": "北美Champion of the Future與澳洲賽事",
+          "status": "年報北美2026供應、2027擴區為預期；8月公司稱澳洲指定供應商",
+          "commercial_timing": "澳洲合約2027/1/1–2031/12/31",
+          "revenue_contribution": "未揭合約售價/最低採購量；品牌贊助非等額營收",
+          "sources": [
+            "2105-annual",
+            "2105-call"
+          ]
+        },
+        {
+          "project_id": "2105-vsev",
+          "name": "VICTRA SPORT EV",
+          "uses_and_customers": "Tesla Model3等電動車換胎",
+          "status": "年報稱海外開始銷售，替換胎市場非Tesla原廠配套",
+          "commercial_timing": "既有上市",
+          "revenue_contribution": "未揭逐品收入；不因針對Tesla尺寸便稱Tesla OE訂單",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-vs6",
+          "name": "VICTRA SPORT6",
+          "uses_and_customers": "高性能乘用胎",
+          "status": "8月公司稱獲TUV SUD Premium Mark；認證/設計獎不代表已核市占或銷量",
+          "commercial_timing": "既有產品",
+          "revenue_contribution": "未單列收入",
+          "sources": [
+            "2105-call"
+          ]
+        },
+        {
+          "project_id": "2105-green",
+          "name": "METROLOADS PRO與次世代綠色材料",
+          "uses_and_customers": "回收碳煙/稻殼白煙/海洋回收紗、低滾阻噪音",
+          "status": "年報已有產品及2026次世代開發方向分開",
+          "commercial_timing": "既有產品與計畫規格各別",
+          "revenue_contribution": "未單列收入，不推碳權交易收入",
+          "sources": [
+            "2105-annual"
+          ]
+        },
+        {
+          "project_id": "2105-oem",
+          "name": "歐美及台灣OE配套拓展",
+          "uses_and_customers": "BMW、VW、Ford/GM備胎、北美Toyota電動SUV備胎",
+          "status": "年報既有交貨與共同開發分開；8月新增BMW F450GS指定胎",
+          "commercial_timing": "Toyota車款預計2027上市，非已量產交貨",
+          "revenue_contribution": "逐車型價格/收入未揭；不能以獲供應商獎推所有車型配套",
+          "sources": [
+            "2105-annual",
+            "2105-call"
+          ]
+        },
+        {
+          "project_id": "2105-taiwan-third",
+          "name": "台灣第三分廠/卡丁線",
+          "uses_and_customers": "賽事及輪胎製造",
+          "status": "年報稱2023已生產，屬歷史既有產能",
+          "commercial_timing": "2023",
+          "revenue_contribution": "未單列營收，不再列2026新廠",
+          "sources": [
+            "2105-annual"
+          ]
+        }
+      ],
+      "update_id": "research-20261204-2105-v1-developments"
+    },
+    "transition": {
+      "text": "轉型仍是輪胎本業產品高值化、低滾阻低噪及電動車/越野/賽事利基、跨區製造與品牌通路，沒有充分證據稱新非輪胎業務已取代主要獲利。中國供給競爭、區域貿易壁壘、原料波動、匯率、研發與配套驗證及設備折舊為主要追蹤；年報當時宏觀預期不當今日已驗證事實。\nQ3單季毛利與利益下降須與前三季仍成長分開；保留核閱與印度還款資金安排保留追蹤，不推違約或零風險。5/26議事錄1–6頁各案未見股東提問，臨時動議無；配息1.8元屬2025盈餘分配，不外推2026保證股利。8/25官網有影片，簡報非問答逐字稿；查官網法說頁/指定原件及官方搜尋未找到獨立文字QA，未看影片，不能說已讀完整問答。",
+      "period": "2025年報；2026H1法說與Q3財報；12/4公開查找",
+      "sources": [
+        "2105-annual",
+        "2105-q3",
+        "2105-call",
+        "2105-agm",
+        "2105-peer-kenda",
+        "2105-peer-nankang"
+      ],
+      "limitations": [
+        "逐規格實際量產/客戶驗證與新增營收未揭，研發目標未當實績",
+        "獨立8/25文字QA未找到，影片未看；股東會只核1–6議事本文原圖",
+        "部分子公司/權益法投資未核閱，保留結論不消除",
+        "年報/財報只核所列範圍；無可靠具名法人EPS預估，不自估"
+      ],
+      "reviewed_at": "2026-12-04",
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "update_id": "research-20261204-2105-v1-transition"
+    },
+    "lookup_completion": "completed_lookup_with_disclosed_gaps",
+    "lookup_completed_at": "2026-12-04T13:36:51.364142+08:00",
+    "lookup_origin_date": "2026-12-04",
+    "lookup_task_id": "daily-backfill-20261204-min1",
+    "lookup_completion_unit": "整家公司公開資料查找完成附缺漏",
+    "limitations": [
+      "Q3單季下降與累計改善分開；部分非重要子公司未核閱保留結論。",
+      "Tesla替換胎不是Tesla原廠OE訂單；研發目標不當實際量產。",
+      "印度現增供還款與營運資金，不當新廠收入。",
+      "8/25文字QA未取得且未看影片；股東會議事錄1–6原圖依已讀範圍列示。"
+    ],
+    "meeting_research": {
+      "event_date": "2026-08-25",
+      "kind": "法說會",
+      "status": "meeting_complete_with_disclosed_gaps",
+      "reviewed_at": "2026-12-04",
+      "original_qa_verified": false,
+      "batch_id": "research-20261204-2105-v1"
+    }
   }
 }
