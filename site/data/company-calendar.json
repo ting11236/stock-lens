@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -287,7 +287,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "1339.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-08",
+        "description": "介紹公司概況，說明營運成果和未來展望",
+        "end_date": "2026-12-08",
+        "kind": "法說會",
+        "location": "彰化縣鹿港鎮興業路8號(昭輝辦公大樓會議室)",
+        "name": "昭輝",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "1339.TW",
+        "time": "15:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -6279,126 +6290,6 @@
   },
   "errors": [],
   "events": [
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "勝悅-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1340.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "東華",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1418.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "艾美特-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1626.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "翔耀",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "2438.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "佰鴻",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3031.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "遠見",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3040.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "景岳",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3164.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "眾達-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "4977.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "意騰-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "7749.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-08",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-08",
-      "kind": "股東常會",
-      "location": "",
-      "name": "東哥遊艇",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "8478.TW",
-      "time": ""
-    },
     {
       "cancelled": false,
       "date": "2026-06-09",
@@ -26846,6 +26737,23 @@
     {
       "cancelled": false,
       "date": "2026-12-04",
+      "description": "公告本公司處分重要子公司達喪失控制力之相關事宜",
+      "end_date": "2026-12-04",
+      "fact_date": "2026-12-04",
+      "kind": "重大訊息",
+      "name": "大眾控",
+      "research_impact": {
+        "policy": "research-impact-v1",
+        "reason": "控制權或主要資產變動",
+        "status": "material"
+      },
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "symbol": "3701.TW",
+      "time": "164108"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-04",
       "description": "報告本公司115年前三季財務業務狀況",
       "end_date": "2026-12-04",
       "kind": "法說會",
@@ -27106,6 +27014,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "9917.TW",
       "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-08",
+      "description": "介紹公司概況，說明營運成果和未來展望",
+      "end_date": "2026-12-08",
+      "kind": "法說會",
+      "location": "彰化縣鹿港鎮興業路8號(昭輝辦公大樓會議室)",
+      "name": "昭輝",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "1339.TW",
+      "time": "15:00"
     },
     {
       "cancelled": false,
@@ -38743,37 +38663,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "name": "2026-11 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
     },
     {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -74511,6 +74431,26 @@
     },
     {
       "cancelled": false,
+      "date": "2026-12-04",
+      "description": "公告本公司處分重要子公司達喪失控制力之相關事宜",
+      "due_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "fact_date": "2026-12-04",
+      "kind": "重大訊息",
+      "name": "大眾控",
+      "reason": "控制權或主要資產變動：公告本公司處分重要子公司達喪失控制力之相關事宜",
+      "research_impact": {
+        "policy": "research-impact-v1",
+        "reason": "控制權或主要資產變動",
+        "status": "material"
+      },
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "3701.TW",
+      "time": "164108"
+    },
+    {
+      "cancelled": false,
       "date": "2026-12-02",
       "description": "本公司受邀115/12/2~12/3參加瑞銀證券(UBS)於在Scottsdale舉辦之Global Technology and AI Conference 2026，會中就本公司11/17法說會已公開發佈之財務數字、經營績效等相關資訊做說明。",
       "due_date": "2026-12-04",
@@ -75170,5 +75110,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2026-12-05T03:12:18+08:00"
+  "updated_at": "2026-12-06T02:49:45+08:00"
 }
