@@ -1,0 +1,750 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261207-risk-restructuring-v1",
+    "ready": true,
+    "created_at": "2026-12-07T21:45:14.346029+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 2,
+    "updates_sha256": "sha256:478fb2b07dfdc399ac1bf71aed1a67253f5e45a689d721a0a7307ea7c2217443",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "validation": {
+      "baseline_verified": true,
+      "official_bodies_read": true,
+      "duplicate_event_keys_removed": true,
+      "conditional_closing_not_completed": true,
+      "estimated_loss_not_final": true,
+      "partial_scope_no_company_review_refresh": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-risk-restructuring-v1-2324-developments",
+      "task_id": "monitor-review-2324.TW|2026-12-07|170741|1",
+      "project_id": "2324-huayuan-hongye-restructuring",
+      "origin_date": "2026-12-07",
+      "company_code": "2324",
+      "company_name": "仁寶",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:7b904f528898487c658ab3fc93d235ab8c16e6a16f1ea0afb7a7cbc102f23438",
+      "old_content": null,
+      "new_content": {
+        "text": "仁寶12/7董事會通過投資架構調整，因華元持續虧損及巨騰控制權變化，公司預期降低投資風險。第一階段擬向關係人華元取得宏葉99.97%股權，對價848745300元；同日由Flight Global出售華元8.97%予久德，對價524630107元，以股息分派、權利轉讓及抵銷結算，不另付現金。仍須政府核准等交割條件，不能稱已交割或全數已出清。\n第二階段剩餘華元27.65%擬在巨騰相關售股交割起三年或2030/5/31較晚期限前處分；按2029/12/31公允價值機制、該批估值不低於4000萬美元，對價以巨騰新股支付，非保證收到4000萬美元現金。公告初估整體華元出售交易損失約7.3億元，待會計師查核，未當已確定認列額。\n宏葉貸予巨騰關係企業的本金及利息約定在宏葉交割後兩年內清償，鄭立育提供相關貸款及其他應收款擔保；有擔保不等於款項已收回。追蹤交割、初估損失定案與應收回收，不把取得股權當新產品營收。\n另12/6公司澄清媒體所述輝達要求暫停先進晶片AI伺服器出貨並非事實，稱公告時伺服器營運正常。此為公司澄清，不自行保證未來訂單或排除所有出口管制風險。",
+        "period": "2026/12/4–12/7已揭露事件；固定監看截止12/7 21:20:38+08",
+        "sources": [
+          "2324.TW|2026-12-06|132153|1",
+          "2324.TW|2026-12-07|170741|1",
+          "2324.TW|2026-12-07|182921|2",
+          "2324.TW|2026-12-07|184333|3"
+        ],
+        "event_ids": [
+          "2324.TW|2026-12-06|132153|1",
+          "2324.TW|2026-12-07|170741|1",
+          "2324.TW|2026-12-07|182921|2",
+          "2324.TW|2026-12-07|184333|3"
+        ],
+        "scope": "event_only",
+        "whole_company_reviewed_at_update": false,
+        "limitations": [
+          "未進行整家公司完整研究；未揭金額與結果留待後續正式資料。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2324.TW|2026-12-06|132153|1",
+          "publisher": "仁寶／公開資訊觀測站",
+          "title": "說明媒體報導內容",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "132153",
+            "spoke_date": "20261206",
+            "co_id": "2324",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-06T13:21:53+08:00",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+          "json_pointer": "/events/120",
+          "archive_sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+          "read_scope": "完整公告說明；末端程式碼非研究資料"
+        },
+        {
+          "source_id": "2324.TW|2026-12-07|170741|1",
+          "publisher": "仁寶／公開資訊觀測站",
+          "title": "公告本公司召開重大訊息說明記者會內容",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "170741",
+            "spoke_date": "20261207",
+            "co_id": "2324",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-07T17:07:41+08:00",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+          "json_pointer": "/events/184",
+          "archive_sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+          "read_scope": "完整公告說明；末端程式碼非研究資料"
+        },
+        {
+          "source_id": "2324.TW|2026-12-07|182921|2",
+          "publisher": "仁寶／公開資訊觀測站",
+          "title": "代子公司Flight Global Holding Inc.公告董事會 通過分兩階段處分其所持有之華元科技控股有限公司全部股權",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "2",
+            "spoke_time": "182921",
+            "spoke_date": "20261207",
+            "co_id": "2324",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-07T18:29:21+08:00",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+          "json_pointer": "/events/205",
+          "archive_sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+          "read_scope": "完整公告說明；末端程式碼非研究資料"
+        },
+        {
+          "source_id": "2324.TW|2026-12-07|184333|3",
+          "publisher": "仁寶／公開資訊觀測站",
+          "title": "公告本公司董事會決議通過向關係人收購 宏葉新技股份有限公司約99.97%股權",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "3",
+            "spoke_time": "184333",
+            "spoke_date": "20261207",
+            "co_id": "2324",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-07T18:43:33+08:00",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/缺漏正文重試補充.json",
+          "json_pointer": "/events/3",
+          "archive_sha256": "sha256:af64a5a65de11bab5ca83f515545a4a235a19f23b2d2afa9654cb0326d9cda76",
+          "read_scope": "完整公告說明；末端程式碼非研究資料"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/風險與重組完整基線_20261207_2324.json",
+      "research_completed_at": "2026-12-07T21:45:14.346029+08:00",
+      "whole_company_count": 0,
+      "event_keys": [
+        "2324.TW|2026-12-06|132153|1",
+        "2324.TW|2026-12-07|170741|1",
+        "2324.TW|2026-12-07|182921|2",
+        "2324.TW|2026-12-07|184333|3"
+      ],
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "投資損失及交割/回收條件影響既有風險判讀"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-risk-restructuring-v1-2891-developments",
+      "task_id": "monitor-review-2891.TW|2026-12-06|134950|1",
+      "project_id": "2891-taiwan-life-cyber-20261204",
+      "origin_date": "2026-12-07",
+      "company_code": "2891",
+      "company_name": "中信金",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:3f3e7fa66c36a4ca7fe260d9139de8b8fa9affd5433ce2d369f6cb89e7e1e62e",
+      "old_content": null,
+      "new_content": {
+        "text": "台灣人壽12/6公告，12/4行動投保建議書系統遭未經授權查詢，已啟動防禦、資安鑑識並通報主管機關。這是具體資安及資料保護風險，列風險狀態追蹤；不將一般法定重大訊息標籤自動當財務重大事件。\n公司稱截至公告時對財務或業務無重大影響；未揭受影響資料/人數、損失額或鑑識最終結果，不寫已排除外洩、零損失或事件結案。保險理賠欄不適用，不是已獲賠。後續僅於正式調查、實際影響或補救有實質新資料時更新。",
+        "period": "2026/12/4–12/7已揭露事件；固定監看截止12/7 21:20:38+08",
+        "sources": [
+          "2891.TW|2026-12-06|134950|1"
+        ],
+        "event_ids": [
+          "2891.TW|2026-12-06|134950|1"
+        ],
+        "scope": "event_only",
+        "whole_company_reviewed_at_update": false,
+        "limitations": [
+          "未進行整家公司完整研究；未揭金額與結果留待後續正式資料。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2891.TW|2026-12-06|134950|1",
+          "publisher": "中信金／公開資訊觀測站",
+          "title": "代子公司台灣人壽公告發生資通安全事件",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "134950",
+            "spoke_date": "20261206",
+            "co_id": "2891",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-06T13:49:50+08:00",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+          "json_pointer": "/events/121",
+          "archive_sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+          "read_scope": "完整公告說明；末端程式碼非研究資料"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/風險與重組完整基線_20261207_2891.json",
+      "research_completed_at": "2026-12-07T21:45:14.346029+08:00",
+      "whole_company_count": 0,
+      "event_keys": [
+        "2891.TW|2026-12-06|134950|1"
+      ],
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "具體未授權查詢及尚未結案的個資/資安風險；不誇稱重大財務損失"
+    }
+  ],
+  "before_official_records": {
+    "2324.TW": null,
+    "2891.TW": null
+  },
+  "before_overviews": {
+    "2324.TW": {
+      "name": "仁寶",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "其他上市業務",
+      "source_row": 275,
+      "business": "筆電等PC、伺服器及智慧裝置代工",
+      "direction": "AI伺服器整機／機櫃與液冷；大溪廠2026年8月啟用，公司預期Q4逐步貢獻收入",
+      "profit_mechanism": "PC與非PC代工毛利；公司Q2說明另有金融資產評價利益",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "H1業外增幅篩選；獲利與業外原因",
+      "urls": [
+        "https://www.compal.com/en-us/media/344/ren-bao-dian-nao-min-guo-115nian-di-er-ji-ying-yun",
+        "https://www.compal.com/vi/media/343/ren-bao-da-xi-aisi-fu-qi-zhi-zao-zhong-xin-zheng",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 9102.53024,
+        "fy2025": 7575.1303,
+        "q32025": 1871.19663,
+        "q42025": 1908.5223099999998,
+        "q12026": 2013.0353599999999,
+        "q22026": 2382.94676,
+        "ttm": 8175.701059999999,
+        "h1_operating_profit": 54.98838,
+        "h1_nonoperating": 22.31175,
+        "h1_pretax": 77.30013,
+        "h1_parent_profit": 50.99911,
+        "h1_operating_margin": 0.012508781541631899,
+        "h1_nonoperating_share": 0.288637936313949,
+        "fy2025_parent_profit": 60.29892,
+        "q22026_parent_profit": 31.32716,
+        "screening": "H1業外增幅篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 4395.98212,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 9102.53024,
+            "net_income": 100.4241,
+            "eps": 2.3,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 3795.4113599999996,
+            "net_income": 26.736890000000002,
+            "eps": 0.6100000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 5666.6079899999995,
+            "net_income": 46.210300000000004,
+            "eps": 1.06,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 7575.1303,
+            "net_income": 60.29892,
+            "eps": 1.38,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 2013.0353599999999,
+            "net_income": 19.67195,
+            "eps": 0.45,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 4395.98212,
+            "net_income": 50.99911,
+            "eps": 1.18,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 2.15,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 2.9,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 1.67,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 1.76,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 1871.19663,
+              "eps": 0.44999999999999996,
+              "net_income": 19.47341
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 1908.5223100000003,
+              "eps": 0.31999999999999984,
+              "net_income": 14.088619999999999
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 2013.0353599999999,
+              "eps": 0.45,
+              "net_income": 19.67195
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 2382.94676,
+              "eps": 0.73,
+              "net_income": 31.327160000000003
+            }
+          ],
+          "ttms": 8175.701059999999,
+          "ttm_eps": 1.9499999999999995,
+          "ttm_parent_profit": 84.56114000000001,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 8,175.70 億元；每股盈餘 1.95 元；歸母淨利 84.56 億元。營收未扣成本與費用，不等於獲利。獲利機制：PC與非PC代工毛利；公司Q2說明另有金融資產評價利益。",
+      "events": [
+        {
+          "period": "2026-08-13",
+          "type": "獲利與業外原因",
+          "status": "公司季度新聞確認",
+          "text": "公司指出2026Q2業外受金融資產評價利益影響；不得將全部稅前盈餘視為代工本業。金額與金融資產分類待財報附註核對。",
+          "urls": [
+            "https://www.compal.com/en-us/media/344/ren-bao-dian-nao-min-guo-115nian-di-er-ji-ying-yun"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026H1 vs 2025H1",
+          "type": "業外增加",
+          "status": "數值篩選；原因待核對",
+          "text": "業外由-6.13億元變為22.31億元；增額≥1億元且超過去年絕對值。未確認全屬非經常性。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "法人共識（媒體轉載FactSet）",
+          "period": "2026全年",
+          "scope": "合併營收",
+          "unit": "新台幣億元",
+          "low": 9588.019999999999,
+          "high": null,
+          "published_at": "2026-09-21",
+          "limitations": "營收中位數9588.02億元，最低8878.72、最高9817.7196；非公司財測，未確認後續修正。",
+          "urls": [
+            "https://news.cnyes.com/news/id/6611834"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "2324",
+            "name": "仁寶",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 5217.8274,
+            "liabilities": 3682.20677,
+            "equity": 1535.62063,
+            "parent_equity": 1381.1975599999998,
+            "cash": 829.28768,
+            "current_assets": 4237.593339999999,
+            "current_liabilities": 3451.3762399999996,
+            "listed_borrowings": 1043.55866,
+            "listed_leases": 78.2791,
+            "operating_cashflow": -136.57905,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2314&companyId=2316&companyId=2321&companyId=2323&companyId=2324",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2314&companyId=2316&companyId=2321&companyId=2323&companyId=2324",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "2324",
+            "name": "仁寶",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 4389.07277,
+            "liabilities": 2912.3036899999997,
+            "equity": 1476.7690799999998,
+            "parent_equity": 1318.0789,
+            "cash": 832.90346,
+            "current_assets": 3608.05145,
+            "current_liabilities": 2686.21676,
+            "listed_borrowings": 788.88829,
+            "listed_leases": 94.26176000000001,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2314&companyId=2316&companyId=2321&companyId=2323&companyId=2324",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2314&companyId=2316&companyId=2321&companyId=2323&companyId=2324",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    },
+    "2891.TW": {
+      "name": "中信金",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "臺灣50業務",
+      "source_row": 16,
+      "business": "中國信託銀行、台灣人壽、證券與投信等",
+      "direction": "私人銀行／高資產服務及AI智能投資；屬持續發展方向，不宣稱全為2026首創",
+      "profit_mechanism": "銀行利差／手續費及人壽保險與投資收益；此為業務機制概述",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "本次財務篩選未觸發；非無風險認定",
+      "urls": [
+        "https://www.ctbcholding.com/content/twhoo/zh_tw/index/sitemap.html",
+        "https://mkt.ctbcbank.com/long/financial/N2025042800030_01/index.html",
+        "https://www.ctbcbank.com/content/dam/minisite/long/fund/roboadvisor/index.html",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "金控淨收益",
+        "fy2024": 1894.0957299999998,
+        "fy2025": 2448.9467099999997,
+        "q32025": 644.39705,
+        "q42025": 709.35768,
+        "q12026": 598.59484,
+        "q22026": 587.38017,
+        "ttm": 2539.7297399999998,
+        "h1_operating_profit": null,
+        "h1_nonoperating": null,
+        "h1_pretax": 492.16152,
+        "h1_parent_profit": 395.37275,
+        "h1_operating_margin": null,
+        "h1_nonoperating_share": "",
+        "fy2025_parent_profit": 806.19233,
+        "q22026_parent_profit": 164.33711,
+        "screening": "未觸發本次篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 1185.9750099999999,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "金控淨收益",
+            "revenue": 1894.0957299999998,
+            "net_income": 720.28449,
+            "eps": 3.64,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "金控淨收益",
+            "revenue": 1095.1919799999998,
+            "net_income": 358.40735,
+            "eps": 1.78,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "金控淨收益",
+            "revenue": 1739.5890299999999,
+            "net_income": 607.59332,
+            "eps": 3.06,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "金控淨收益",
+            "revenue": 2448.9467099999997,
+            "net_income": 806.19233,
+            "eps": 4.08,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "金控淨收益",
+            "revenue": 598.59484,
+            "net_income": 231.03564,
+            "eps": 1.18,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "金控淨收益",
+            "revenue": 1185.9750099999999,
+            "net_income": 395.37275,
+            "eps": 1.96,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 2.15,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 2.73,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 1.55,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 2.82,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "金控淨收益",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 644.39705,
+              "eps": 1.28,
+              "net_income": 249.18596999999994
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 709.3576799999998,
+              "eps": 1.02,
+              "net_income": 198.59901000000002
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 598.59484,
+              "eps": 1.18,
+              "net_income": 231.03564
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 587.3801699999999,
+              "eps": 0.78,
+              "net_income": 164.33711
+            }
+          ],
+          "ttms": 2539.7297399999998,
+          "ttm_eps": 4.26,
+          "ttm_parent_profit": 843.1577299999999,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）金控淨收益 2,539.73 億元；每股盈餘 4.26 元；歸母淨利 843.16 億元。營收未扣成本與費用，不等於獲利。獲利機制：銀行利差／手續費及人壽保險與投資收益；此為業務機制概述。",
+      "events": [],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.ctbcholding.com/content/twhoo/zh_tw/index/sitemap.html",
+            "https://mkt.ctbcbank.com/long/financial/N2025042800030_01/index.html",
+            "https://www.ctbcbank.com/content/dam/minisite/long/fund/roboadvisor/index.html"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "2891",
+            "name": "中信金",
+            "date": "2026-06-30",
+            "type": "fh",
+            "basis": "合併",
+            "assets": 102575.39606,
+            "liabilities": 95215.18922,
+            "equity": 7360.20684,
+            "parent_equity": 7059.38771,
+            "cash": 1356.12611,
+            "current_assets": null,
+            "current_liabilities": null,
+            "listed_borrowings": null,
+            "listed_leases": 276.52424,
+            "operating_cashflow": -15.8454,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "2891",
+            "name": "中信金",
+            "date": "2025-12-31",
+            "type": "fh",
+            "basis": "合併",
+            "assets": 93310.8667,
+            "liabilities": 87818.05470000001,
+            "equity": 5492.812,
+            "parent_equity": 5183.433099999999,
+            "cash": 1351.2338599999998,
+            "current_assets": null,
+            "current_liabilities": null,
+            "listed_borrowings": null,
+            "listed_leases": 271.13268999999997,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "金融／異業報表。流動比率及現金覆蓋比不套用一般業判讀。資本適足率已補銀行、金控及華票；保險與證券監理指標未補齊。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345\nhttps://mopsfin.twse.com.tw/compare/adequacy?compareItem=FinancialHoldingCapitalAdequacy&ys=20262&qnumber=2&quarter=true&finCompanyId=2880&finCompanyId=2881&finCompanyId=2882&finCompanyId=2883&finCompanyId=2884&finCompanyId=2885&finCompanyId=2886&finCompanyId=2887&finCompanyId=2889&finCompanyId=2890&finCompanyId=2891&finCompanyId=2892&finCompanyId=5880",
+        "regulatory": {
+          "capital_adequacy": 1.0797,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "金控集團"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "2324.TW": "sha256:d59c48a170c023eeee518a94f95a82e4762127351819a103c6f4921b9bb63e57",
+    "2891.TW": "sha256:c7a7d14f257d092498dba2bc6f0a447ffeff92e57a37c0f9a7fcce38492d0839"
+  },
+  "source_evidence_verification": [
+    {
+      "source_id": "2324.TW|2026-12-06|132153|1",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+      "sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+      "event_key": "2324.TW|2026-12-06|132153|1",
+      "statement_sha256": "sha256:13e3e34afe0ffdcd99ce9377cfd97453bac9816dd0181cb8e8c3a97a6781c9b3"
+    },
+    {
+      "source_id": "2324.TW|2026-12-07|170741|1",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+      "sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+      "event_key": "2324.TW|2026-12-07|170741|1",
+      "statement_sha256": "sha256:7b785a8ec96691b7f88364e9fc4849a10cec61b2556bd5acd93a92f308716c8d"
+    },
+    {
+      "source_id": "2324.TW|2026-12-07|182921|2",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+      "sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+      "event_key": "2324.TW|2026-12-07|182921|2",
+      "statement_sha256": "sha256:dd8bfe02f10e74a383c845224263143c17e94eaa03c1b8f0c31906f9943b1bd3"
+    },
+    {
+      "source_id": "2324.TW|2026-12-07|184333|3",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/缺漏正文重試補充.json",
+      "sha256": "sha256:af64a5a65de11bab5ca83f515545a4a235a19f23b2d2afa9654cb0326d9cda76",
+      "event_key": "2324.TW|2026-12-07|184333|3",
+      "statement_sha256": "sha256:9cd3ee407c2e9caa7d1f3e830c9693fd46ab46d8e5a69058bf0a1e34f8596e0c"
+    },
+    {
+      "source_id": "2891.TW|2026-12-06|134950|1",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-官方監看/區間公告及正文.json",
+      "sha256": "sha256:316b5fb28549f38ac89e8d83b65c299cc8d9fb45ae87eecc129306a5b5dfa96e",
+      "event_key": "2891.TW|2026-12-06|134950|1",
+      "statement_sha256": "sha256:940b2c7b71d3c1c71ffdc79b4287e12c07a8f665987a99680e91cc79e85c6841"
+    }
+  ],
+  "adoption_rules": {
+    "only_delivered_sections_changed": true,
+    "company_reviewed_at_preserved": true,
+    "2324_three_notices_same_restructuring": true,
+    "2324_estimated_loss_and_conditional_closing_kept_separate": true,
+    "2891_fact_date_1204_announced_1206": true,
+    "2886_not_published": true,
+    "whole_company_count": 0,
+    "company_event_count": 2,
+    "global_cutoff_not_advanced": true
+  }
+}
