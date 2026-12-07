@@ -1,0 +1,1280 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261207-1904-v1",
+    "ready": true,
+    "created_at": "2026-12-07T21:43:23.961200+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:c6b5e55976c913850db5be83a0c63a4f614e78ed149aa3dcaff8af599fa62da6",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "fixed_project_count": 21,
+    "validation": {
+      "official_sources_read": true,
+      "table_images_verified": true,
+      "baseline_verified": true,
+      "qualified_review_preserved": true,
+      "old_forecast_checked_against_latest_actual": true,
+      "not_recent_event": true,
+      "source_gaps_disclosed": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-1904-v1-business",
+      "task_id": "daily-backfill-20261207-min1",
+      "project_id": "1904-company-research",
+      "origin_date": "2026-12-07",
+      "company_code": "1904",
+      "company_name": "正隆",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:12d52beae944329d43e58e87ee169125538963285f01fc5d89ec7549dee31384",
+      "old_content": null,
+      "new_content": {
+        "text": "正隆以回收紙與紙漿製造工業用紙、瓦楞紙板/紙箱、家庭用紙及相關紙品，串聯原紙生產與紙器加工。工紙供紙器廠及下游電子、食品、化工、紡織與農產包裝；家紙以春風、蒲公英等供家庭及商用清潔場景。客戶與供應商無單一占比超過10%之年報揭露，不自行指定品牌客戶。原料來自國內回收及海外紙源，成本與能源、紙價及產銷效率共同影響毛利。\n2026/6簡報名目工紙產能台灣168萬噸、越南100萬噸；另台灣白卡5萬、家紙7.2萬噸，合計280.2萬噸紙/紙板。紙器總產能20.64億平方米，不能當實際產量。H1營收區域台灣64.9%、中國4.3%、越南30.8%；產品紙板38%、紙器50.5%、紙張10.9%、其他0.6%，營收占比非獲利占比。\n相似同業（研究判斷）：1907永豐餘的工紙/紙器事業可比回收纖維到包裝的一貫模式，但母公司含其他事業；1909榮成亦生產工紙及紙器，可比原料、需求及產能循環，區域布局及集團結構不同，不直接等同估值。",
+        "period": "2025年報、2026H1法說及2026Q3財報；最新項目新聞至11/20；12/7查找",
+        "sources": [
+          "1904-annual",
+          "1904-agm",
+          "1904-q3",
+          "1904-call",
+          "1904-qa",
+          "1904-news0821",
+          "1904-news1120",
+          "1904-peer-1907",
+          "1904-peer-1909"
+        ],
+        "limitations": [
+          "客戶名稱、各新線專屬營收及實際利用率未完整分開揭露，不以產能當產量或營收。",
+          "年報所列越南家庭用紙TM2原預計2026H1；8/21簡報/問答與11/20新聞未提供其獨立實際投產確認，保留未確認。",
+          "寧平年產能8/21紀錄稱1億平方米，11/20官方新聞改述1.2億，以較新公司說法列預計值；未量產。",
+          "法說毛利率20.5%為8/21公司預估；Q3已公布實績較低，不能沿用成已達標。",
+          "無可靠具名法人預估，未自行估EPS；本次未聽影片，年報/股東會/財報僅核列明範圍。"
+        ],
+        "reviewed_at": "2026-12-07",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1904-annual",
+          "title": "2025年報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2025_1904_20260529F04_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2025_1904_20260529F04.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/annual.pdf",
+          "file_sha256": "3e89112625055b6c53d67af87f222e7e9b6084a18c551403e03a877f1e76b08d",
+          "read_scope": "PDF2–3、61–68、80–82原圖；業務產品、客戶、研發、設備及年度財務，不稱98頁全文"
+        },
+        {
+          "source_id": "1904-agm",
+          "title": "2026/5/29股東會議事錄",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2026_1904_20260529F05_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2026_1904_20260529F05.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/agm.pdf",
+          "file_sha256": "a99b8318ab3ac71c3fe0b3eeb13f0e1fe1f1a6b7911ac3aaa4ac9d246979541c",
+          "read_scope": "PDF1、10–14原圖；日期及決議/問答記載；其餘附件未全讀"
+        },
+        {
+          "source_id": "1904-q3",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/202603_1904_AI1_20261207_213359.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "A",
+              "co_id": "1904",
+              "filename": "202603_1904_AI1.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/q3.pdf",
+          "file_sha256": "010ea2f1085cb878e1418303db3ee3ccbdec4a57636c8f12d7487c2a45322015",
+          "read_scope": "PDF3–8、18、33、47、54–56文字，55–56分部表原圖；非56頁全文"
+        },
+        {
+          "source_id": "1904-call",
+          "title": "2026/8/21法人說明會簡報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "request": {
+            "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "filePath": "/home/html/nas/STR/",
+              "fileName": "190420260821M001.pdf",
+              "functionName": "t100sb02_1"
+            }
+          },
+          "download_url": null,
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/call.pdf",
+          "file_sha256": "1fcde33efdd11a1c60e59cd2a0e40ce4d90b7f42a269322a5dae8134a3bc440d",
+          "read_scope": "15頁文字；6產能及10營收結構原圖；影片未聽"
+        },
+        {
+          "source_id": "1904-qa",
+          "title": "2026/8/21法人說明會議紀錄及15題問答",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://www.clc.com.tw/briefing",
+          "request": null,
+          "download_url": "https://www.clc.com.tw/files2?i=69&type=briefing&token=2612072141142bhfsh",
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/qa.pdf",
+          "file_sha256": "5e977317b6055edf3dd49fd07138d400afea2c4e3221843a45ee066c9c4ec180",
+          "read_scope": "3頁官方會議紀錄全文文字；第2頁問答表原圖"
+        },
+        {
+          "source_id": "1904-news0821",
+          "publisher": "正隆",
+          "title": "法說新聞稿",
+          "url": "https://www.clc.com.tw/new?i=1053",
+          "published_at": "2026-08-21",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news0821.html",
+          "file_sha256": "3909616f4ab36eab4bff1f7ee25f747344e64cc81acfb2976364c066deb766bf",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-news1120",
+          "publisher": "正隆",
+          "title": "越南平陽百萬噸與寧平紙器布局",
+          "url": "https://www.clc.com.tw/new?i=1073",
+          "published_at": "2026-11-20",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news1120.html",
+          "file_sha256": "19c995b5c07816ee8519281d4154409977d4924ff1851ba996e4c89b043db905",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-peer-1907",
+          "publisher": "永豐餘",
+          "title": "永豐餘工業用紙及紙器事業",
+          "url": "https://www.yfy.com/tw/invest_culture_9_contacts.html",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        },
+        {
+          "source_id": "1904-peer-1909",
+          "publisher": "臺灣證券交易所",
+          "title": "榮成上市公司簡介",
+          "url": "https://www.twse.com.tw/pdf/ch/1909_ch.pdf",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1904最新完整基線_20261207_截止212038.json",
+      "research_completed_at": "2026-12-07T21:43:23.961200+08:00",
+      "whole_company_count": 1,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-1904-v1-earnings",
+      "task_id": "daily-backfill-20261207-min1",
+      "project_id": "1904-company-research",
+      "origin_date": "2026-12-07",
+      "company_code": "1904",
+      "company_name": "正隆",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:12d52beae944329d43e58e87ee169125538963285f01fc5d89ec7549dee31384",
+      "old_content": null,
+      "new_content": {
+        "text": "紙與包裝本業受紙價、廢紙/紙漿、能源、產品組合及稼動率影響。最新Q3單季收入12776664、營業利益593035、歸母453221仟元，EPS0.41；前三季收入34883889、營業利益2136184、歸母2061342仟元，EPS1.86。總淨利2164979與歸母口徑不同，不混用。\n前三季其他利益及損失777783仟元含Q2蘇州不動產處分利益748491；附註另列匯兌利益59144、去年匯損394256，均須與本業分開。蘇州帳面77496、淨處分價款825987仟元；不能把一次性收益當製紙持續利潤。\n前三季台灣/中國/東南亞對外營收21974620/1511398/11397871仟元，分部稅前利益1451257/760565/447521；中國有處分因素，東南亞由去年虧損600819轉正，但不是單一新線專屬獲利。分部內交易須沖銷，不再加進外部營收。\n營業淨現流3537239、購置設備2899708、期末現金6023541仟元；未到期工程設備合約3403069、土地開發未付1610164為承諾，不是全數已支出或全部越南投資。11/12保留核閱涉及未核閱非重要子公司及權益法資料；未核閱子公司資產9731764占13.07%、負債2732707占6.44%，不能改稱無保留查核。數字串接及計算由網站負責。",
+        "period": "2025年報、2026H1法說及2026Q3財報；最新項目新聞至11/20；12/7查找",
+        "sources": [
+          "1904-annual",
+          "1904-agm",
+          "1904-q3",
+          "1904-call",
+          "1904-qa",
+          "1904-news0821",
+          "1904-news1120",
+          "1904-peer-1907",
+          "1904-peer-1909"
+        ],
+        "limitations": [
+          "客戶名稱、各新線專屬營收及實際利用率未完整分開揭露，不以產能當產量或營收。",
+          "年報所列越南家庭用紙TM2原預計2026H1；8/21簡報/問答與11/20新聞未提供其獨立實際投產確認，保留未確認。",
+          "寧平年產能8/21紀錄稱1億平方米，11/20官方新聞改述1.2億，以較新公司說法列預計值；未量產。",
+          "法說毛利率20.5%為8/21公司預估；Q3已公布實績較低，不能沿用成已達標。",
+          "無可靠具名法人預估，未自行估EPS；本次未聽影片，年報/股東會/財報僅核列明範圍。"
+        ],
+        "reviewed_at": "2026-12-07",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1904-annual",
+          "title": "2025年報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2025_1904_20260529F04_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2025_1904_20260529F04.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/annual.pdf",
+          "file_sha256": "3e89112625055b6c53d67af87f222e7e9b6084a18c551403e03a877f1e76b08d",
+          "read_scope": "PDF2–3、61–68、80–82原圖；業務產品、客戶、研發、設備及年度財務，不稱98頁全文"
+        },
+        {
+          "source_id": "1904-agm",
+          "title": "2026/5/29股東會議事錄",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2026_1904_20260529F05_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2026_1904_20260529F05.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/agm.pdf",
+          "file_sha256": "a99b8318ab3ac71c3fe0b3eeb13f0e1fe1f1a6b7911ac3aaa4ac9d246979541c",
+          "read_scope": "PDF1、10–14原圖；日期及決議/問答記載；其餘附件未全讀"
+        },
+        {
+          "source_id": "1904-q3",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/202603_1904_AI1_20261207_213359.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "A",
+              "co_id": "1904",
+              "filename": "202603_1904_AI1.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/q3.pdf",
+          "file_sha256": "010ea2f1085cb878e1418303db3ee3ccbdec4a57636c8f12d7487c2a45322015",
+          "read_scope": "PDF3–8、18、33、47、54–56文字，55–56分部表原圖；非56頁全文"
+        },
+        {
+          "source_id": "1904-call",
+          "title": "2026/8/21法人說明會簡報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "request": {
+            "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "filePath": "/home/html/nas/STR/",
+              "fileName": "190420260821M001.pdf",
+              "functionName": "t100sb02_1"
+            }
+          },
+          "download_url": null,
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/call.pdf",
+          "file_sha256": "1fcde33efdd11a1c60e59cd2a0e40ce4d90b7f42a269322a5dae8134a3bc440d",
+          "read_scope": "15頁文字；6產能及10營收結構原圖；影片未聽"
+        },
+        {
+          "source_id": "1904-qa",
+          "title": "2026/8/21法人說明會議紀錄及15題問答",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://www.clc.com.tw/briefing",
+          "request": null,
+          "download_url": "https://www.clc.com.tw/files2?i=69&type=briefing&token=2612072141142bhfsh",
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/qa.pdf",
+          "file_sha256": "5e977317b6055edf3dd49fd07138d400afea2c4e3221843a45ee066c9c4ec180",
+          "read_scope": "3頁官方會議紀錄全文文字；第2頁問答表原圖"
+        },
+        {
+          "source_id": "1904-news0821",
+          "publisher": "正隆",
+          "title": "法說新聞稿",
+          "url": "https://www.clc.com.tw/new?i=1053",
+          "published_at": "2026-08-21",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news0821.html",
+          "file_sha256": "3909616f4ab36eab4bff1f7ee25f747344e64cc81acfb2976364c066deb766bf",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-news1120",
+          "publisher": "正隆",
+          "title": "越南平陽百萬噸與寧平紙器布局",
+          "url": "https://www.clc.com.tw/new?i=1073",
+          "published_at": "2026-11-20",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news1120.html",
+          "file_sha256": "19c995b5c07816ee8519281d4154409977d4924ff1851ba996e4c89b043db905",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-peer-1907",
+          "publisher": "永豐餘",
+          "title": "永豐餘工業用紙及紙器事業",
+          "url": "https://www.yfy.com/tw/invest_culture_9_contacts.html",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        },
+        {
+          "source_id": "1904-peer-1909",
+          "publisher": "臺灣證券交易所",
+          "title": "榮成上市公司簡介",
+          "url": "https://www.twse.com.tw/pdf/ch/1909_ch.pdf",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1904最新完整基線_20261207_截止212038.json",
+      "research_completed_at": "2026-12-07T21:43:23.961200+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-1904-v1-transition",
+      "task_id": "daily-backfill-20261207-min1",
+      "project_id": "1904-company-research",
+      "origin_date": "2026-12-07",
+      "company_code": "1904",
+      "company_name": "正隆",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:12d52beae944329d43e58e87ee169125538963285f01fc5d89ec7549dee31384",
+      "old_content": null,
+      "new_content": {
+        "text": "成長主線是越南工紙與紙器一貫擴產，以及台灣紙機、循環燃料與智慧製造提升效率。BM23與濱吉第二線已有實際投產資訊；寧平仍為2027H1公司計畫。家庭用紙TM2原計畫日期已過，查找最新原件仍未取得獨立商轉確認，明列缺漏。\n循環創能有既有綠電收入，但后里新增120噸系統與未來併網須分開；AI是製程/能源管理工具，未當AI外售營收。各固定項目詳列用途、進度、商用時間及未揭金額，不以規劃額度當營收。",
+        "period": "2025年報、2026H1法說及2026Q3財報；最新項目新聞至11/20；12/7查找",
+        "sources": [
+          "1904-annual",
+          "1904-agm",
+          "1904-q3",
+          "1904-call",
+          "1904-qa",
+          "1904-news0821",
+          "1904-news1120",
+          "1904-peer-1907",
+          "1904-peer-1909"
+        ],
+        "limitations": [
+          "客戶名稱、各新線專屬營收及實際利用率未完整分開揭露，不以產能當產量或營收。",
+          "年報所列越南家庭用紙TM2原預計2026H1；8/21簡報/問答與11/20新聞未提供其獨立實際投產確認，保留未確認。",
+          "寧平年產能8/21紀錄稱1億平方米，11/20官方新聞改述1.2億，以較新公司說法列預計值；未量產。",
+          "法說毛利率20.5%為8/21公司預估；Q3已公布實績較低，不能沿用成已達標。",
+          "無可靠具名法人預估，未自行估EPS；本次未聽影片，年報/股東會/財報僅核列明範圍。"
+        ],
+        "reviewed_at": "2026-12-07",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "projects": [
+          {
+            "project_id": "1904-vn-bm23",
+            "name": "越南平陽BM23三期工紙",
+            "type": "既有業務擴產",
+            "status": "已投產",
+            "description": "增供包裝面紙/瓦楞芯紙；11/20公司確認4月正式投產。單線30萬噸/年，基地百萬噸是名目產能。",
+            "uses_and_customers": "越南台商及當地紙器廠、周邊國家市場；未列個別客戶",
+            "commercial_timing": "2026年4月",
+            "revenue_contribution": "公司稱營收增加，未拆單線貢獻",
+            "sources": [
+              "1904-annual",
+              "1904-qa",
+              "1904-news1120"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-vn-ben-cat-line2",
+            "name": "濱吉紙器第二線",
+            "type": "既有業務擴產",
+            "status": "已投產",
+            "description": "同基地原紙加工瓦楞紙板及包裝，2026H1新增第二台複瓦機，新增名目產能1.2億平方米/年。",
+            "uses_and_customers": "電子、製造、電商及消費品包裝，未列單一客戶",
+            "commercial_timing": "2026H1",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-qa",
+              "1904-news1120"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-vn-ninh-binh",
+            "name": "北越寧平第六紙器廠",
+            "type": "既有業務擴產",
+            "status": "建置／公司預計",
+            "description": "北越包裝供應網絡。8/21QA資本支出6000萬美元；11/20公司預計新增1.2億平方米/年，較早紀錄1億須保留期間差。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "公司預計2027H1，未當已投產",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-qa",
+              "1904-news1120"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-vn-tm2",
+            "name": "越南家庭用紙TM2",
+            "type": "既有業務擴產",
+            "status": "原計畫／實際投產未確認",
+            "description": "年報列高級家庭用紙二期，原預期2026H1；已核最新法說及新聞未找到獨立實際完工、產能及客戶確認。",
+            "uses_and_customers": "家庭用紙市場；未揭新線具名客戶",
+            "commercial_timing": "原預計2026H1；截至查找仍待獨立證據",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual",
+              "1904-call",
+              "1904-qa",
+              "1904-news1120"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-vn-smart-warehouse",
+            "name": "越南原紙自動倉儲",
+            "type": "既有業務升級",
+            "status": "已建置",
+            "description": "生產、庫存、辨識輸送與出貨管理，提高供應效率；不當獨立軟體銷售。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-news1120"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-vn-green-financing",
+            "name": "平陽低碳智慧製造聯貸",
+            "type": "融資配套",
+            "status": "公司確認完成聯貸",
+            "description": "11/20新聞述約2.3億美元聯貸支持設備與低碳製造；額度不等於營收，也不直接當全額已動用。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "融資額度不是收益，未另估利息節省",
+            "sources": [
+              "1904-news1120"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-dayuan-bm-upgrade",
+            "name": "大園紙機及電力效率",
+            "type": "既有業務升級",
+            "status": "年報持續改善項目",
+            "description": "BM2 Turbo Blower、69kV供電與BM1品質控制/水分等改善，支持紙品品質與節能；逐項完工日未揭。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-dayuan-biogas",
+            "name": "大園沼氣綠電與熱回收",
+            "type": "循環能源",
+            "status": "已營運／持續改善",
+            "description": "廢水沼氣發電、熱回收及處理系統；8/21QA大園綠電月收入約400–500萬元為公司當時回答，不當固定全年保證。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "公司QA月收入範圍，非自行乘12年化",
+            "sources": [
+              "1904-annual",
+              "1904-qa",
+              "1904-news0821"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-zhubei-energy",
+            "name": "竹北生質能汽電與燃料改善",
+            "type": "循環能源",
+            "status": "已營運／設備改善",
+            "description": "8/21確認生質能汽電穩定運轉，循環燃料替煤；年報另列鍋爐天然氣及污染防制改善，不能混作全廠僅單一燃料。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual",
+              "1904-qa",
+              "1904-news0821"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-houli-biomass",
+            "name": "后里120噸級生質能汽電",
+            "type": "循環能源",
+            "status": "建置計畫",
+            "description": "以循環燃料提供蒸汽/電力；8/21仍稱進一步布局，不能把既有綠電收入當新120噸系統完工商轉證據。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未取得獨立商轉日",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual",
+              "1904-qa",
+              "1904-news0821"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-houli-biogas",
+            "name": "后里廢水沼氣綠電",
+            "type": "循環能源",
+            "status": "既有收益與後續併網計畫分開",
+            "description": "年報列沼氣與2台1000kW設備；法說仍提後續併網。QA后里綠電月約300–400萬元屬當時整體回答，不歸給未完成新設備。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "公司QA月收入範圍；新設備獨立收益未揭",
+            "sources": [
+              "1904-annual",
+              "1904-qa",
+              "1904-news0821"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-houli-paper-upgrade",
+            "name": "后里BM7/BM9紙機升級",
+            "type": "既有業務升級",
+            "status": "年報設備改善",
+            "description": "壓榨及真空節能系統改善品質與能源效率，未當新外部業務或保證增產量。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-hsinchu-converting",
+            "name": "新竹紙器BC1/BC2輸送",
+            "type": "既有業務升級",
+            "status": "年報改善",
+            "description": "紙器搬運輸送與加工效率改善；不是新增造紙廠。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-smart-paper-ai",
+            "name": "智紙4.0及AI製造",
+            "type": "數位營運升級",
+            "status": "持續導入",
+            "description": "設備聯網、能源調度、ERP/eSMART、CRM及分析工具；8/21述30餘智能專案。為內部效能，未揭外售AI營收。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual",
+              "1904-qa",
+              "1904-news0821"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-fiber-lowweight",
+            "name": "低克重及再生纖維紙材",
+            "type": "新產品／研發",
+            "status": "研發與產品改善",
+            "description": "調整纖維與低克重、高強度紙材，服務低碳包裝；各規格驗證/量產及收入未逐案揭露。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-all-paper-packaging",
+            "name": "全紙化包裝及紙棧板",
+            "type": "新產品／既有產品延伸",
+            "status": "研發與應用",
+            "description": "自行車、家電、電商緩衝與棧板等替代塑膠包材，個別客戶驗證與新收入未揭。",
+            "uses_and_customers": "自行車/家電/電商等產業，未據此推特定品牌訂單",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-household-brand",
+            "name": "春風蒲公英家庭用品",
+            "type": "既有產品升級",
+            "status": "持續營運與新品開發",
+            "description": "面紙、衛生紙、廚房紙、擦手紙與清潔用品；客製B2B品牌及環保材料發展，非所有規格都是新量產。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-agri-paper-film",
+            "name": "農用抑草紙膜",
+            "type": "新產品",
+            "status": "產品應用與持續研發",
+            "description": "水稻抑草用途及早期栽培/材料調整，搭配生物防治與微生物製劑研究；未以研發當已大量收入。",
+            "uses_and_customers": "農業使用者；未揭具名大客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-bioactive-fiber",
+            "name": "生物活性纖維循環材料",
+            "type": "研發",
+            "status": "研究合作",
+            "description": "與中興大學循環經濟相關研究合作，開發循環纖維用途；未揭商用日期、訂單或收入。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "未揭獨立時間",
+            "revenue_contribution": "未單獨揭露新增營收或獲利",
+            "sources": [
+              "1904-annual"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-hangzhou-property",
+            "name": "杭州南路餘屋銷售",
+            "type": "既有營建資產去化",
+            "status": "洽談／預估未實現",
+            "description": "8/21QA稱18戶未售、其中4戶洽談，期望年底或次年春節前入帳、預估獲利1.2億元；未取得成交認列證據，不能當確定Q4獲利。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "公司期望年底或次年春節前，仍非保證",
+            "revenue_contribution": "公司預估1.2億元；未確認成交或入帳",
+            "sources": [
+              "1904-qa"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          },
+          {
+            "project_id": "1904-suzhou-property-disposal",
+            "name": "蘇州不動產處分",
+            "type": "資產調整",
+            "status": "2026Q2已完成",
+            "description": "Q3附註確認待出售資產處分；收益748491仟元屬非本業且Q2已認列，不重算Q3單季。",
+            "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+            "commercial_timing": "2026Q2",
+            "revenue_contribution": "處分利益748491仟元；非產品營收",
+            "sources": [
+              "1904-q3"
+            ],
+            "as_of": "2026-12-07",
+            "certainty": "已揭露事實與公司計畫分列，不自行推算",
+            "missing": [
+              "未揭部分保留，不當零貢獻"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "1904-annual",
+          "title": "2025年報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2025_1904_20260529F04_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2025_1904_20260529F04.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/annual.pdf",
+          "file_sha256": "3e89112625055b6c53d67af87f222e7e9b6084a18c551403e03a877f1e76b08d",
+          "read_scope": "PDF2–3、61–68、80–82原圖；業務產品、客戶、研發、設備及年度財務，不稱98頁全文"
+        },
+        {
+          "source_id": "1904-agm",
+          "title": "2026/5/29股東會議事錄",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2026_1904_20260529F05_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2026_1904_20260529F05.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/agm.pdf",
+          "file_sha256": "a99b8318ab3ac71c3fe0b3eeb13f0e1fe1f1a6b7911ac3aaa4ac9d246979541c",
+          "read_scope": "PDF1、10–14原圖；日期及決議/問答記載；其餘附件未全讀"
+        },
+        {
+          "source_id": "1904-q3",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/202603_1904_AI1_20261207_213359.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "A",
+              "co_id": "1904",
+              "filename": "202603_1904_AI1.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/q3.pdf",
+          "file_sha256": "010ea2f1085cb878e1418303db3ee3ccbdec4a57636c8f12d7487c2a45322015",
+          "read_scope": "PDF3–8、18、33、47、54–56文字，55–56分部表原圖；非56頁全文"
+        },
+        {
+          "source_id": "1904-call",
+          "title": "2026/8/21法人說明會簡報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "request": {
+            "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "filePath": "/home/html/nas/STR/",
+              "fileName": "190420260821M001.pdf",
+              "functionName": "t100sb02_1"
+            }
+          },
+          "download_url": null,
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/call.pdf",
+          "file_sha256": "1fcde33efdd11a1c60e59cd2a0e40ce4d90b7f42a269322a5dae8134a3bc440d",
+          "read_scope": "15頁文字；6產能及10營收結構原圖；影片未聽"
+        },
+        {
+          "source_id": "1904-qa",
+          "title": "2026/8/21法人說明會議紀錄及15題問答",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://www.clc.com.tw/briefing",
+          "request": null,
+          "download_url": "https://www.clc.com.tw/files2?i=69&type=briefing&token=2612072141142bhfsh",
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/qa.pdf",
+          "file_sha256": "5e977317b6055edf3dd49fd07138d400afea2c4e3221843a45ee066c9c4ec180",
+          "read_scope": "3頁官方會議紀錄全文文字；第2頁問答表原圖"
+        },
+        {
+          "source_id": "1904-news0821",
+          "publisher": "正隆",
+          "title": "法說新聞稿",
+          "url": "https://www.clc.com.tw/new?i=1053",
+          "published_at": "2026-08-21",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news0821.html",
+          "file_sha256": "3909616f4ab36eab4bff1f7ee25f747344e64cc81acfb2976364c066deb766bf",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-news1120",
+          "publisher": "正隆",
+          "title": "越南平陽百萬噸與寧平紙器布局",
+          "url": "https://www.clc.com.tw/new?i=1073",
+          "published_at": "2026-11-20",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news1120.html",
+          "file_sha256": "19c995b5c07816ee8519281d4154409977d4924ff1851ba996e4c89b043db905",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-peer-1907",
+          "publisher": "永豐餘",
+          "title": "永豐餘工業用紙及紙器事業",
+          "url": "https://www.yfy.com/tw/invest_culture_9_contacts.html",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        },
+        {
+          "source_id": "1904-peer-1909",
+          "publisher": "臺灣證券交易所",
+          "title": "榮成上市公司簡介",
+          "url": "https://www.twse.com.tw/pdf/ch/1909_ch.pdf",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1904最新完整基線_20261207_截止212038.json",
+      "research_completed_at": "2026-12-07T21:43:23.961200+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-1904-v1-developments",
+      "task_id": "daily-backfill-20261207-min1",
+      "project_id": "1904-company-research",
+      "origin_date": "2026-12-07",
+      "company_code": "1904",
+      "company_name": "正隆",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:12d52beae944329d43e58e87ee169125538963285f01fc5d89ec7549dee31384",
+      "old_content": null,
+      "new_content": {
+        "text": "8/21公司看好旺季、越南新產能及學習曲線改善；這是公司展望。QA預估Q3/Q4毛利率約20.5%，但Q3實際毛利2138281、收入12776664仟元，財報列約17%，原預估未成為已達成事實；Q4仍未知。\n杭州南路4戶洽談與預估利益1.2億元尚未取得成交及認列證據。寧平8/21稱年產能1億平方米、11/20最新稱1.2億，保留來源日期與預計性質。沒有可靠具名法人EPS預估，不自估。\n5/29股東會議事錄所核問答頁記載無股東提問、無臨時議案；法說則已核3頁15題官方問答，不能稱未找到問答。此為歷史資料補齊，不新增近期公告/會議/重大訊息卡片；獎項、會議日期與無實質變動資訊不公開成更新事件。",
+        "period": "2025年報、2026H1法說及2026Q3財報；最新項目新聞至11/20；12/7查找",
+        "sources": [
+          "1904-annual",
+          "1904-agm",
+          "1904-q3",
+          "1904-call",
+          "1904-qa",
+          "1904-news0821",
+          "1904-news1120",
+          "1904-peer-1907",
+          "1904-peer-1909"
+        ],
+        "limitations": [
+          "客戶名稱、各新線專屬營收及實際利用率未完整分開揭露，不以產能當產量或營收。",
+          "年報所列越南家庭用紙TM2原預計2026H1；8/21簡報/問答與11/20新聞未提供其獨立實際投產確認，保留未確認。",
+          "寧平年產能8/21紀錄稱1億平方米，11/20官方新聞改述1.2億，以較新公司說法列預計值；未量產。",
+          "法說毛利率20.5%為8/21公司預估；Q3已公布實績較低，不能沿用成已達標。",
+          "無可靠具名法人預估，未自行估EPS；本次未聽影片，年報/股東會/財報僅核列明範圍。"
+        ],
+        "reviewed_at": "2026-12-07",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1904-annual",
+          "title": "2025年報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2025_1904_20260529F04_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2025_1904_20260529F04.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/annual.pdf",
+          "file_sha256": "3e89112625055b6c53d67af87f222e7e9b6084a18c551403e03a877f1e76b08d",
+          "read_scope": "PDF2–3、61–68、80–82原圖；業務產品、客戶、研發、設備及年度財務，不稱98頁全文"
+        },
+        {
+          "source_id": "1904-agm",
+          "title": "2026/5/29股東會議事錄",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/2026_1904_20260529F05_20261207_213358.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "F",
+              "co_id": "1904",
+              "filename": "2026_1904_20260529F05.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/agm.pdf",
+          "file_sha256": "a99b8318ab3ac71c3fe0b3eeb13f0e1fe1f1a6b7911ac3aaa4ac9d246979541c",
+          "read_scope": "PDF1、10–14原圖；日期及決議/問答記載；其餘附件未全讀"
+        },
+        {
+          "source_id": "1904-q3",
+          "title": "2026Q3合併核閱財報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://doc.twse.com.tw/pdf/202603_1904_AI1_20261207_213359.pdf",
+          "request": {
+            "url": "https://doc.twse.com.tw/server-java/t57sb01",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "kind": "A",
+              "co_id": "1904",
+              "filename": "202603_1904_AI1.pdf"
+            }
+          },
+          "download_url": null,
+          "published_at": null,
+          "publication_missing_reason": "首次上傳日未獨立核定；會議日或核閱日不等同發布日",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/q3.pdf",
+          "file_sha256": "010ea2f1085cb878e1418303db3ee3ccbdec4a57636c8f12d7487c2a45322015",
+          "read_scope": "PDF3–8、18、33、47、54–56文字，55–56分部表原圖；非56頁全文"
+        },
+        {
+          "source_id": "1904-call",
+          "title": "2026/8/21法人說明會簡報",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+          "request": {
+            "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+            "method": "POST",
+            "form": {
+              "step": "9",
+              "filePath": "/home/html/nas/STR/",
+              "fileName": "190420260821M001.pdf",
+              "functionName": "t100sb02_1"
+            }
+          },
+          "download_url": null,
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/call.pdf",
+          "file_sha256": "1fcde33efdd11a1c60e59cd2a0e40ce4d90b7f42a269322a5dae8134a3bc440d",
+          "read_scope": "15頁文字；6產能及10營收結構原圖；影片未聽"
+        },
+        {
+          "source_id": "1904-qa",
+          "title": "2026/8/21法人說明會議紀錄及15題問答",
+          "publisher": "正隆／公開資訊觀測站",
+          "url": "https://www.clc.com.tw/briefing",
+          "request": null,
+          "download_url": "https://www.clc.com.tw/files2?i=69&type=briefing&token=2612072141142bhfsh",
+          "published_at": "2026-08-21",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/qa.pdf",
+          "file_sha256": "5e977317b6055edf3dd49fd07138d400afea2c4e3221843a45ee066c9c4ec180",
+          "read_scope": "3頁官方會議紀錄全文文字；第2頁問答表原圖"
+        },
+        {
+          "source_id": "1904-news0821",
+          "publisher": "正隆",
+          "title": "法說新聞稿",
+          "url": "https://www.clc.com.tw/new?i=1053",
+          "published_at": "2026-08-21",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news0821.html",
+          "file_sha256": "3909616f4ab36eab4bff1f7ee25f747344e64cc81acfb2976364c066deb766bf",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-news1120",
+          "publisher": "正隆",
+          "title": "越南平陽百萬噸與寧平紙器布局",
+          "url": "https://www.clc.com.tw/new?i=1073",
+          "published_at": "2026-11-20",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news1120.html",
+          "file_sha256": "19c995b5c07816ee8519281d4154409977d4924ff1851ba996e4c89b043db905",
+          "read_scope": "業務新聞本文；網站導覽非研究內容"
+        },
+        {
+          "source_id": "1904-peer-1907",
+          "publisher": "永豐餘",
+          "title": "永豐餘工業用紙及紙器事業",
+          "url": "https://www.yfy.com/tw/invest_culture_9_contacts.html",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        },
+        {
+          "source_id": "1904-peer-1909",
+          "publisher": "臺灣證券交易所",
+          "title": "榮成上市公司簡介",
+          "url": "https://www.twse.com.tw/pdf/ch/1909_ch.pdf",
+          "published_at": null,
+          "accessed_at": "2026-12-07",
+          "read_scope": "官方產品/事業類別，僅供同業相似理由，不代表同業完整研究"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/1904最新完整基線_20261207_截止212038.json",
+      "research_completed_at": "2026-12-07T21:43:23.961200+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:12d52beae944329d43e58e87ee169125538963285f01fc5d89ec7549dee31384",
+  "adopted_record_sha256": "sha256:b124d0c3ba96979d7b5352a219e2375451d79dc5f59da4241d28212a1193a347",
+  "source_evidence_verification": {
+    "1904-annual": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/annual.pdf",
+      "sha256": "sha256:3e89112625055b6c53d67af87f222e7e9b6084a18c551403e03a877f1e76b08d",
+      "expected_hash_matched": true
+    },
+    "1904-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/agm.pdf",
+      "sha256": "sha256:a99b8318ab3ac71c3fe0b3eeb13f0e1fe1f1a6b7911ac3aaa4ac9d246979541c",
+      "expected_hash_matched": true
+    },
+    "1904-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/q3.pdf",
+      "sha256": "sha256:010ea2f1085cb878e1418303db3ee3ccbdec4a57636c8f12d7487c2a45322015",
+      "expected_hash_matched": true
+    },
+    "1904-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/call.pdf",
+      "sha256": "sha256:1fcde33efdd11a1c60e59cd2a0e40ce4d90b7f42a269322a5dae8134a3bc440d",
+      "expected_hash_matched": true
+    },
+    "1904-qa": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/qa.pdf",
+      "sha256": "sha256:5e977317b6055edf3dd49fd07138d400afea2c4e3221843a45ee066c9c4ec180",
+      "expected_hash_matched": true
+    },
+    "1904-news0821": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news0821.html",
+      "sha256": "sha256:3909616f4ab36eab4bff1f7ee25f747344e64cc81acfb2976364c066deb766bf",
+      "expected_hash_matched": true
+    },
+    "1904-news1120": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-07-1904/news1120.html",
+      "sha256": "sha256:19c995b5c07816ee8519281d4154409977d4924ff1851ba996e4c89b043db905",
+      "expected_hash_matched": true
+    },
+    "1904-peer-1907": {
+      "verification": "official_source_metadata_no_local_hash"
+    },
+    "1904-peer-1909": {
+      "verification": "official_source_metadata_no_local_hash"
+    }
+  },
+  "adoption_rules": {
+    "project_ids": [
+      "1904-vn-bm23",
+      "1904-vn-ben-cat-line2",
+      "1904-vn-ninh-binh",
+      "1904-vn-tm2",
+      "1904-vn-smart-warehouse",
+      "1904-vn-green-financing",
+      "1904-dayuan-bm-upgrade",
+      "1904-dayuan-biogas",
+      "1904-zhubei-energy",
+      "1904-houli-biomass",
+      "1904-houli-biogas",
+      "1904-houli-paper-upgrade",
+      "1904-hsinchu-converting",
+      "1904-smart-paper-ai",
+      "1904-fiber-lowweight",
+      "1904-all-paper-packaging",
+      "1904-household-brand",
+      "1904-agri-paper-film",
+      "1904-bioactive-fiber",
+      "1904-hangzhou-property",
+      "1904-suzhou-property-disposal"
+    ],
+    "project_count": 21,
+    "whole_company_count": 1,
+    "today_new_count": 1,
+    "carryover_count": 0,
+    "historical_not_new_event": true,
+    "no_recent_meeting_or_event_card_added": true,
+    "cutoff_not_advanced": true
+  }
+}
