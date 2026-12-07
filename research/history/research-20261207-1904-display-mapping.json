@@ -1,0 +1,33 @@
+{
+  "type": "publication_format_mapping",
+  "batch_id": "research-20261207-1904-v1",
+  "company_code": "1904",
+  "before_record_sha256": "sha256:b124d0c3ba96979d7b5352a219e2375451d79dc5f59da4241d28212a1193a347",
+  "after_record_sha256": "sha256:72bd19345441c9740b957a8ad30d8d8b4e01cba26d22e8dd6a28bce96e29c51c",
+  "reason": "網站只展開developments.projects；將transition原21項目逐項原樣提供顯示對應，原轉型章與研究交付不修改。",
+  "project_ids": [
+    "1904-vn-bm23",
+    "1904-vn-ben-cat-line2",
+    "1904-vn-ninh-binh",
+    "1904-vn-tm2",
+    "1904-vn-smart-warehouse",
+    "1904-vn-green-financing",
+    "1904-dayuan-bm-upgrade",
+    "1904-dayuan-biogas",
+    "1904-zhubei-energy",
+    "1904-houli-biomass",
+    "1904-houli-biogas",
+    "1904-houli-paper-upgrade",
+    "1904-hsinchu-converting",
+    "1904-smart-paper-ai",
+    "1904-fiber-lowweight",
+    "1904-all-paper-packaging",
+    "1904-household-brand",
+    "1904-agri-paper-film",
+    "1904-bioactive-fiber",
+    "1904-hangzhou-property",
+    "1904-suzhou-property-disposal"
+  ],
+  "research_content_changed": false,
+  "company_quota_added": 0
+}

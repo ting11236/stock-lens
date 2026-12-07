@@ -21631,7 +21631,405 @@
       ],
       "reviewed_at": "2026-12-07",
       "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
-      "update_id": "research-20261207-1904-v1-developments"
+      "update_id": "research-20261207-1904-v1-developments",
+      "projects": [
+        {
+          "project_id": "1904-vn-bm23",
+          "name": "越南平陽BM23三期工紙",
+          "type": "既有業務擴產",
+          "status": "已投產",
+          "description": "增供包裝面紙/瓦楞芯紙；11/20公司確認4月正式投產。單線30萬噸/年，基地百萬噸是名目產能。",
+          "uses_and_customers": "越南台商及當地紙器廠、周邊國家市場；未列個別客戶",
+          "commercial_timing": "2026年4月",
+          "revenue_contribution": "公司稱營收增加，未拆單線貢獻",
+          "sources": [
+            "1904-annual",
+            "1904-qa",
+            "1904-news1120"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-vn-ben-cat-line2",
+          "name": "濱吉紙器第二線",
+          "type": "既有業務擴產",
+          "status": "已投產",
+          "description": "同基地原紙加工瓦楞紙板及包裝，2026H1新增第二台複瓦機，新增名目產能1.2億平方米/年。",
+          "uses_and_customers": "電子、製造、電商及消費品包裝，未列單一客戶",
+          "commercial_timing": "2026H1",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-qa",
+            "1904-news1120"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-vn-ninh-binh",
+          "name": "北越寧平第六紙器廠",
+          "type": "既有業務擴產",
+          "status": "建置／公司預計",
+          "description": "北越包裝供應網絡。8/21QA資本支出6000萬美元；11/20公司預計新增1.2億平方米/年，較早紀錄1億須保留期間差。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "公司預計2027H1，未當已投產",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-qa",
+            "1904-news1120"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-vn-tm2",
+          "name": "越南家庭用紙TM2",
+          "type": "既有業務擴產",
+          "status": "原計畫／實際投產未確認",
+          "description": "年報列高級家庭用紙二期，原預期2026H1；已核最新法說及新聞未找到獨立實際完工、產能及客戶確認。",
+          "uses_and_customers": "家庭用紙市場；未揭新線具名客戶",
+          "commercial_timing": "原預計2026H1；截至查找仍待獨立證據",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual",
+            "1904-call",
+            "1904-qa",
+            "1904-news1120"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-vn-smart-warehouse",
+          "name": "越南原紙自動倉儲",
+          "type": "既有業務升級",
+          "status": "已建置",
+          "description": "生產、庫存、辨識輸送與出貨管理，提高供應效率；不當獨立軟體銷售。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-news1120"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-vn-green-financing",
+          "name": "平陽低碳智慧製造聯貸",
+          "type": "融資配套",
+          "status": "公司確認完成聯貸",
+          "description": "11/20新聞述約2.3億美元聯貸支持設備與低碳製造；額度不等於營收，也不直接當全額已動用。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "融資額度不是收益，未另估利息節省",
+          "sources": [
+            "1904-news1120"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-dayuan-bm-upgrade",
+          "name": "大園紙機及電力效率",
+          "type": "既有業務升級",
+          "status": "年報持續改善項目",
+          "description": "BM2 Turbo Blower、69kV供電與BM1品質控制/水分等改善，支持紙品品質與節能；逐項完工日未揭。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-dayuan-biogas",
+          "name": "大園沼氣綠電與熱回收",
+          "type": "循環能源",
+          "status": "已營運／持續改善",
+          "description": "廢水沼氣發電、熱回收及處理系統；8/21QA大園綠電月收入約400–500萬元為公司當時回答，不當固定全年保證。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "公司QA月收入範圍，非自行乘12年化",
+          "sources": [
+            "1904-annual",
+            "1904-qa",
+            "1904-news0821"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-zhubei-energy",
+          "name": "竹北生質能汽電與燃料改善",
+          "type": "循環能源",
+          "status": "已營運／設備改善",
+          "description": "8/21確認生質能汽電穩定運轉，循環燃料替煤；年報另列鍋爐天然氣及污染防制改善，不能混作全廠僅單一燃料。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual",
+            "1904-qa",
+            "1904-news0821"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-houli-biomass",
+          "name": "后里120噸級生質能汽電",
+          "type": "循環能源",
+          "status": "建置計畫",
+          "description": "以循環燃料提供蒸汽/電力；8/21仍稱進一步布局，不能把既有綠電收入當新120噸系統完工商轉證據。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未取得獨立商轉日",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual",
+            "1904-qa",
+            "1904-news0821"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-houli-biogas",
+          "name": "后里廢水沼氣綠電",
+          "type": "循環能源",
+          "status": "既有收益與後續併網計畫分開",
+          "description": "年報列沼氣與2台1000kW設備；法說仍提後續併網。QA后里綠電月約300–400萬元屬當時整體回答，不歸給未完成新設備。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "公司QA月收入範圍；新設備獨立收益未揭",
+          "sources": [
+            "1904-annual",
+            "1904-qa",
+            "1904-news0821"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-houli-paper-upgrade",
+          "name": "后里BM7/BM9紙機升級",
+          "type": "既有業務升級",
+          "status": "年報設備改善",
+          "description": "壓榨及真空節能系統改善品質與能源效率，未當新外部業務或保證增產量。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-hsinchu-converting",
+          "name": "新竹紙器BC1/BC2輸送",
+          "type": "既有業務升級",
+          "status": "年報改善",
+          "description": "紙器搬運輸送與加工效率改善；不是新增造紙廠。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-smart-paper-ai",
+          "name": "智紙4.0及AI製造",
+          "type": "數位營運升級",
+          "status": "持續導入",
+          "description": "設備聯網、能源調度、ERP/eSMART、CRM及分析工具；8/21述30餘智能專案。為內部效能，未揭外售AI營收。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual",
+            "1904-qa",
+            "1904-news0821"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-fiber-lowweight",
+          "name": "低克重及再生纖維紙材",
+          "type": "新產品／研發",
+          "status": "研發與產品改善",
+          "description": "調整纖維與低克重、高強度紙材，服務低碳包裝；各規格驗證/量產及收入未逐案揭露。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-all-paper-packaging",
+          "name": "全紙化包裝及紙棧板",
+          "type": "新產品／既有產品延伸",
+          "status": "研發與應用",
+          "description": "自行車、家電、電商緩衝與棧板等替代塑膠包材，個別客戶驗證與新收入未揭。",
+          "uses_and_customers": "自行車/家電/電商等產業，未據此推特定品牌訂單",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-household-brand",
+          "name": "春風蒲公英家庭用品",
+          "type": "既有產品升級",
+          "status": "持續營運與新品開發",
+          "description": "面紙、衛生紙、廚房紙、擦手紙與清潔用品；客製B2B品牌及環保材料發展，非所有規格都是新量產。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-agri-paper-film",
+          "name": "農用抑草紙膜",
+          "type": "新產品",
+          "status": "產品應用與持續研發",
+          "description": "水稻抑草用途及早期栽培/材料調整，搭配生物防治與微生物製劑研究；未以研發當已大量收入。",
+          "uses_and_customers": "農業使用者；未揭具名大客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-bioactive-fiber",
+          "name": "生物活性纖維循環材料",
+          "type": "研發",
+          "status": "研究合作",
+          "description": "與中興大學循環經濟相關研究合作，開發循環纖維用途；未揭商用日期、訂單或收入。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "未揭獨立時間",
+          "revenue_contribution": "未單獨揭露新增營收或獲利",
+          "sources": [
+            "1904-annual"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-hangzhou-property",
+          "name": "杭州南路餘屋銷售",
+          "type": "既有營建資產去化",
+          "status": "洽談／預估未實現",
+          "description": "8/21QA稱18戶未售、其中4戶洽談，期望年底或次年春節前入帳、預估獲利1.2億元；未取得成交認列證據，不能當確定Q4獲利。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "公司期望年底或次年春節前，仍非保證",
+          "revenue_contribution": "公司預估1.2億元；未確認成交或入帳",
+          "sources": [
+            "1904-qa"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        },
+        {
+          "project_id": "1904-suzhou-property-disposal",
+          "name": "蘇州不動產處分",
+          "type": "資產調整",
+          "status": "2026Q2已完成",
+          "description": "Q3附註確認待出售資產處分；收益748491仟元屬非本業且Q2已認列，不重算Q3單季。",
+          "uses_and_customers": "既有及潛在產業客戶；未揭具名客戶",
+          "commercial_timing": "2026Q2",
+          "revenue_contribution": "處分利益748491仟元；非產品營收",
+          "sources": [
+            "1904-q3"
+          ],
+          "as_of": "2026-12-07",
+          "certainty": "已揭露事實與公司計畫分列，不自行推算",
+          "missing": [
+            "未揭部分保留，不當零貢獻"
+          ]
+        }
+      ],
+      "project_display_origin_section": "transition"
     },
     "lookup_completion": "completed_lookup_with_disclosed_gaps",
     "lookup_completed_at": "2026-12-07T21:43:23.961200+08:00",
