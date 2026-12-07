@@ -1,0 +1,1477 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261207-carried-financing-v1",
+    "ready": true,
+    "created_at": "2026-12-07T21:22:40.387775+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 2,
+    "updates_sha256": "sha256:2588ef8f3acf24f4232762f4c31f76b284f0703cbc19e2e167322faf3d2254d8",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "company_event_count": 2,
+    "validation": {
+      "full_bodies_read": true,
+      "baseline_verified": true,
+      "same_financing_not_double_counted": true,
+      "proceeds_not_revenue": true,
+      "do_not_refresh_company_reviewed_at": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-carried-financing-v1-1527-developments",
+      "task_id": "monitor-review-1527.TW|2026-12-03|142630|1",
+      "project_id": "1527-strategic-private-placement",
+      "company_code": "1527",
+      "company_name": "鑽全",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:24bfbcd838769c18b74eaaa833375454c25fec6a3029fcf83f27cf5e1649663e",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:0fdd3ced4c7e442f3e148e8130458d4bb30bf13d06f3363250b4631db3d76f6a",
+      "expected_overview_version": "sha256:9ed3c689d61bfa44eca758fd413d60841738be41c5336f34e235b6ff3c2c0705",
+      "old_content": {
+        "text": "發展主軸是原有氣動工具精進、無線化、自有品牌與精密零件應用拓展，再以11月私募引入策略資源。2025年報稱成功開發16款氣動打釘機、4款氣動車用工具、3項電池／充電器、11款電動打釘機及11款電動車用工具；完成開發不等於每款均已量產或有可核對收入。\n年報對無人機、半導體周邊、醫療輔具、低軌衛星、軍用通訊及電動自行車等列精密壓鑄零件目標應用。用途目標與具名客戶、訂單、認證、商用收入之間仍有缺口，不以熱門應用當既成轉型。\n11/19股臨會及私募揭露亞崴工具機與德昌營造的策略合作方向，涉及自動化／精密製造資源、未來廠房規劃與液冷新業務設施、工程使用回饋及BEX品牌推廣。液冷為規劃拓展；未揭具名AI伺服器終端客戶、量產時程或營收，不寫成AI訂單已挹注。各固定項目保留狀態與未揭露欄位。",
+        "period": "2025年度／2026前三季個別財報及11/19股臨會；查閱截至11/25 13:43:14+08:00",
+        "sources": [
+          "1527-annual",
+          "1527-q3",
+          "1527-egm",
+          "1527-agm",
+          "1527-call",
+          "1515-peer",
+          "1515-code"
+        ],
+        "projects": [
+          {
+            "project_id": "1527-pneumatic-nailers",
+            "name": "氣動打釘機升級",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "木構／裝修、家具與棧板包裝；客戶未具名",
+            "status": "既有商用業務，2025開發16款",
+            "commercial_timing": "個款量產時間未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-air-automotive",
+            "name": "氣動車用工具",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "汽車維修的扳手／棘輪等；客戶未具名",
+            "status": "既有商用，2025開發4款",
+            "commercial_timing": "新款量產時點未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-cordless-nailers",
+            "name": "無線電動打釘機",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "建築施工減少空壓管線限制",
+            "status": "2025開發11款；電動工具整組營收已揭，單款未拆",
+            "commercial_timing": "個款出貨／商用時間未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-cordless-automotive",
+            "name": "電動車用工具",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "車用維修的電動工具",
+            "status": "2025開發11款",
+            "commercial_timing": "未披露個款商用時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-battery-platform",
+            "name": "電池與充電器平台",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "配合無線工具續航及平台整合",
+            "status": "2025開發3項",
+            "commercial_timing": "未披露個案量產時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-precision-diecasting",
+            "name": "高精度鋁鎂壓鑄應用",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "既有自行車／車件；拓展無人機、半導體周邊、醫輔、低軌及通訊等目標",
+            "status": "既有零件營業與新領域開發並存，未證實所有新領域接單",
+            "commercial_timing": "各新領域認證與收入時程未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-industrial-automation",
+            "name": "工業釘槍與自動化",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "棧板／包裝與高精度加工，自動化策略合作",
+            "status": "年報研發方向；亞崴合作資源，不是已量產新機床",
+            "commercial_timing": "未揭具體商用排程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-bex-brand",
+            "name": "BEX自有品牌通路",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "專業工具用戶；台灣及海外通路，德昌工程使用回饋／推廣",
+            "status": "既有品牌與通路深化計畫",
+            "commercial_timing": "新通路銷售時程／收入未單獨揭露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-liquid-cooling-development",
+            "name": "液冷新業務與設施規劃",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "液冷及新業務基礎設施合作；未揭終端客戶",
+            "status": "11/19策略說明的拓展規劃，不視為已獲AI訂單",
+            "commercial_timing": "未揭量產／商用時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-strategic-private-placement",
+            "name": "亞崴與德昌私募策略合作",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "營運資金、製造／設施及長期成長資源",
+            "status": "11/19股東會通過並定價，2,700萬股25.34元；尚在繳款期",
+            "commercial_timing": "預訂12/3繳款截止及增資基準，非已完成",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          }
+        ],
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-1527-v1-developments",
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "new_content": {
+        "text": "發展主軸是原有氣動工具精進、無線化、自有品牌與精密零件應用拓展，再以11月私募引入策略資源。2025年報稱成功開發16款氣動打釘機、4款氣動車用工具、3項電池／充電器、11款電動打釘機及11款電動車用工具；完成開發不等於每款均已量產或有可核對收入。\n年報對無人機、半導體周邊、醫療輔具、低軌衛星、軍用通訊及電動自行車等列精密壓鑄零件目標應用。用途目標與具名客戶、訂單、認證、商用收入之間仍有缺口，不以熱門應用當既成轉型。\n11/19股臨會及私募揭露亞崴工具機與德昌營造的策略合作方向，涉及自動化／精密製造資源、未來廠房規劃與液冷新業務設施、工程使用回饋及BEX品牌推廣。液冷為規劃拓展；未揭具名AI伺服器終端客戶、量產時程或營收，不寫成AI訂單已挹注。各固定項目保留狀態與未揭露欄位。\n\n【12/3資金進度增量】\n12/3鑽全已公告私募普通股27000000股、每股25.34元、股款684180000元全數收足，增資基準日12/3。這是11/19同一私募案由待繳款走到收足的里程碑，非另一次私募；資本到位不等於液冷產品量產或新客戶訂單已實現，也不是營業收入。沿用固定私募項目，原策略/液冷未揭商用與單案獲利的缺漏保留。本次只核資金收足公告，未另查私募專區完整股東名冊或變更登記完成，不由此推所有程序均已結束。",
+        "period": "2025年度／2026前三季個別財報及11/19股臨會；查閱截至11/25 13:43:14+08:00；2026/12/3公告；12/7承接查核",
+        "sources": [
+          "1527-annual",
+          "1527-q3",
+          "1527-egm",
+          "1527-agm",
+          "1527-call",
+          "1515-peer",
+          "1515-code",
+          "1527-financing-20261203"
+        ],
+        "projects": [
+          {
+            "project_id": "1527-pneumatic-nailers",
+            "name": "氣動打釘機升級",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "木構／裝修、家具與棧板包裝；客戶未具名",
+            "status": "既有商用業務，2025開發16款",
+            "commercial_timing": "個款量產時間未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-air-automotive",
+            "name": "氣動車用工具",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "汽車維修的扳手／棘輪等；客戶未具名",
+            "status": "既有商用，2025開發4款",
+            "commercial_timing": "新款量產時點未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-cordless-nailers",
+            "name": "無線電動打釘機",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "建築施工減少空壓管線限制",
+            "status": "2025開發11款；電動工具整組營收已揭，單款未拆",
+            "commercial_timing": "個款出貨／商用時間未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-cordless-automotive",
+            "name": "電動車用工具",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "車用維修的電動工具",
+            "status": "2025開發11款",
+            "commercial_timing": "未披露個款商用時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-battery-platform",
+            "name": "電池與充電器平台",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "配合無線工具續航及平台整合",
+            "status": "2025開發3項",
+            "commercial_timing": "未披露個案量產時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-precision-diecasting",
+            "name": "高精度鋁鎂壓鑄應用",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "既有自行車／車件；拓展無人機、半導體周邊、醫輔、低軌及通訊等目標",
+            "status": "既有零件營業與新領域開發並存，未證實所有新領域接單",
+            "commercial_timing": "各新領域認證與收入時程未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-industrial-automation",
+            "name": "工業釘槍與自動化",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "棧板／包裝與高精度加工，自動化策略合作",
+            "status": "年報研發方向；亞崴合作資源，不是已量產新機床",
+            "commercial_timing": "未揭具體商用排程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-bex-brand",
+            "name": "BEX自有品牌通路",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "專業工具用戶；台灣及海外通路，德昌工程使用回饋／推廣",
+            "status": "既有品牌與通路深化計畫",
+            "commercial_timing": "新通路銷售時程／收入未單獨揭露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-liquid-cooling-development",
+            "name": "液冷新業務與設施規劃",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "液冷及新業務基礎設施合作；未揭終端客戶",
+            "status": "11/19策略說明的拓展規劃，不視為已獲AI訂單",
+            "commercial_timing": "未揭量產／商用時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-strategic-private-placement",
+            "name": "亞崴與德昌私募策略合作",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "營運資金、製造／設施及長期成長資源",
+            "status": "12/3公告股款684180000元收足",
+            "commercial_timing": "資金收足及增資基準12/3；後續登記/策略項目商用分開",
+            "revenue_contribution": "684180000元為資本股款，非本業或液冷收入",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm",
+              "1527-financing-20261203"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          }
+        ],
+        "scope": "material_event_increment_only"
+      },
+      "sources": [
+        {
+          "source_id": "1527-financing-20261203",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "title": "公告本公司私募普通股收足股款暨訂立增資基準日",
+          "publisher": "鑽全／公開資訊觀測站",
+          "published_at": "2026-12-03",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-04-官方監看/區間公告及正文.json",
+          "file_sha256": "3ba6523f0f4b9bf83e9a5ea83bd07b29d76b5b8cedd9f3c88b6f630febbca57c",
+          "json_pointers": [
+            "/events/7"
+          ],
+          "read_scope": "指定公告完整正文及12/4匯出基線；後續新公告尚未全部監看"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/續查完整基線_20261204_1527.json",
+      "research_completed_at": "2026-12-07T21:22:40.387775+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "1527.TW|2026-12-03|142630|1",
+      "event_keys": [
+        "1527.TW|2026-12-03|142630|1"
+      ],
+      "origin_date": "2026-12-04"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261207-carried-financing-v1-4938-developments",
+      "task_id": "monitor-review-4938.TW|2026-12-03|151539|1",
+      "project_id": "4938-overseas-cb2-2026",
+      "company_code": "4938",
+      "company_name": "和碩",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:aa856ca5b7184088b985be122cc1a8a7c6862cb74de57f5b9ac60ef90872d0f8",
+      "old_content": null,
+      "new_content": {
+        "text": "12/3和碩公告海外第二次無擔保轉換公司債上限5億美元，原9/15申報生效；考量海外市場環境、尋求較佳時點，募集期經12/2核准延長三個月至2027/3/14。這是同一融資方案的時程調整，非新增另一筆5億美元融資，也不等於實際發行、訂價或債款已到位。延長期限與交易取消/違約不同，不臆測短期資金斷鏈。影響資金取得與可能稀釋的追蹤時程；公告未揭最終發行額、票息、轉換價與實際交割日，不自估財務成本或EPS。此查核限12/3原件，12/4之後新增官方進度仍需監看，不稱截至12/7未有後續。",
+        "sources": [
+          "4938-financing-20261203"
+        ],
+        "scope": "material_event_increment_only",
+        "period": "2026/12/3公告；12/7承接查核",
+        "projects": [
+          {
+            "project_id": "4938-overseas-cb2-2026",
+            "name": "海外第二次無擔保轉債募集展期",
+            "status": "募集期延至2027/3/14，未揭已發行或交割",
+            "uses_and_customers": "融資方案，非產品客戶訂單",
+            "commercial_timing": "非產品商用，最終發行日未揭",
+            "revenue_contribution": "5億美元為上限，非已收款或營業收入",
+            "sources": [
+              "4938-financing-20261203"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "4938-financing-20261203",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "title": "公告本公司海外第二次無擔保轉換公司債申請延長募集期間 三個月，業經金融監督管理委員會准予備查",
+          "publisher": "和碩／公開資訊觀測站",
+          "published_at": "2026-12-03",
+          "accessed_at": "2026-12-07",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-04-官方監看/區間公告及正文.json",
+          "file_sha256": "3ba6523f0f4b9bf83e9a5ea83bd07b29d76b5b8cedd9f3c88b6f630febbca57c",
+          "json_pointers": [
+            "/events/23"
+          ],
+          "read_scope": "指定公告完整正文及12/4匯出基線；後續新公告尚未全部監看"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/續查完整基線_20261204_4938.json",
+      "research_completed_at": "2026-12-07T21:22:40.387775+08:00",
+      "whole_company_count": 0,
+      "do_not_refresh_company_reviewed_at": true,
+      "event_key": "4938.TW|2026-12-03|151539|1",
+      "event_keys": [
+        "4938.TW|2026-12-03|151539|1"
+      ],
+      "origin_date": "2026-12-04"
+    }
+  ],
+  "before_official_records": {
+    "1527.TW": {
+      "name": "鑽全",
+      "reviewed_at": null,
+      "research_completion": "partial",
+      "lookup_completion": "completed_lookup_with_disclosed_gaps",
+      "lookup_completed_at": "2026-11-25T15:09:32.849152+08:00",
+      "lookup_completion_unit": "整家公司公開資料查找完成附缺漏",
+      "lookup_origin_date": "2026-11-25",
+      "sources": {
+        "1527-annual": {
+          "url": "https://www.basso.com.tw/files/01_114年度股東會年報.pdf",
+          "title": "2025年度年報",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-25-1527/1527-annual.pdf",
+          "total_pages": 100,
+          "pages_read": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ]
+        },
+        "1527-q3": {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&co_id=1527&year=115&seamon=3&mtype=A&dtype=AI2",
+          "title": "2026第三季個別財報30頁；11/12上傳",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-25-1527/1527-q3.pdf",
+          "total_pages": 30,
+          "pages_read": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            22,
+            23,
+            28,
+            29,
+            30
+          ]
+        },
+        "1527-egm": {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&co_id=1527&year=115&mtype=F&dtype=F05",
+          "title": "2026/11/19股臨會正式議事錄；11/24上傳；四組現場QA",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-25-1527/1527-egm.pdf",
+          "total_pages": 14,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        "1527-agm": {
+          "url": "https://www.basso.com.tw/files/08_115年度股東會議事錄.pdf",
+          "title": "2026/6/15股東常會議事錄",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-25-1527/1527-agm.pdf",
+          "total_pages": 20,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "1527-call": {
+          "url": "https://www.basso.com.tw/files/2025年_法說會簡報樣式_202500708.pdf",
+          "title": "2025/7/18法說歷史簡報",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-25-1527/1527-call.pdf",
+          "total_pages": 24,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        "1515-peer": {
+          "url": "https://www.rexon.net/product.php?act=list&cid=1",
+          "title": "力山官方工具產品",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25"
+        },
+        "1515-code": {
+          "url": "https://www.rexon.net/data/report/1776157732OQM2M.pdf",
+          "title": "力山2026股東會手冊封面股票代號1515",
+          "publisher": "鑽全／官方來源",
+          "published_at": null,
+          "published_at_reason": "未查得原始上傳時間，文件日期另列",
+          "accessed_at": "2026-11-25",
+          "pages_read": [
+            1
+          ]
+        }
+      },
+      "limitations": [
+        "2026Q3採MOPS完整30頁個別財報AI2；官網四頁掃描件標合併，不以其標籤混用報表範圍。",
+        "已讀11/19股臨會正式議事錄全14頁及四組現場問答；6/15常會全20頁無股東問答。2025法說簡報全24頁與圖片讀完，沒有逐字QA紀錄；不虛構法說回答。",
+        "未揭露具名ODM客戶、各新產品訂單／量產營收及液冷商用時程；規劃與合作意向不視為已接單。",
+        "11/19私募已決價，繳款至12/3；截止日未證實收足款或完成新股發行。整家公司公開查找附缺漏，不刷新全公司reviewed_at。"
+      ],
+      "meeting_research": {
+        "event_date": "2026-11-19",
+        "kind": "股東會",
+        "meeting_name": "股東臨時會：策略私募與四組現場問答",
+        "status": "meeting_complete_with_disclosed_gaps",
+        "reviewed_at": "2026-11-25",
+        "original_qa_verified": true,
+        "QA_type": "正式議事錄四組現場問答，非逐字稿",
+        "batch_id": "research-20261125-1527-v1"
+      },
+      "historical_meeting_research": {
+        "event_dates": [
+          "2026-06-15",
+          "2025-07-18"
+        ],
+        "reviewed_at": "2026-11-25",
+        "AGM_has_no_questions": true,
+        "historical_call_QA_verified": false,
+        "historical_not_new": true,
+        "batch_id": "research-20261125-1527-v1"
+      },
+      "business": {
+        "text": "鑽全是氣動、電動專業工具與精密零件製造商。主力氣動打釘機用於木構住宅、裝修、家具、棧板及包裝；衝擊扳手、棘輪等車用工具用於汽修維護，另有瓦斯釘槍、磨砂／研磨工具、封箱機及自行車／汽車零件。壓鑄鋁鎂、精密加工、模具、塗裝、熱處理、塑膠射出及組裝測試構成垂直製造能力，並非單純品牌代理。\n產業鏈從鋁鎂錠、鋼材、塑膠原料，經鑄造與加工，到ODM客戶、進口商、五金建材連鎖及專業使用者。主要研發生產基地在台中。2025年度產品分類為氣動工具67.47%、電動工具7.67%、其他24.86%；其他包括零組件等，不等於全部新事業。地區銷售美洲41.88%、歐洲36.17%、亞洲及其他21.95%，受海外建築／修繕與工具通路需求影響。2024法說的釘槍47%、車用22%、自行車13%、其他18%是不同年度及分類，不能與2025氣動／電動混加。\nODM客戶名稱未揭露；年報列MAX、MAKITA等是競爭對手，不能當客戶名單。BEX為自有專業工具品牌，與ODM並行，品牌建設及全球通路仍需核對實際銷售貢獻。",
+        "period": "2025年度／2026前三季個別財報及11/19股臨會；查閱截至11/25 13:43:14+08:00",
+        "sources": [
+          "1527-annual",
+          "1527-q3",
+          "1527-egm",
+          "1527-agm",
+          "1527-call",
+          "1515-peer",
+          "1515-code"
+        ],
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-1527-v1-business",
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "earnings": {
+        "text": "獲利以工具與零件銷售毛利減研發、銷管費用為本業基礎；公司未按單案提供完整產品利潤，不把營收比重當獲利占比。2025全年營收2,896,539千元、營業利益175,037千元、稅後211,060千元、EPS1.52元；毛利率20.93%較2024的26.77%下降，本業承壓，研發支出218,128千元仍持續投入。\n2026前三季個別財報營收2,118,314千元、毛利360,711千元、營業利益53,632千元，較去年同期2,302,441／502,670／170,962千元減少；稅前179,747、稅後144,386千元及EPS1.04元則接近去年稅後144,739及EPS1.04。兩者落差來自業外126,115千元，其中匯兌利益31,637、公允價值金融資產利益42,521及利息35,765千元等，不能說新業務填補了本業。單季Q3營收785,655、營業利益32,909、稅後29,585千元、EPS0.21；單季金融評價損失32,546千元，不能用累計評價利益描述當季。\n前三季營業現金流97,332千元較213,464千元下降；應收與存貨增加是資金占用觀察點。9月底現金300,806千元，流動／非流動透過損益按公允價值金融資產1,344,648／293,590千元須與現金區分。期末應收682,077、存貨805,299千元；五名客戶占應收35%是信用集中，不能因年報未列單一銷售10%客戶就稱無集中風險。期內現金增加含投資資產調度，非全部本業創現。私募繳款尚未截止，不把預定募集款算入9月底現金。\n相似同業1515力山：官方產品為木工電動工具等、供專業品牌市場，與鑽全有海外工具ODM／製造及通路需求可比性；力山亦有健身器材、工具組合不同，不宜直接套用其毛利率或估值。此為產業比較推論，非公司認定直接同業。",
+        "period": "2025年度／2026前三季個別財報及11/19股臨會；查閱截至11/25 13:43:14+08:00",
+        "sources": [
+          "1527-annual",
+          "1527-q3",
+          "1527-egm",
+          "1527-agm",
+          "1527-call",
+          "1515-peer",
+          "1515-code"
+        ],
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-1527-v1-earnings",
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "developments": {
+        "text": "發展主軸是原有氣動工具精進、無線化、自有品牌與精密零件應用拓展，再以11月私募引入策略資源。2025年報稱成功開發16款氣動打釘機、4款氣動車用工具、3項電池／充電器、11款電動打釘機及11款電動車用工具；完成開發不等於每款均已量產或有可核對收入。\n年報對無人機、半導體周邊、醫療輔具、低軌衛星、軍用通訊及電動自行車等列精密壓鑄零件目標應用。用途目標與具名客戶、訂單、認證、商用收入之間仍有缺口，不以熱門應用當既成轉型。\n11/19股臨會及私募揭露亞崴工具機與德昌營造的策略合作方向，涉及自動化／精密製造資源、未來廠房規劃與液冷新業務設施、工程使用回饋及BEX品牌推廣。液冷為規劃拓展；未揭具名AI伺服器終端客戶、量產時程或營收，不寫成AI訂單已挹注。各固定項目保留狀態與未揭露欄位。",
+        "period": "2025年度／2026前三季個別財報及11/19股臨會；查閱截至11/25 13:43:14+08:00",
+        "sources": [
+          "1527-annual",
+          "1527-q3",
+          "1527-egm",
+          "1527-agm",
+          "1527-call",
+          "1515-peer",
+          "1515-code"
+        ],
+        "projects": [
+          {
+            "project_id": "1527-pneumatic-nailers",
+            "name": "氣動打釘機升級",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "木構／裝修、家具與棧板包裝；客戶未具名",
+            "status": "既有商用業務，2025開發16款",
+            "commercial_timing": "個款量產時間未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-air-automotive",
+            "name": "氣動車用工具",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "汽車維修的扳手／棘輪等；客戶未具名",
+            "status": "既有商用，2025開發4款",
+            "commercial_timing": "新款量產時點未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-cordless-nailers",
+            "name": "無線電動打釘機",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "建築施工減少空壓管線限制",
+            "status": "2025開發11款；電動工具整組營收已揭，單款未拆",
+            "commercial_timing": "個款出貨／商用時間未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-cordless-automotive",
+            "name": "電動車用工具",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "車用維修的電動工具",
+            "status": "2025開發11款",
+            "commercial_timing": "未披露個款商用時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-battery-platform",
+            "name": "電池與充電器平台",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "配合無線工具續航及平台整合",
+            "status": "2025開發3項",
+            "commercial_timing": "未披露個案量產時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-precision-diecasting",
+            "name": "高精度鋁鎂壓鑄應用",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "既有自行車／車件；拓展無人機、半導體周邊、醫輔、低軌及通訊等目標",
+            "status": "既有零件營業與新領域開發並存，未證實所有新領域接單",
+            "commercial_timing": "各新領域認證與收入時程未披露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-industrial-automation",
+            "name": "工業釘槍與自動化",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "棧板／包裝與高精度加工，自動化策略合作",
+            "status": "年報研發方向；亞崴合作資源，不是已量產新機床",
+            "commercial_timing": "未揭具體商用排程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-bex-brand",
+            "name": "BEX自有品牌通路",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "專業工具用戶；台灣及海外通路，德昌工程使用回饋／推廣",
+            "status": "既有品牌與通路深化計畫",
+            "commercial_timing": "新通路銷售時程／收入未單獨揭露",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-liquid-cooling-development",
+            "name": "液冷新業務與設施規劃",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "液冷及新業務基礎設施合作；未揭終端客戶",
+            "status": "11/19策略說明的拓展規劃，不視為已獲AI訂單",
+            "commercial_timing": "未揭量產／商用時程",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          },
+          {
+            "project_id": "1527-strategic-private-placement",
+            "name": "亞崴與德昌私募策略合作",
+            "type": "既有業務拓展／技術升級",
+            "uses_and_customers": "營運資金、製造／設施及長期成長資源",
+            "status": "11/19股東會通過並定價，2,700萬股25.34元；尚在繳款期",
+            "commercial_timing": "預訂12/3繳款截止及增資基準，非已完成",
+            "revenue_contribution": "未單獨披露實際／預估營收與毛利，不以整組收入或合約額當單案貢獻",
+            "sources": [
+              "1527-annual",
+              "1527-q3",
+              "1527-egm"
+            ],
+            "limitations": [
+              "未揭個案客戶／訂單／產能／完工驗收及單案收入者保留缺漏。"
+            ]
+          }
+        ],
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-1527-v1-developments",
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      },
+      "transition": {
+        "text": "11/19股臨會通過私募普通股上限2,700萬股；同日董事會定價每股25.34元，參考價31.29元，對象亞崴1,500萬股、德昌1,200萬股。公告繳款11/20至12/3，增資基準日12/3，具三年轉讓限制。截止11/25仍為定價／繳款期間，不能稱已募足、新股全部發行或已取得客戶營收。用途為營運資金及長期成長策略；董事賴伯彥利益迴避，不自行推論違法。\n正式股臨會紀錄有股東129298四組問答：一、現金與金融資產足夠為何此時募資？公司答覆以長期新業務、海外布局與不確定市場下的資金彈性說明，非公告即時流動性危機。二、稀釋與效益？公司承認增資短期可能影響每股數字，期待策略資源帶來長期競爭力，未保證EPS立即增加。三、新領域是否已有實質進度？公司說明現有推進與合作方向，但未給可核對的新業務訂單金額、量產營收或投資報酬，保留缺漏。四、為何選工具機亞崴及營造德昌？前者連結製造技術與設備／自動化，後者連結廠房設施、液冷規劃、工程端工具回饋及品牌推廣；策略互補不等於客戶已下單。\n展望以工具無線化、製造整合與品牌通路為持續方向；液冷、特殊精密件與跨業合作須用後續商用和收入驗證。風險包括海外需求、關稅與匯率、工具毛利下降、研發費用、新領域執行、客戶應收集中及私募稀釋。6/15常會無現場問題記錄；2025法說為歷史基礎，不當2026近期事件。只將11月私募／新策略的實質變化列為事件，例行會議公告及舊簡報不湊重大訊息。",
+        "period": "2025年度／2026前三季個別財報及11/19股臨會；查閱截至11/25 13:43:14+08:00",
+        "sources": [
+          "1527-annual",
+          "1527-q3",
+          "1527-egm",
+          "1527-agm",
+          "1527-call",
+          "1515-peer",
+          "1515-code"
+        ],
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-1527-v1-transition",
+        "research_completion": "completed_lookup_with_disclosed_gaps"
+      }
+    },
+    "4938.TW": null
+  },
+  "before_overviews": {
+    "1527.TW": {
+      "name": "鑽全",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "其他上市業務",
+      "source_row": 120,
+      "business": "氣動工具、電動工具、釘槍、車用零件及鎂合金模具代工",
+      "direction": "工業SLS 3D列印及壓鑄、模具與加工整合；新增營收或首次商用時間待補核",
+      "profit_mechanism": "工具與零件代工製造毛利，受產品組合及稼動率影響",
+      "status": "業務概述已整理；新案細節待補核",
+      "screening": "H1業外占稅前利益≥50%；H1業外增幅篩選；母公司淨利欄未取得／未單列；不以本期淨利替代；H1本期淨利另列事件欄",
+      "urls": [
+        "https://www.basso.com.tw/zh-tw/precise-search.html",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 31.30242,
+        "fy2025": 28.96539,
+        "q32025": 7.45184,
+        "q42025": 5.94098,
+        "q12026": 6.29386,
+        "q22026": 7.03273,
+        "ttm": 26.71941,
+        "h1_operating_profit": 0.20723000000000003,
+        "h1_nonoperating": 1.22042,
+        "h1_pretax": 1.42765,
+        "h1_parent_profit": null,
+        "h1_operating_margin": 0.0155501144703934,
+        "h1_nonoperating_share": 0.8548453752670471,
+        "fy2025_parent_profit": null,
+        "q22026_parent_profit": null,
+        "screening": "H1業外占稅前利益≥50%；H1業外增幅篩選；母公司淨利欄未取得／未單列；不以本期淨利替代；H1本期淨利另列事件欄",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 13.326590000000001,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 31.30242,
+            "net_income": null,
+            "eps": 3.21,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 15.57257,
+            "net_income": null,
+            "eps": 0.25,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 23.02441,
+            "net_income": null,
+            "eps": 1.04,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 28.96539,
+            "net_income": null,
+            "eps": 1.52,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 6.29386,
+            "net_income": null,
+            "eps": 0.32,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 13.326590000000001,
+            "net_income": null,
+            "eps": 0.8300000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 2.94,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 3.37,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 5.36,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 2.67,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 7.451839999999999,
+              "eps": 0.79,
+              "net_income": null
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 5.94098,
+              "eps": 0.48,
+              "net_income": null
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 6.29386,
+              "eps": 0.32,
+              "net_income": null
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 7.032730000000002,
+              "eps": 0.51,
+              "net_income": null
+            }
+          ],
+          "ttms": 26.719410000000003,
+          "ttm_eps": 2.1,
+          "ttm_parent_profit": null,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 26.72 億元；每股盈餘 2.10 元；歸母淨利 未取得 億元。營收未扣成本與費用，不等於獲利。獲利機制：工具與零件代工製造毛利，受產品組合及稼動率影響。",
+      "events": [
+        {
+          "period": "2026H1",
+          "type": "業外占比高",
+          "status": "數值篩選；原因待核對",
+          "text": "業外淨額1.22億元，占稅前利益85.5%；並不代表全為一次性利益。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026H1 vs 2025H1",
+          "type": "業外增加",
+          "status": "數值篩選；原因待核對",
+          "text": "業外由-0.97億元變為1.22億元；增額≥1億元且超過去年絕對值。未確認全屬非經常性。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026H1",
+          "type": "本期淨利／歸屬欄未單列",
+          "status": "MOPS本期淨利口徑；未替代母公司欄",
+          "text": "本期淨利（淨損）1.14801億元；來源母公司歸屬欄為空，另列本期數，未混填母公司淨利。逐季虧損仍待同口徑補核。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "event_id": "1527-20261119-strategic-placement",
+          "type": "亞崴與德昌私募策略合作",
+          "period": "2026-11-19決議與定價；截至2026-11-25",
+          "status": "定價與繳款期間，未確認收足款或完成發股。",
+          "text": "11/19股臨會通過私募普通股上限2,700萬股；同日董事會定價每股25.34元，參考價31.29元，對象亞崴1,500萬股、德昌1,200萬股。公告繳款11/20至12/3，增資基準日12/3，具三年轉讓限制。截止11/25仍為定價／繳款期間，不能稱已募足、新股全部發行或已取得客戶營收。用途為營運資金及長期成長策略；董事賴伯彥利益迴避，不自行推論違法。\n正式股臨會紀錄有股東129298四組問答：一、現金與金融資產足夠為何此時募資？公司答覆以長期新業務、海外布局與不確定市場下的資金彈性說明，非公告即時流動性危機。二、稀釋與效益？公司承認增資短期可能影響每股數字，期待策略資源帶來長期競爭力，未保證EPS立即增加。三、新領域是否已有實質進度？公司說明現有推進與合作方向，但未給可核對的新業務訂單金額、量產營收或投資報酬，保留缺漏。四、為何選工具機亞崴及營造德昌？前者連結製造技術與設備／自動化，後者連結廠房設施、液冷規劃、工程端工具回饋及品牌推廣；策略互補不等於客戶已下單。\n展望以工具無線化、製造整合與品牌通路為持續方向；液冷、特殊精密件與跨業合作須用後續商用和收入驗證。風險包括海外需求、關稅與匯率、工具毛利下降、研發費用、新領域執行、客戶應收集中及私募稀釋。6/15常會無現場問題記錄；2025法說為歷史基礎，不當2026近期事件。只將11月私募／新策略的實質變化列為事件，例行會議公告及舊簡報不湊重大訊息。",
+          "urls": [
+            "https://doc.twse.com.tw/server-java/t57sb01?step=1&co_id=1527&year=115&mtype=F&dtype=F05"
+          ],
+          "event_date": "2026-11-19",
+          "reviewed_at": "2026-11-25",
+          "batch_id": "research-20261125-1527-v1"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.basso.com.tw/zh-tw/precise-search.html"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "1527",
+            "name": "鑽全",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "個別",
+            "assets": 57.462050000000005,
+            "liabilities": 9.22664,
+            "equity": 48.23541,
+            "parent_equity": 48.23541,
+            "cash": 4.49713,
+            "current_assets": 41.08728,
+            "current_liabilities": 8.76442,
+            "listed_borrowings": 0.0,
+            "listed_leases": 0.36510000000000004,
+            "operating_cashflow": 1.65544,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=1522&companyId=1524&companyId=1525&companyId=1526&companyId=1527",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=1522&companyId=1524&companyId=1525&companyId=1526&companyId=1527",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "1527",
+            "name": "鑽全",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "個別",
+            "assets": 53.55518,
+            "liabilities": 5.3431,
+            "equity": 48.21208,
+            "parent_equity": 48.21208,
+            "cash": 1.78636,
+            "current_assets": 36.95594,
+            "current_liabilities": 4.87925,
+            "listed_borrowings": 0.0,
+            "listed_leases": 0.38354000000000005,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=1522&companyId=1524&companyId=1525&companyId=1526&companyId=1527",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "個別",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=1522&companyId=1524&companyId=1525&companyId=1526&companyId=1527",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    },
+    "4938.TW": {
+      "name": "和碩",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "其他上市業務",
+      "source_row": 680,
+      "business": "電子產品設計製造服務及相關集團業務",
+      "direction": "2026 GTC展示Vera Rubin與液冷機櫃AI平台；展示與出貨收入分開",
+      "profit_mechanism": "EMS與系統製造毛利；客戶組合、材料、稼動及轉投資影響",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "本次財務篩選未觸發；非無風險認定",
+      "urls": [
+        "https://www.pegatroncorp.com/media/20260508074846949_2025_Annual_Report_Eng.pdf",
+        "https://svr.pegatroncorp.com/news/381",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 11253.48517,
+        "fy2025": 11171.60381,
+        "q32025": 2578.63123,
+        "q42025": 3195.27992,
+        "q12026": 2441.0539999999996,
+        "q22026": 2744.4786299999996,
+        "ttm": 10959.44378,
+        "h1_operating_profit": 70.27003,
+        "h1_nonoperating": 41.82144,
+        "h1_pretax": 112.09147,
+        "h1_parent_profit": 60.49084,
+        "h1_operating_margin": 0.0135511691881881,
+        "h1_nonoperating_share": 0.37310100402822804,
+        "fy2025_parent_profit": 144.026,
+        "q22026_parent_profit": 44.8763,
+        "screening": "未觸發本次篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 5185.53263,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 11253.48517,
+            "net_income": 168.76878,
+            "eps": 6.34,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 5397.69266,
+            "net_income": 45.90744,
+            "eps": 1.72,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 7976.32389,
+            "net_income": 91.35648,
+            "eps": 3.42,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 11171.60381,
+            "net_income": 144.026,
+            "eps": 5.39,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 2441.0539999999996,
+            "net_income": 15.61454,
+            "eps": 0.5800000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 5185.53263,
+            "net_income": 60.49084,
+            "eps": 2.26,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 7.73,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 7.71,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 5.66,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 5.9,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 2578.63123,
+              "eps": 1.7,
+              "net_income": 45.449040000000004
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 3195.279920000001,
+              "eps": 1.9699999999999998,
+              "net_income": 52.669520000000006
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 2441.0539999999996,
+              "eps": 0.5800000000000001,
+              "net_income": 15.61454
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 2744.47863,
+              "eps": 1.6799999999999997,
+              "net_income": 44.8763
+            }
+          ],
+          "ttms": 10959.443780000001,
+          "ttm_eps": 5.93,
+          "ttm_parent_profit": 158.6094,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 10,959.44 億元；每股盈餘 5.93 元；歸母淨利 158.61 億元。營收未扣成本與費用，不等於獲利。獲利機制：EMS與系統製造毛利；客戶組合、材料、稼動及轉投資影響。",
+      "events": [],
+      "outlooks": [
+        {
+          "type": "法人共識（媒體轉載FactSet）",
+          "period": "2026全年",
+          "scope": "合併營收",
+          "unit": "新台幣億元",
+          "low": 11831.310300000001,
+          "high": null,
+          "published_at": "2026-03-26",
+          "limitations": "中位數11831.3103億元，最低11395.6442、最高12938.6976；非公司財測。來源較早者更新未確認，不可稱10月最新共識。",
+          "urls": [
+            "https://news.cnyes.com/news/print/6397132"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "4938",
+            "name": "和碩",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 6714.605259999999,
+            "liabilities": 4174.62836,
+            "equity": 2539.9768999999997,
+            "parent_equity": 2069.2178,
+            "cash": 1088.4825799999999,
+            "current_assets": 4963.19168,
+            "current_liabilities": 3915.3654199999996,
+            "listed_borrowings": 850.573,
+            "listed_leases": 18.02345,
+            "operating_cashflow": -378.20192,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=4927&companyId=4930&companyId=4934&companyId=4935&companyId=4938",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=4927&companyId=4930&companyId=4934&companyId=4935&companyId=4938",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "4938",
+            "name": "和碩",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 6231.15179,
+            "liabilities": 3766.5729899999997,
+            "equity": 2464.5788,
+            "parent_equity": 2073.43291,
+            "cash": 1193.80486,
+            "current_assets": 4592.89488,
+            "current_liabilities": 3452.3233699999996,
+            "listed_borrowings": 563.55224,
+            "listed_leases": 18.453210000000002,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=4927&companyId=4930&companyId=4934&companyId=4935&companyId=4938",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=4927&companyId=4930&companyId=4934&companyId=4935&companyId=4938",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "1527.TW": "sha256:41e0cc4ecd753374c6baf72a58d9632ac57ec69c3db6f1961269fadd11511861",
+    "4938.TW": "sha256:c2c04e031033651deae3dc28c8879e438350fc5347f92b8b232f671a9a96f963"
+  },
+  "source_evidence_verification": [
+    {
+      "source_id": "1527-financing-20261203",
+      "source_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-04-官方監看/區間公告及正文.json",
+      "sha256": "sha256:3ba6523f0f4b9bf83e9a5ea83bd07b29d76b5b8cedd9f3c88b6f630febbca57c",
+      "verified_event_keys": [
+        "1527.TW|2026-12-03|142630|1"
+      ]
+    },
+    {
+      "source_id": "4938-financing-20261203",
+      "source_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-04-官方監看/區間公告及正文.json",
+      "sha256": "sha256:3ba6523f0f4b9bf83e9a5ea83bd07b29d76b5b8cedd9f3c88b6f630febbca57c",
+      "verified_event_keys": [
+        "4938.TW|2026-12-03|151539|1"
+      ]
+    }
+  ],
+  "adoption_rules": {
+    "only_delivered_sections_changed": true,
+    "old_sources_and_other_chapters_preserved": true,
+    "company_reviewed_at_preserved": true,
+    "1527_same_private_placement_project_preserved": true,
+    "4938_extension_not_issuance": true,
+    "whole_company_count": 0,
+    "company_event_count": 2,
+    "global_cutoff_not_advanced": true
+  }
+}
