@@ -1,9 +1,6 @@
 {
   "basis": "各標的當日收盤價×融資張數×1000，除以同日市場融資金額；缺價時為下限，含ETF。",
-  "errors": [
-    "2026-12-08 twse ValueError",
-    "2026-12-08 tpex ValueError"
-  ],
+  "errors": [],
   "history": [
     {
       "combined": {
@@ -5731,9 +5728,94 @@
         "ratio": 159.43679582679778,
         "total_lots": 8470412.0
       }
+    },
+    {
+      "combined": {
+        "collateral_twd": 899092520240.0,
+        "covered_lots": 10369027.0,
+        "financed_symbols": 2074,
+        "financing_twd": 561374593000.0,
+        "lot_coverage_pct": 99.93117883210834,
+        "lower_bound": true,
+        "missing_symbols": [
+          "上市:00682U",
+          "上市:00684R",
+          "上市:1418",
+          "上市:1725",
+          "上市:2431",
+          "上市:6655",
+          "上市:6965",
+          "上市:8367",
+          "上櫃:4735",
+          "上櫃:5601",
+          "上櫃:6560",
+          "上櫃:6615",
+          "上櫃:6654",
+          "上櫃:6730",
+          "上櫃:7757",
+          "上櫃:7782",
+          "上櫃:7842",
+          "上櫃:8917",
+          "上櫃:8929",
+          "上櫃:9960"
+        ],
+        "ratio": 160.15910435761384,
+        "total_lots": 10376168.0
+      },
+      "date": "2026-12-08",
+      "sources": {
+        "tpex_margin": "https://www.tpex.org.tw/www/zh-tw/margin/balance?date=2026/12/08&response=json",
+        "tpex_prices": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/08&response=json",
+        "twse_margin": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&date=20261208&selectType=ALL",
+        "twse_prices": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261208&type=ALLBUT0999"
+      },
+      "tpex": {
+        "collateral_twd": 209790267170.0,
+        "covered_lots": 1885765.0,
+        "financed_symbols": 824,
+        "financing_twd": 132279780000.0,
+        "lot_coverage_pct": 99.71846909373382,
+        "lower_bound": true,
+        "missing_symbols": [
+          "4735",
+          "5601",
+          "6560",
+          "6615",
+          "6654",
+          "6730",
+          "7757",
+          "7782",
+          "7842",
+          "8917",
+          "8929",
+          "9960"
+        ],
+        "ratio": 158.59586942917505,
+        "total_lots": 1891089.0
+      },
+      "twse": {
+        "collateral_twd": 689302253070.0,
+        "covered_lots": 8483262.0,
+        "financed_symbols": 1250,
+        "financing_twd": 429094813000.0,
+        "lot_coverage_pct": 99.978585938917,
+        "lower_bound": true,
+        "missing_symbols": [
+          "00682U",
+          "00684R",
+          "1418",
+          "1725",
+          "2431",
+          "6655",
+          "6965",
+          "8367"
+        ],
+        "ratio": 160.64101270550665,
+        "total_lots": 8485079.0
+      }
     }
   ],
   "method_version": "same-day-collateral-v1",
   "schema_version": 1,
-  "updated_at": "2026-12-08T15:47:38+08:00"
+  "updated_at": "2026-12-09T05:59:12+08:00"
 }
