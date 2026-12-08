@@ -23106,5 +23106,1029 @@
       "original_qa_verified": true,
       "batch_id": "research-20261208-1907-v1"
     }
+  },
+  "1304.TW": {
+    "name": "台聚",
+    "reviewed_at": null,
+    "research_completion": "partial",
+    "sources": {
+      "1304-annual": {
+        "title": "2025年報",
+        "publisher": "台聚／公開資訊觀測站",
+        "url": "https://doc.twse.com.tw/pdf/2025_1304_20260529F04_20261208_153359.pdf",
+        "request": {
+          "step": "9",
+          "kind": "F",
+          "co_id": "1304",
+          "filename": "2025_1304_20260529F04.pdf"
+        },
+        "published_at": null,
+        "publication_missing_reason": "未核首次上傳日期；會議/核閱日不混作發布日",
+        "accessed_at": "2026-12-08",
+        "source_evidence_file": "研究進度/來源留存/2026-12-08-1304/annual.pdf",
+        "file_sha256": "b31e0dcbcbc1b22826a1a1a8d9f29118c0119eb30b59534b7155f83b22865d68",
+        "read_scope": "PDF3–7、141–158、161、170、174–175、205–206文字；175供應商表原圖；非232頁全文"
+      },
+      "1304-agm": {
+        "title": "2026/5/29股東會議事錄",
+        "publisher": "台聚／公開資訊觀測站",
+        "url": "https://doc.twse.com.tw/pdf/2026_1304_20260529F05_20261208_153359.pdf",
+        "request": {
+          "step": "9",
+          "kind": "F",
+          "co_id": "1304",
+          "filename": "2026_1304_20260529F05.pdf"
+        },
+        "published_at": null,
+        "publication_missing_reason": "未核首次上傳日期；會議/核閱日不混作發布日",
+        "accessed_at": "2026-12-08",
+        "source_evidence_file": "研究進度/來源留存/2026-12-08-1304/agm.pdf",
+        "file_sha256": "a743fadb3e68bc7fedf304354988b0ab4a50b804260905a300808a39ce6729b1",
+        "read_scope": "PDF1及9原圖；2–4文字；會議日期/議案/股利及無提問記載；附件未全讀"
+      },
+      "1304-q3": {
+        "title": "2026Q3合併核閱財報",
+        "publisher": "台聚／公開資訊觀測站",
+        "url": "https://doc.twse.com.tw/pdf/202603_1304_AI1_20261208_153359.pdf",
+        "request": {
+          "step": "9",
+          "kind": "A",
+          "co_id": "1304",
+          "filename": "202603_1304_AI1.pdf"
+        },
+        "published_at": null,
+        "publication_missing_reason": "未核首次上傳日期；會議/核閱日不混作發布日",
+        "accessed_at": "2026-12-08",
+        "source_evidence_file": "研究進度/來源留存/2026-12-08-1304/q3.pdf",
+        "file_sha256": "fcb93dc98c3be463f54be6345b1baf237d1cf4b252f2c1d87a1049fc44b44b97",
+        "read_scope": "PDF2–6、9–10、30–32、65–68、71–72文字；32及71–72原圖；非87頁全文"
+      },
+      "1304-call": {
+        "title": "2026/11/20法說簡報",
+        "publisher": "台聚／公開資訊觀測站",
+        "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad",
+        "request": {
+          "step": "9",
+          "filePath": "/home/html/nas/STR/",
+          "fileName": "130420261120M001.pdf",
+          "functionName": "t100sb02_1"
+        },
+        "published_at": "2026-11-20",
+        "publication_missing_reason": null,
+        "accessed_at": "2026-12-08",
+        "source_evidence_file": "研究進度/來源留存/2026-12-08-1304/call.pdf",
+        "file_sha256": "ecfe1db4ae1bcd8d6d44af0ebc79c2f91454c421e7f9ef6c9c8ad30a71a209e3",
+        "read_scope": "30頁文字，16應用量占比與27財務表原圖；行情曲線不另取數；影片未聽"
+      },
+      "1304-qa": {
+        "publisher": "台聚",
+        "title": "官方投資人QA專區",
+        "url": "https://www.usife.com.tw/zh-tw/dirInvestor/frmInvestor13",
+        "published_at": null,
+        "publication_missing_reason": "問答日期非首次上傳日期",
+        "accessed_at": "2026-12-08",
+        "read_scope": "官方頁8/27需求/供料/開工率回答；未取得11/20獨立QA；本機留存因憑證鏈失敗，但網頁工具已讀"
+      },
+      "1304-peer-1301": {
+        "title": "台塑EVA產品",
+        "publisher": "台塑",
+        "url": "https://www.fpc.com.tw/fpcw/index.php?f=12&op=proD",
+        "published_at": null,
+        "publication_missing_reason": "網頁未標首次發布日期",
+        "accessed_at": "2026-12-08",
+        "read_scope": "官方產品類別，僅同業理由，非同業全公司研究"
+      },
+      "1304-peer-1308": {
+        "title": "亞聚LDPE/EVA產品",
+        "publisher": "亞聚",
+        "url": "https://www.apc.com.tw/zh-tw/dirProduct/frmProduct1.aspx",
+        "published_at": null,
+        "publication_missing_reason": "網頁未標首次發布日期",
+        "accessed_at": "2026-12-08",
+        "read_scope": "官方產品類別，僅同業理由，非同業全公司研究"
+      }
+    },
+    "business": {
+      "text": "台聚母公司以PE/EVA及CBC樹脂為核心，合併另含華夏PVC/VCM及加工品、台達ABS/PS、越峯磁材/SiC、亞聚LDPE/EVA等。2025合併營收結構塑膠原料91%、電子材料6%、其他3%，不是利潤結構。乙烯/VAM聚合成PE/EVA供包裝膜、鞋材、熱熔膠、電線纜及光伏封裝膜；CBC供光學、食品包裝、醫療及半導體載具。年報化學品與台積電的配合不代表所有新品均供該客戶。\n中油占2025進貨24%，無銷貨客戶達10%；原料集中與下游分散須分開。11/20簡報母公司LDPE/EVA年產能15萬噸、HD/LLD13萬噸，前三季實產78018及52641噸，非集團總產能。EVA銷量72134噸應用量占光伏28%、熱熔膠32%、發泡40%，不是集團營收占比。\n相似同業（研究判斷）：1301台塑同有PE/EVA，可比較原料利差與需求循環，但上游整合/事業結構不同；1308亞聚LDPE/EVA規格相近，惟為合併成員，僅產品參考、不當無關獨立估值樣本。",
+      "period": "2025年報；2026Q3財報與11/20法說；12/8查找",
+      "sources": [
+        "1304-annual",
+        "1304-agm",
+        "1304-q3",
+        "1304-call",
+        "1304-qa",
+        "1304-peer-1301",
+        "1304-peer-1308"
+      ],
+      "limitations": [
+        "各新規格/擴產最終商轉、終端客戶及專屬收入未全揭。",
+        "11/20簡報已讀，官方QA頁僅核8/27回答，未取得11/20獨立QA；影片及股東會附件未全讀。",
+        "儲槽完工/調度可用/實際進料分開；研發中心最終啟用未取證據。",
+        "無可靠具名法人EPS預估，不自行推估營收、TTM或精確淨負債。"
+      ],
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "reviewed_at": "2026-12-08",
+      "update_id": "research-20261208-1304-v1-business"
+    },
+    "earnings": {
+      "text": "2026Q3收入10764269、毛損359627、營損1327736、歸母虧553800仟元，EPS負0.52；前三季收入32524490、營損1560381、歸母虧1172563仟元，EPS負1.09。總淨損2620313與歸母不同；累計虧損收斂不代表Q3單季轉盈。核心受售價與原料/能源利差、稼動及產品組合影響。\n前三季權益法損失1338348仟元。古雷投資帳面降零而暫停認列超額損失，第三季未認列670558、前三季未認列1815198仟元；古雷本身前三季仍淨損6307222仟元。帳上損失減少有會計限額因素，不能解讀合資營運復甦或風險歸零；合併對古雷50%持股不是1304歸母最終經濟比例。\n表列部門淨損4325973仟元，調節減除部門間損失1705660後為合併淨損2620313，不能重複加母子公司虧損。前三季營業現流337836、購置設備3108752、籌資淨流入1953123、期末現金4939409仟元，現金增加不代表本業轉強。負債31172752與資產65182641仟元，總負債及有息借款分開。\n11/9保留核閱涉及非重要子公司/權益法未核閱，資產及投資11349460仟元占17.41%、負債5780328占18.54%；不稱無保留查核。數字運算與串接由網站負責。",
+      "period": "2025年報；2026Q3財報與11/20法說；12/8查找",
+      "sources": [
+        "1304-annual",
+        "1304-agm",
+        "1304-q3",
+        "1304-call",
+        "1304-qa",
+        "1304-peer-1301",
+        "1304-peer-1308"
+      ],
+      "limitations": [
+        "各新規格/擴產最終商轉、終端客戶及專屬收入未全揭。",
+        "11/20簡報已讀，官方QA頁僅核8/27回答，未取得11/20獨立QA；影片及股東會附件未全讀。",
+        "儲槽完工/調度可用/實際進料分開；研發中心最終啟用未取證據。",
+        "無可靠具名法人EPS預估，不自行推估營收、TTM或精確淨負債。"
+      ],
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "reviewed_at": "2026-12-08",
+      "update_id": "research-20261208-1304-v1-earnings"
+    },
+    "transition": {
+      "text": "以EVA差異化、CBC用途、PVC/工程塑膠高值規格、磁材/SiC、循環材料及研發/原料調度建設分散通用塑料壓力。CBC半導體載具年報已有認證及穩定交貨，光學/新能源前測與濾水壺開發仍屬不同階段。11/20部分EVA轉LDPE為組合調整，不是新總產能。研發中心13.85億元加10%範圍為預算，儲槽原件有完工與將運作/可調度表述，未推保證節省或全額已支出。各固定項目列用途、狀態及未揭收入，開發成功與量產分開。\n\n【發展方向與目標對照】\n11/20公司認為EVA供過於求壓力、11月光伏轉弱，採高值規格及LDPE切換。Q3HD/LLD開工57.5%，8/27QA供料正常及開工回答只是較早時點；市況為公司當時判斷，不當即時價格或2027確定財測。\n風險分列：台達中山特定員工涉嫌存貨侵占，截至11/2約178866仟元已全認列其他利益損失，刑事調查中、不稱已追回；華夏2024火災累積財損158602仟元，理賠待合理確認，不稱已收賠。華運氣爆案刑事無罪不等於民事免責，民事仍有上訴/未決，扣保險上限後估列自行負擔136375仟元，不將全部請求額當確定負債。古雷停認超額損失另詳獲利章。\n5/29議事錄第9頁記載無股東提問或發言、臨時動議無。此為歷史補齊；會議日期、股務行政與無實質變化公告不加近期重大事件卡。",
+      "period": "2025年報；2026Q3財報與11/20法說；12/8查找",
+      "sources": [
+        "1304-annual",
+        "1304-agm",
+        "1304-q3",
+        "1304-call",
+        "1304-qa",
+        "1304-peer-1301",
+        "1304-peer-1308"
+      ],
+      "limitations": [
+        "各新規格/擴產最終商轉、終端客戶及專屬收入未全揭。",
+        "11/20簡報已讀，官方QA頁僅核8/27回答，未取得11/20獨立QA；影片及股東會附件未全讀。",
+        "儲槽完工/調度可用/實際進料分開；研發中心最終啟用未取證據。",
+        "無可靠具名法人EPS預估，不自行推估營收、TTM或精確淨負債。"
+      ],
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "reviewed_at": "2026-12-08",
+      "projects": [
+        {
+          "project_id": "1304-eva-highva",
+          "name": "高VA差異化EVA",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "市場推廣／持續開發",
+          "description": "VA33–40%、UE2803、高VA低MI、特殊電纜，降低通用光伏規格削價影響；電線纜已有突破但逐規格量產未全揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eva-coating",
+          "name": "EVA淋膜與塗覆",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發成功",
+          "description": "V18161低晶點長批量與V18251高速淋膜，含預塗膜用途；未拆各規格收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eva-hotmelt",
+          "name": "熱熔膠EVA",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發成功",
+          "description": "V08085、V19150、V19400等黏著包裝用途，非獨立新工廠。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eva-foam",
+          "name": "高性能鞋材發泡",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "研發／應用",
+          "description": "高彈鞋材與運動用品，11/20稱Q3發泡需求疲弱，不以旺季預期當實際增單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ldpe-switch",
+          "name": "EVA部分轉LDPE",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "11/20策略",
+          "description": "可切換產線調整產品組合，非總產能另增加同等LDPE。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-hdpe-specialty",
+          "name": "HDPE/LLDPE專用料",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有產品與改善",
+          "description": "高流動HD、抽絲、瓶蓋及衛材，Q3HD/LLD開工57.5%屬實際期間，不與13萬噸名目產能混用。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-optics",
+          "name": "CBC光學與耐熱材料",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "製程改善／前期測試",
+          "description": "ViviOn光學鏡頭、透明軟管及電子耐熱，新能源/光學主要客戶前期測試，非保證訂單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-carrier",
+          "name": "CBC半導體載具",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已認證穩定交貨",
+          "description": "年報明列客戶認證及穩定交貨，但未揭具名晶圓廠與收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-food",
+          "name": "CBC食品包裝膜",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已有應用／海外拓展",
+          "description": "年報稱應用站穩腳步並朝歐美拓展，區域新增收入未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-uv",
+          "name": "CBC紫外殺菌",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "部分應用已進入／部分合作開發",
+          "description": "年報稱大陸一線車廠及醫療用途已打入；除菌濾水壺仍與品牌合作開發，具名客戶未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ethylene-storage",
+          "name": "洲際乙烯儲槽",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "不同階段表述保留",
+          "description": "年報有將運作及槽體完工描述，8/27QA提4萬噸槽可供調度；完工/調度可用/實際進料不混同，未確認保證成本節省。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-qa"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-innovation-center",
+          "name": "創新研發中心",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "規劃興建",
+          "description": "年報預計13.85億元加10%範圍，整合中下游技術及人才，未取最終啟用證據。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-pvc-upgrade",
+          "name": "VCM/PVC製程升級",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "持續更新及研發",
+          "description": "重合設備、30L實驗槽、配方及PVC水分AI監控，高值粉種；無新總產能保證。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-hcl-electronics",
+          "name": "鹽酸去瓶頸及電子級化學品",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有業務／長期規劃",
+          "description": "鹽酸爐更新及電子級鹽酸長期方向；年報化學品用戶台積電不延伸成CBC/SiC具名客戶。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-pvc-tpo-tpu",
+          "name": "功能PVC/TPO/TPU皮膜",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發／既有規格升級",
+          "description": "低VOC、無溶劑、導電、降溫、透光、防污、耐燃、抗菌、座椅及輸送帶等群組，個別SKU進度未全揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-recycled",
+          "name": "再生與單一材質材料",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已有認證／持續開發",
+          "description": "TAIECO、ISO14021再生含量/管材、GRS與單一材質鞋材；認證非所有新品量產或新收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-abs-toyo",
+          "name": "ABS高光澤及Toyo SAN",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已有製程改善／新品開發",
+          "description": "年報稱底色及品質穩定改善，另輕量複材及高光澤開發，單規格收益未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-gps-water",
+          "name": "GPS低單體與水材",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有製程／認證",
+          "description": "NOVA製程、食品包裝與水材NSF認證；不當獨家客戶訂單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eps-rapid",
+          "name": "EPS快速成型與替代配方",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發／應用推廣",
+          "description": "快速料、特輕料、低DCP及粒度改善，沒有逐案新增收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ferrite-power",
+          "name": "高頻低損耗磁材及鐵芯",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "研發／既有事業拓展",
+          "description": "10MHz、高溫大電流、GaN/SiC伺服器電源、複合鐵芯及power choke；不以用途目標當AI終端客戶接單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ferrite-auto",
+          "name": "車用鐵芯",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "研發／design-in",
+          "description": "3D/4D感測、充電盒、CANbus、氣囊連接器及高居禮溫度材料；逐案認證及商用未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-sic",
+          "name": "高純度SiC粉與燒結體",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有產品／擴產及開發",
+          "description": "桃園與馬來西亞產線擴充方向、精密塊材粉與載盤；2025粉銷95噸年減24%，不以產業預測推公司出貨。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-bioremediation",
+          "name": "環境檢測與生物整治",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有服務／技術延伸",
+          "description": "土壤/地下水實場、菌種/基質及藥劑，單一新合約及收入未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-solar",
+          "name": "太陽能及節能",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有併網／持續改善",
+          "description": "年報累積9.04MW併網，年電量1130.3萬度為公司口徑；不當新售電收入，與製程AI效率分開。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-gulei",
+          "name": "福建古雷合資",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "營運但財務承壓",
+          "description": "9月投資帳面降零、停認超額損失不等於停業或無風險，詳獲利章。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-q3"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        }
+      ],
+      "update_id": "research-20261208-1304-v1-transition"
+    },
+    "developments": {
+      "text": "11/20公司認為EVA供過於求壓力、11月光伏轉弱，採高值規格及LDPE切換。Q3HD/LLD開工57.5%，8/27QA供料正常及開工回答只是較早時點；市況為公司當時判斷，不當即時價格或2027確定財測。\n風險分列：台達中山特定員工涉嫌存貨侵占，截至11/2約178866仟元已全認列其他利益損失，刑事調查中、不稱已追回；華夏2024火災累積財損158602仟元，理賠待合理確認，不稱已收賠。華運氣爆案刑事無罪不等於民事免責，民事仍有上訴/未決，扣保險上限後估列自行負擔136375仟元，不將全部請求額當確定負債。古雷停認超額損失另詳獲利章。\n5/29議事錄第9頁記載無股東提問或發言、臨時動議無。此為歷史補齊；會議日期、股務行政與無實質變化公告不加近期重大事件卡。",
+      "period": "2025年報；2026Q3財報與11/20法說；12/8查找",
+      "sources": [
+        "1304-annual",
+        "1304-agm",
+        "1304-q3",
+        "1304-call",
+        "1304-qa",
+        "1304-peer-1301",
+        "1304-peer-1308"
+      ],
+      "limitations": [
+        "各新規格/擴產最終商轉、終端客戶及專屬收入未全揭。",
+        "11/20簡報已讀，官方QA頁僅核8/27回答，未取得11/20獨立QA；影片及股東會附件未全讀。",
+        "儲槽完工/調度可用/實際進料分開；研發中心最終啟用未取證據。",
+        "無可靠具名法人EPS預估，不自行推估營收、TTM或精確淨負債。"
+      ],
+      "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+      "reviewed_at": "2026-12-08",
+      "update_id": "research-20261208-1304-v1-developments",
+      "projects": [
+        {
+          "project_id": "1304-eva-highva",
+          "name": "高VA差異化EVA",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "市場推廣／持續開發",
+          "description": "VA33–40%、UE2803、高VA低MI、特殊電纜，降低通用光伏規格削價影響；電線纜已有突破但逐規格量產未全揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eva-coating",
+          "name": "EVA淋膜與塗覆",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發成功",
+          "description": "V18161低晶點長批量與V18251高速淋膜，含預塗膜用途；未拆各規格收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eva-hotmelt",
+          "name": "熱熔膠EVA",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發成功",
+          "description": "V08085、V19150、V19400等黏著包裝用途，非獨立新工廠。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eva-foam",
+          "name": "高性能鞋材發泡",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "研發／應用",
+          "description": "高彈鞋材與運動用品，11/20稱Q3發泡需求疲弱，不以旺季預期當實際增單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ldpe-switch",
+          "name": "EVA部分轉LDPE",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "11/20策略",
+          "description": "可切換產線調整產品組合，非總產能另增加同等LDPE。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-hdpe-specialty",
+          "name": "HDPE/LLDPE專用料",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有產品與改善",
+          "description": "高流動HD、抽絲、瓶蓋及衛材，Q3HD/LLD開工57.5%屬實際期間，不與13萬噸名目產能混用。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-call"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-optics",
+          "name": "CBC光學與耐熱材料",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "製程改善／前期測試",
+          "description": "ViviOn光學鏡頭、透明軟管及電子耐熱，新能源/光學主要客戶前期測試，非保證訂單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-carrier",
+          "name": "CBC半導體載具",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已認證穩定交貨",
+          "description": "年報明列客戶認證及穩定交貨，但未揭具名晶圓廠與收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-food",
+          "name": "CBC食品包裝膜",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已有應用／海外拓展",
+          "description": "年報稱應用站穩腳步並朝歐美拓展，區域新增收入未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-cbc-uv",
+          "name": "CBC紫外殺菌",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "部分應用已進入／部分合作開發",
+          "description": "年報稱大陸一線車廠及醫療用途已打入；除菌濾水壺仍與品牌合作開發，具名客戶未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ethylene-storage",
+          "name": "洲際乙烯儲槽",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "不同階段表述保留",
+          "description": "年報有將運作及槽體完工描述，8/27QA提4萬噸槽可供調度；完工/調度可用/實際進料不混同，未確認保證成本節省。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-qa"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-innovation-center",
+          "name": "創新研發中心",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "規劃興建",
+          "description": "年報預計13.85億元加10%範圍，整合中下游技術及人才，未取最終啟用證據。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-pvc-upgrade",
+          "name": "VCM/PVC製程升級",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "持續更新及研發",
+          "description": "重合設備、30L實驗槽、配方及PVC水分AI監控，高值粉種；無新總產能保證。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-hcl-electronics",
+          "name": "鹽酸去瓶頸及電子級化學品",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有業務／長期規劃",
+          "description": "鹽酸爐更新及電子級鹽酸長期方向；年報化學品用戶台積電不延伸成CBC/SiC具名客戶。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-pvc-tpo-tpu",
+          "name": "功能PVC/TPO/TPU皮膜",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發／既有規格升級",
+          "description": "低VOC、無溶劑、導電、降溫、透光、防污、耐燃、抗菌、座椅及輸送帶等群組，個別SKU進度未全揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-recycled",
+          "name": "再生與單一材質材料",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已有認證／持續開發",
+          "description": "TAIECO、ISO14021再生含量/管材、GRS與單一材質鞋材；認證非所有新品量產或新收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-abs-toyo",
+          "name": "ABS高光澤及Toyo SAN",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "已有製程改善／新品開發",
+          "description": "年報稱底色及品質穩定改善，另輕量複材及高光澤開發，單規格收益未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-gps-water",
+          "name": "GPS低單體與水材",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有製程／認證",
+          "description": "NOVA製程、食品包裝與水材NSF認證；不當獨家客戶訂單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-eps-rapid",
+          "name": "EPS快速成型與替代配方",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "開發／應用推廣",
+          "description": "快速料、特輕料、低DCP及粒度改善，沒有逐案新增收入。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ferrite-power",
+          "name": "高頻低損耗磁材及鐵芯",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "研發／既有事業拓展",
+          "description": "10MHz、高溫大電流、GaN/SiC伺服器電源、複合鐵芯及power choke；不以用途目標當AI終端客戶接單。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-ferrite-auto",
+          "name": "車用鐵芯",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "研發／design-in",
+          "description": "3D/4D感測、充電盒、CANbus、氣囊連接器及高居禮溫度材料；逐案認證及商用未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-sic",
+          "name": "高純度SiC粉與燒結體",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有產品／擴產及開發",
+          "description": "桃園與馬來西亞產線擴充方向、精密塊材粉與載盤；2025粉銷95噸年減24%，不以產業預測推公司出貨。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-bioremediation",
+          "name": "環境檢測與生物整治",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有服務／技術延伸",
+          "description": "土壤/地下水實場、菌種/基質及藥劑，單一新合約及收入未揭。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-solar",
+          "name": "太陽能及節能",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "既有併網／持續改善",
+          "description": "年報累積9.04MW併網，年電量1130.3萬度為公司口徑；不當新售電收入，與製程AI效率分開。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        },
+        {
+          "project_id": "1304-gulei",
+          "name": "福建古雷合資",
+          "type": "新產品／既有業務升級或研發，依描述",
+          "status": "營運但財務承壓",
+          "description": "9月投資帳面降零、停認超額損失不等於停業或無風險，詳獲利章。",
+          "uses_and_customers": "依項目所述應用；未揭具名客戶不自行指定",
+          "commercial_timing": "已有出貨/認證者依狀態，其餘未揭逐案量產或商轉日",
+          "revenue_contribution": "未拆獨立營收/獲利，不以投資或產能當收入",
+          "sources": [
+            "1304-annual",
+            "1304-q3"
+          ],
+          "limitations": [
+            "開發成功不等於每一規格已量產，未揭欄位保留"
+          ]
+        }
+      ],
+      "project_display_origin_section": "transition"
+    },
+    "lookup_completion": "completed_lookup_with_disclosed_gaps",
+    "lookup_completed_at": "2026-12-08T15:41:34.356540+08:00",
+    "lookup_origin_date": "2026-12-08",
+    "lookup_task_id": "daily-backfill-20261208-min1",
+    "lookup_completion_unit": "整家公司公開資料查找完成附缺漏",
+    "limitations": [
+      "古雷投資帳面為零及停認超額虧損，不當營運復甦。",
+      "台達中山侵占已認損未追回，華夏火災理賠未確定，華運刑民事分開。",
+      "CBC認證交貨、前測與開發狀態分列，不推算未揭營收。",
+      "11/20獨立QA未取得；8/27QA屬較早口徑，網頁已讀但本機留存因憑證鏈失敗，四份PDF雜湊保留。"
+    ],
+    "meeting_research": {
+      "event_date": "2026-11-20",
+      "kind": "法說會",
+      "status": "meeting_complete_with_disclosed_gaps",
+      "reviewed_at": "2026-12-08",
+      "original_qa_verified": false,
+      "batch_id": "research-20261208-1304-v1"
+    }
   }
 }
