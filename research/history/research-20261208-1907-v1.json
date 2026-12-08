@@ -1,0 +1,965 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261208-1907-v1",
+    "ready": true,
+    "created_at": "2026-12-08T15:32:58.722937+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:79a68c51048f763fb437fd0cd0d33650bcc11d71ced9c9d17a12dcba1739b7e7",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "fixed_project_count": 21,
+    "validation": {
+      "official_sources_read": true,
+      "table_images_verified": true,
+      "baseline_verified": true,
+      "qualified_review_preserved": true,
+      "oci_not_eps": true,
+      "subsidiary_profit_not_parent_same_amount": true,
+      "historical_backfill_not_new_event": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261208-1907-v1-business",
+      "task_id": "missed-quota-20261030-min1",
+      "project_id": "1907-company-research",
+      "origin_date": "2026-10-30",
+      "company_code": "1907",
+      "company_name": "永豐餘",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:4f1e1f1d7e8e7dcfdbfcfd4f6e3fabdda544a4264fbcb91991a24331fce59f65",
+      "old_content": null,
+      "new_content": {
+        "text": "永豐餘是以造紙衍生多元投資組合的投控公司。合併林漿紙（紙漿、文化/包裝/特殊紙與紙板）、工紙紙器（工業用紙、紙箱、彩盒與食品容器）、消費品（家庭用紙/清潔用品）及其他事業（乳膠、RFID、包裝設計等）。另有元太等權益法與永豐金FVOCI投資，不把所有被投資公司營收都加進合併營收。\n木片/紙漿及回收紙經製漿、抄紙、加工成紙器或家庭用品，供出版、電子資訊、食品、消費品與物流包裝等。家紙經經銷/量販通路到消費者；五月花、得意、春風及橘子工坊為既有品牌。碳管理提供能源/碳數據與循環資源服務，未以綠能題材當全部收入。年報與Q3均無單一客戶達10%揭露，不推具名大客戶。\nQ3法說前三季營收組合林漿紙22%、工紙紙器46%、消費品14%、其他18%，是營收分母，非獲利結構。相似同業（研究判斷）1904正隆的回收纖維、工紙/紙器與家紙可比原料和包裝需求循環；永豐餘含科技及金融投資，整體EPS不能直接當純造紙同業比較。",
+        "period": "2025年報；2026Q3財報、11/16法說/QA；12/8查找",
+        "sources": [
+          "1907-annual-company",
+          "1907-agm",
+          "1907-q3",
+          "1907-call",
+          "1907-qa",
+          "1907-news1116",
+          "1907-peer-1904"
+        ],
+        "limitations": [
+          "未揭各新項目專屬收入/客戶及最終商轉日期，依原件實際狀態保留，不自行估算。",
+          "官網年報有中文字型映射問題，研究以所列原圖為準；股東會附件及法說影片未全讀。",
+          "永豐金參增與華紙觀音處分的最終繳款/交割及後續財務認列尚未取得獨立確認；不列已完成。",
+          "無可靠具名法人EPS預估；未自行估值、年化或計算淨負債。"
+        ],
+        "reviewed_at": "2026-12-08",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1907-annual-company",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2025年報",
+          "url": "https://www.yfy.com/album/tw_inv_table07/6a013b406c3fa.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/annual-company.pdf",
+          "file_sha256": "2848f9486c6639a0613f4e8f478a2196d87139def8c6e9e6ce974de7ebe7bfd3",
+          "read_scope": "PDF4–7、51–58、66–67原圖；業務/產品/供應鏈/市場/設備/年度財務；非76頁全文"
+        },
+        {
+          "source_id": "1907-agm",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026/6/12股東會議事錄",
+          "url": "https://doc.twse.com.tw/pdf/2026_1907_20260612F05_20261208_152715.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/agm.pdf",
+          "file_sha256": "1351cabcb11454c04e99ab48da5f6d88144edb04a61f05d92f6f3afca6cba91c",
+          "read_scope": "PDF1–6原圖議事本文與營業報告；附件未全讀；本文記載無提問但不推影片無其他發言"
+        },
+        {
+          "source_id": "1907-q3",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026Q3合併核閱財報",
+          "url": "https://doc.twse.com.tw/pdf/202603_1907_AI1_20261208_152714.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/q3.pdf",
+          "file_sha256": "605cb0383f9e3f6372b65447cf9f7811ac40cae8b84faeeae22abf5d4ef0b721",
+          "read_scope": "PDF2–10、59、62–63文字；62分部表原圖；非84頁全文"
+        },
+        {
+          "source_id": "1907-call",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說簡報",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afa9cbd3eaf0.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/call.pdf",
+          "file_sha256": "44ed231e9520c3434875021f78fc7fe33614039ae6339ee792be8b83c5945d2a",
+          "read_scope": "16頁文字；4、5、14圖表原圖；影片未聽"
+        },
+        {
+          "source_id": "1907-qa",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說QA",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afabd0696413.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/qa.pdf",
+          "file_sha256": "561fb8b0eee310f2a3ec6744bc5a912c59cd44a0b3834f0ad027a49da8a1678c",
+          "read_scope": "4頁全文文字，兩題回答"
+        },
+        {
+          "source_id": "1907-news1116",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "前三季營運與台東沼氣計畫",
+          "url": "https://www.yfy.com/tw/en/news_936.html",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/news1116.html",
+          "file_sha256": "27d4ea6a56488d7e1a9509857b219c0c96bba34910b3aec9511506b2051a2fde",
+          "read_scope": "官方新聞本文"
+        },
+        {
+          "source_id": "1907-peer-1904",
+          "title": "正隆工業用紙業務及用途",
+          "publisher": "正隆",
+          "url": "https://www.clc.com.tw/industrial",
+          "published_at": null,
+          "publication_missing_reason": "網頁未標首次發布日期",
+          "accessed_at": "2026-12-08",
+          "read_scope": "工紙與纖維產品用途；舊頁產能非本次比較數據"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_1907.json",
+      "research_completed_at": "2026-12-08T15:32:58.722937+08:00",
+      "whole_company_count": 1,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261208-1907-v1-earnings",
+      "task_id": "missed-quota-20261030-min1",
+      "project_id": "1907-company-research",
+      "origin_date": "2026-10-30",
+      "company_code": "1907",
+      "company_name": "永豐餘",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:4f1e1f1d7e8e7dcfdbfcfd4f6e3fabdda544a4264fbcb91991a24331fce59f65",
+      "old_content": null,
+      "new_content": {
+        "text": "2026Q3單季營收19555644、營業損失412776、歸母1426059仟元、EPS0.86；前三季營收57415236、營業損失356501、歸母2205427仟元、EPS1.33。累計改善不代表單季歸母優於去年1508329/EPS0.91；總淨利2229760與歸母亦不同。\n前三季營業外3217807仟元，權益法投資1441635、股利1582182、匯兌淨益590536、金融商品評價損失294381及財務成本961228分開。元太等權益法與股利屬投控獲利來源，不能全說一次性，也不能當造紙營業毛利。FVOCI權益工具未實現評價20026244仟元列其他綜合損益，不列EPS；淨值增加不是同額現金收益。\n財報分部外部營業損益林漿紙負1441688、工紙紙器負33497、消費品650235、其他383082仟元，另沖銷調整85367後合併負356501。法說其他468百萬元含調整口徑，不能再與財報383082重複加算。\n前三季營業現金流4842207、購置設備2817260、期末現金10010425仟元；營業現流含收取股利2669564，不與損益股利1582182混為同一期間/投資對象分母。資產195913181、負債81080516仟元，短借/短票/長借與總負債區分。11/13會計師保留核閱，非重要子公司未核閱資產40665352占21%、負債8147597占10%，另部分權益法未核閱；不改稱無保留查核。數字運算與串接由網站負責。",
+        "period": "2025年報；2026Q3財報、11/16法說/QA；12/8查找",
+        "sources": [
+          "1907-annual-company",
+          "1907-agm",
+          "1907-q3",
+          "1907-call",
+          "1907-qa",
+          "1907-news1116",
+          "1907-peer-1904"
+        ],
+        "limitations": [
+          "未揭各新項目專屬收入/客戶及最終商轉日期，依原件實際狀態保留，不自行估算。",
+          "官網年報有中文字型映射問題，研究以所列原圖為準；股東會附件及法說影片未全讀。",
+          "永豐金參增與華紙觀音處分的最終繳款/交割及後續財務認列尚未取得獨立確認；不列已完成。",
+          "無可靠具名法人EPS預估；未自行估值、年化或計算淨負債。"
+        ],
+        "reviewed_at": "2026-12-08",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1907-annual-company",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2025年報",
+          "url": "https://www.yfy.com/album/tw_inv_table07/6a013b406c3fa.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/annual-company.pdf",
+          "file_sha256": "2848f9486c6639a0613f4e8f478a2196d87139def8c6e9e6ce974de7ebe7bfd3",
+          "read_scope": "PDF4–7、51–58、66–67原圖；業務/產品/供應鏈/市場/設備/年度財務；非76頁全文"
+        },
+        {
+          "source_id": "1907-agm",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026/6/12股東會議事錄",
+          "url": "https://doc.twse.com.tw/pdf/2026_1907_20260612F05_20261208_152715.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/agm.pdf",
+          "file_sha256": "1351cabcb11454c04e99ab48da5f6d88144edb04a61f05d92f6f3afca6cba91c",
+          "read_scope": "PDF1–6原圖議事本文與營業報告；附件未全讀；本文記載無提問但不推影片無其他發言"
+        },
+        {
+          "source_id": "1907-q3",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026Q3合併核閱財報",
+          "url": "https://doc.twse.com.tw/pdf/202603_1907_AI1_20261208_152714.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/q3.pdf",
+          "file_sha256": "605cb0383f9e3f6372b65447cf9f7811ac40cae8b84faeeae22abf5d4ef0b721",
+          "read_scope": "PDF2–10、59、62–63文字；62分部表原圖；非84頁全文"
+        },
+        {
+          "source_id": "1907-call",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說簡報",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afa9cbd3eaf0.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/call.pdf",
+          "file_sha256": "44ed231e9520c3434875021f78fc7fe33614039ae6339ee792be8b83c5945d2a",
+          "read_scope": "16頁文字；4、5、14圖表原圖；影片未聽"
+        },
+        {
+          "source_id": "1907-qa",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說QA",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afabd0696413.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/qa.pdf",
+          "file_sha256": "561fb8b0eee310f2a3ec6744bc5a912c59cd44a0b3834f0ad027a49da8a1678c",
+          "read_scope": "4頁全文文字，兩題回答"
+        },
+        {
+          "source_id": "1907-news1116",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "前三季營運與台東沼氣計畫",
+          "url": "https://www.yfy.com/tw/en/news_936.html",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/news1116.html",
+          "file_sha256": "27d4ea6a56488d7e1a9509857b219c0c96bba34910b3aec9511506b2051a2fde",
+          "read_scope": "官方新聞本文"
+        },
+        {
+          "source_id": "1907-peer-1904",
+          "title": "正隆工業用紙業務及用途",
+          "publisher": "正隆",
+          "url": "https://www.clc.com.tw/industrial",
+          "published_at": null,
+          "publication_missing_reason": "網頁未標首次發布日期",
+          "accessed_at": "2026-12-08",
+          "read_scope": "工紙與纖維產品用途；舊頁產能非本次比較數據"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_1907.json",
+      "research_completed_at": "2026-12-08T15:32:58.722937+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261208-1907-v1-transition",
+      "task_id": "missed-quota-20261030-min1",
+      "project_id": "1907-company-research",
+      "origin_date": "2026-10-30",
+      "company_code": "1907",
+      "company_name": "永豐餘",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:4f1e1f1d7e8e7dcfdbfcfd4f6e3fabdda544a4264fbcb91991a24331fce59f65",
+      "old_content": null,
+      "new_content": {
+        "text": "轉型以能源結構、循環材料與數位製程為主。花蓮生質能改建是45億元計畫，發電容量及減碳為完工後目標；龜山800kW已有2025啟用記載，台東沼氣則11/16仍為即將建置。新屋廚餘、SRF替煤、清水天然氣及花蓮黑液發電是不同場域，不重複當同一新案。\n材料包括紙替塑阻隔塗層、離子液體再生纖維、電透析化學品循環及水性乳膠；設備升級、AI品質控制、EMS與碳平台須依研究/導入/商用各自判讀。RFID與家紙維持事業群定位，未揭個案客戶/新線量產及貢獻明列缺漏，固定項目詳附。",
+        "period": "2025年報；2026Q3財報、11/16法說/QA；12/8查找",
+        "sources": [
+          "1907-annual-company",
+          "1907-agm",
+          "1907-q3",
+          "1907-call",
+          "1907-qa",
+          "1907-news1116",
+          "1907-peer-1904"
+        ],
+        "limitations": [
+          "未揭各新項目專屬收入/客戶及最終商轉日期，依原件實際狀態保留，不自行估算。",
+          "官網年報有中文字型映射問題，研究以所列原圖為準；股東會附件及法說影片未全讀。",
+          "永豐金參增與華紙觀音處分的最終繳款/交割及後續財務認列尚未取得獨立確認；不列已完成。",
+          "無可靠具名法人EPS預估；未自行估值、年化或計算淨負債。"
+        ],
+        "reviewed_at": "2026-12-08",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps",
+        "projects": [
+          {
+            "project_id": "1907-hualien-biomass",
+            "name": "花蓮生質能回收發電改建",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "2025啟動／建置計畫",
+            "description": "年報規劃約45億元；容量18000提升43500kW、木質素濃度65%升85%、年度減碳10.5萬噸為完工後預期，不稱已達。",
+            "commercial_timing": "未確認最終商轉日",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-electrokraft",
+            "name": "製漿電透析化學品循環",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "研發/技術評估",
+            "description": "電化學新製漿及膜技術，目標降低傳統苛化依賴並回收化學品，不宣稱已形成獨立外售收入。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-black-liquor-membrane",
+            "name": "黑液木質素濃縮",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "研發/改善",
+            "description": "UF/NF提高黑液濃度、降低蒸發負荷，支援生質發電。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-bipolar-membrane",
+            "name": "雙極膜電析BPMED",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "研發",
+            "description": "電化學再生化學品，替代部分苛化流程；個別量產/商業化數據未揭。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-regenerated-fiber",
+            "name": "再生纖維及離子液體紡絲",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "研發",
+            "description": "木漿溶解與奈米纖維/纖維素材料，持續製程評估，未以研發可行性當量產。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-barrier-coating",
+            "name": "綠色阻隔塗佈與紙替塑",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "開發及多項應用測試",
+            "description": "水性阻隔、可回收紙基包材，部分耐熱需求已開發；規格別客戶驗證/量產未全揭。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-agri-paper",
+            "name": "非塑農用紙",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "產品研發/應用方向",
+            "description": "紙纖維取代農用塑膠膜等用途；未揭專屬收入及新規格商用日。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-sbr-ai-latex",
+            "name": "SBR乳膠與AI聚合製程",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "已有製程改善／持續升級",
+            "description": "申豐水性乳膠、特用材料與AI反應控制；年報190至85奈米為特定膠體技術描述，不當全公司產能或保證所有批次。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-paper-quality-ai",
+            "name": "造紙品質AI與設備節能",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "持續導入",
+            "description": "自動虛擬量測、塗佈及氣浮壓榨控制、蒸汽/真空改善，屬內部效率。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-agm"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-industrial-srf",
+            "name": "新屋SRF與循環燃料",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "逐步提高替煤比例",
+            "description": "紙渣、木質等資源循環燃料；與家紙清水天然氣轉換及花蓮黑液發電不同路徑。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-agm"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-kuishan-rot",
+            "name": "龜山水資源回收中心ROT",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "已商轉實證",
+            "description": "議事錄營業報告稱2025龜山800kW沼氣發電系統正式啟用、電力併網；供污水處理/綠能服務，不以容量推收入。",
+            "commercial_timing": "2025啟用",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-agm",
+              "1907-news1116"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-xinwu-biogas",
+            "name": "新屋厭氧沼氣及廚餘共處理",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "已有處理與發電實證",
+            "description": "厭氧菌與紙廠廢水有機物能源化；公司稱新屋與龜山可額外承接廚餘，場域分母與技術宣稱不當保證售電量。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-news1116"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-taitung-biogas",
+            "name": "台東廠沼氣設施",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "11/16公司稱即將啟動建置",
+            "description": "規劃協助在地廚餘能源化，尚非商轉與已獲訂單。",
+            "commercial_timing": "未揭商轉日",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-news1116"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-distributed-ems",
+            "name": "EMS/微電網/儲能及虛擬電廠",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "已有服務及持續拓展",
+            "description": "整合供電、儲能、調度與輔助服務，年報列既有5MWh系統及客戶案經驗；不是所有新場域皆已交付。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-agm"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-carbon-management",
+            "name": "碳盤查與碳管理平台",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "已有內部應用／對外服務拓展",
+            "description": "整合感測與排放數據，協助企業碳管理；個別外部合約金額未揭，不將碳匯研究當已售碳權。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-agm"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-vietnam-packaging",
+            "name": "越南紙器擴充及高附加價值包裝",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "持續擴充及既有改善",
+            "description": "年報列南越擴充及紙器後段工廠、低克重/綠色包裝；未列個案新廠正式量產日期及新收入，不挪用正隆BM23項目。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-call"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-household-machine",
+            "name": "家庭用紙新紙機與設備改善",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "2025完成部分更新／持續優化",
+            "description": "年報及股東會稱台灣新紙機完成、投資2.2億元推節能升級及功能新品；新紙機與升級金額範圍不直接畫等號。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-agm",
+              "1907-call"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-consumer-brand",
+            "name": "五月花得意春風橘子工坊等產品",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "既有品牌／新品延伸",
+            "description": "衛生紙/擦手紙/廚紙與清潔產品；全紙包材、可回收紙及無香等產品開發，未拆各SKU新增收益。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-rfid-iot",
+            "name": "RFID及智慧物流海外布局",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "既有事業／市場拓展",
+            "description": "永道及相關電子標籤設計製造，供識別、物流等應用；法說稱關稅影響減輕，越南/台美日布局方向不當個案新產能全部完成。",
+            "commercial_timing": "未揭獨立商用時程",
+            "revenue_contribution": "未單獨揭露新增收入/獲利",
+            "sources": [
+              "1907-annual-company",
+              "1907-call",
+              "1907-news1116"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-sino-bank-rights",
+            "name": "參與永豐金增資",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "已揭參與安排／預估效益",
+            "description": "11/16QA稱自有資金或借款對現金/負債比影響有限，預期提升投資效益；未以回答當全額已繳款或已實現EPS增益。",
+            "commercial_timing": "各投資個體最終繳款待獨立確認",
+            "revenue_contribution": "公司定性預期，未自估EPS/ROE",
+            "sources": [
+              "1907-qa"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          },
+          {
+            "project_id": "1907-guanyin-asset-sale",
+            "name": "華紙觀音資產售予元太",
+            "type": "既有業務升級／新產品或新服務，依敘述分列",
+            "uses_and_customers": "相關企業與產業客戶；未揭具名終端客戶",
+            "status": "11月董事會通過／財報期後事項",
+            "description": "Q3附註列關係人總價27.8億元、子公司預計處分利益13.3億元，非9月已入帳、非1907歸母同額，交割及認列待後續確認。",
+            "commercial_timing": "11/6買方、11/13賣方董事會通過",
+            "revenue_contribution": "子公司預估處分利益；不直接納入1907歸母實績",
+            "sources": [
+              "1907-q3"
+            ],
+            "limitations": [
+              "計畫、預估與實績分開；未揭資訊不當零值"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "1907-annual-company",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2025年報",
+          "url": "https://www.yfy.com/album/tw_inv_table07/6a013b406c3fa.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/annual-company.pdf",
+          "file_sha256": "2848f9486c6639a0613f4e8f478a2196d87139def8c6e9e6ce974de7ebe7bfd3",
+          "read_scope": "PDF4–7、51–58、66–67原圖；業務/產品/供應鏈/市場/設備/年度財務；非76頁全文"
+        },
+        {
+          "source_id": "1907-agm",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026/6/12股東會議事錄",
+          "url": "https://doc.twse.com.tw/pdf/2026_1907_20260612F05_20261208_152715.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/agm.pdf",
+          "file_sha256": "1351cabcb11454c04e99ab48da5f6d88144edb04a61f05d92f6f3afca6cba91c",
+          "read_scope": "PDF1–6原圖議事本文與營業報告；附件未全讀；本文記載無提問但不推影片無其他發言"
+        },
+        {
+          "source_id": "1907-q3",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026Q3合併核閱財報",
+          "url": "https://doc.twse.com.tw/pdf/202603_1907_AI1_20261208_152714.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/q3.pdf",
+          "file_sha256": "605cb0383f9e3f6372b65447cf9f7811ac40cae8b84faeeae22abf5d4ef0b721",
+          "read_scope": "PDF2–10、59、62–63文字；62分部表原圖；非84頁全文"
+        },
+        {
+          "source_id": "1907-call",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說簡報",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afa9cbd3eaf0.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/call.pdf",
+          "file_sha256": "44ed231e9520c3434875021f78fc7fe33614039ae6339ee792be8b83c5945d2a",
+          "read_scope": "16頁文字；4、5、14圖表原圖；影片未聽"
+        },
+        {
+          "source_id": "1907-qa",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說QA",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afabd0696413.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/qa.pdf",
+          "file_sha256": "561fb8b0eee310f2a3ec6744bc5a912c59cd44a0b3834f0ad027a49da8a1678c",
+          "read_scope": "4頁全文文字，兩題回答"
+        },
+        {
+          "source_id": "1907-news1116",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "前三季營運與台東沼氣計畫",
+          "url": "https://www.yfy.com/tw/en/news_936.html",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/news1116.html",
+          "file_sha256": "27d4ea6a56488d7e1a9509857b219c0c96bba34910b3aec9511506b2051a2fde",
+          "read_scope": "官方新聞本文"
+        },
+        {
+          "source_id": "1907-peer-1904",
+          "title": "正隆工業用紙業務及用途",
+          "publisher": "正隆",
+          "url": "https://www.clc.com.tw/industrial",
+          "published_at": null,
+          "publication_missing_reason": "網頁未標首次發布日期",
+          "accessed_at": "2026-12-08",
+          "read_scope": "工紙與纖維產品用途；舊頁產能非本次比較數據"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_1907.json",
+      "research_completed_at": "2026-12-08T15:32:58.722937+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261208-1907-v1-developments",
+      "task_id": "missed-quota-20261030-min1",
+      "project_id": "1907-company-research",
+      "origin_date": "2026-10-30",
+      "company_code": "1907",
+      "company_name": "永豐餘",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:4f1e1f1d7e8e7dcfdbfcfd4f6e3fabdda544a4264fbcb91991a24331fce59f65",
+      "old_content": null,
+      "new_content": {
+        "text": "最新11/16公司QA仍稱中國區域需求及庫存未見供需明顯反轉，不能用台越改善推中國同步復甦。公司預期永豐金參增有助投資效益與未來股利，屬公司展望，未提供可直接採用的EPS/ROE增量。\nQ3附註的華紙觀音資產處分為11月董事會通過之期後計畫，預估子公司利益不是9月實績或1907歸母同額。追蹤正式交割、合併會計與稅負，未取最終證據前不寫確定入帳。\n6/12股東會所核本文記載無提問、臨時動議無；最新法說已核兩題官方QA。研究為承接10/30歷史補齊，非12/8新事件，不把舊會議、獎項或例行公告加進近期重大事件卡。",
+        "period": "2025年報；2026Q3財報、11/16法說/QA；12/8查找",
+        "sources": [
+          "1907-annual-company",
+          "1907-agm",
+          "1907-q3",
+          "1907-call",
+          "1907-qa",
+          "1907-news1116",
+          "1907-peer-1904"
+        ],
+        "limitations": [
+          "未揭各新項目專屬收入/客戶及最終商轉日期，依原件實際狀態保留，不自行估算。",
+          "官網年報有中文字型映射問題，研究以所列原圖為準；股東會附件及法說影片未全讀。",
+          "永豐金參增與華紙觀音處分的最終繳款/交割及後續財務認列尚未取得獨立確認；不列已完成。",
+          "無可靠具名法人EPS預估；未自行估值、年化或計算淨負債。"
+        ],
+        "reviewed_at": "2026-12-08",
+        "scope": "whole_company_public_information_lookup_with_disclosed_gaps"
+      },
+      "sources": [
+        {
+          "source_id": "1907-annual-company",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2025年報",
+          "url": "https://www.yfy.com/album/tw_inv_table07/6a013b406c3fa.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/annual-company.pdf",
+          "file_sha256": "2848f9486c6639a0613f4e8f478a2196d87139def8c6e9e6ce974de7ebe7bfd3",
+          "read_scope": "PDF4–7、51–58、66–67原圖；業務/產品/供應鏈/市場/設備/年度財務；非76頁全文"
+        },
+        {
+          "source_id": "1907-agm",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026/6/12股東會議事錄",
+          "url": "https://doc.twse.com.tw/pdf/2026_1907_20260612F05_20261208_152715.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/agm.pdf",
+          "file_sha256": "1351cabcb11454c04e99ab48da5f6d88144edb04a61f05d92f6f3afca6cba91c",
+          "read_scope": "PDF1–6原圖議事本文與營業報告；附件未全讀；本文記載無提問但不推影片無其他發言"
+        },
+        {
+          "source_id": "1907-q3",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026Q3合併核閱財報",
+          "url": "https://doc.twse.com.tw/pdf/202603_1907_AI1_20261208_152714.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；會議日期/核閱日不混作發布日",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/q3.pdf",
+          "file_sha256": "605cb0383f9e3f6372b65447cf9f7811ac40cae8b84faeeae22abf5d4ef0b721",
+          "read_scope": "PDF2–10、59、62–63文字；62分部表原圖；非84頁全文"
+        },
+        {
+          "source_id": "1907-call",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說簡報",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afa9cbd3eaf0.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/call.pdf",
+          "file_sha256": "44ed231e9520c3434875021f78fc7fe33614039ae6339ee792be8b83c5945d2a",
+          "read_scope": "16頁文字；4、5、14圖表原圖；影片未聽"
+        },
+        {
+          "source_id": "1907-qa",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "2026前三季法說QA",
+          "url": "https://www.yfy.com/album/tw_inv_table06/6afabd0696413.pdf",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/qa.pdf",
+          "file_sha256": "561fb8b0eee310f2a3ec6744bc5a912c59cd44a0b3834f0ad027a49da8a1678c",
+          "read_scope": "4頁全文文字，兩題回答"
+        },
+        {
+          "source_id": "1907-news1116",
+          "publisher": "永豐餘／公開資訊觀測站",
+          "title": "前三季營運與台東沼氣計畫",
+          "url": "https://www.yfy.com/tw/en/news_936.html",
+          "published_at": "2026-11-16",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/news1116.html",
+          "file_sha256": "27d4ea6a56488d7e1a9509857b219c0c96bba34910b3aec9511506b2051a2fde",
+          "read_scope": "官方新聞本文"
+        },
+        {
+          "source_id": "1907-peer-1904",
+          "title": "正隆工業用紙業務及用途",
+          "publisher": "正隆",
+          "url": "https://www.clc.com.tw/industrial",
+          "published_at": null,
+          "publication_missing_reason": "網頁未標首次發布日期",
+          "accessed_at": "2026-12-08",
+          "read_scope": "工紙與纖維產品用途；舊頁產能非本次比較數據"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_1907.json",
+      "research_completed_at": "2026-12-08T15:32:58.722937+08:00",
+      "whole_company_count": 0,
+      "whole_lookup_status": "completed_lookup_with_disclosed_gaps",
+      "not_recent_event": true
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:4f1e1f1d7e8e7dcfdbfcfd4f6e3fabdda544a4264fbcb91991a24331fce59f65",
+  "source_adoption_record_sha256": "sha256:7926bb73130ed743fba4198b0e7b4aa8c6c1955ff5d6abd5c404aaa6053817b9",
+  "adopted_record_sha256": "sha256:f8640262383598d881dfd87815b98e221a5244666c59e98bfcc182377dc93805",
+  "source_evidence_verification": {
+    "1907-annual-company": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/annual-company.pdf",
+      "sha256": "sha256:2848f9486c6639a0613f4e8f478a2196d87139def8c6e9e6ce974de7ebe7bfd3",
+      "expected_hash_matched": true
+    },
+    "1907-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/agm.pdf",
+      "sha256": "sha256:1351cabcb11454c04e99ab48da5f6d88144edb04a61f05d92f6f3afca6cba91c",
+      "expected_hash_matched": true
+    },
+    "1907-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/q3.pdf",
+      "sha256": "sha256:605cb0383f9e3f6372b65447cf9f7811ac40cae8b84faeeae22abf5d4ef0b721",
+      "expected_hash_matched": true
+    },
+    "1907-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/call.pdf",
+      "sha256": "sha256:44ed231e9520c3434875021f78fc7fe33614039ae6339ee792be8b83c5945d2a",
+      "expected_hash_matched": true
+    },
+    "1907-qa": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/qa.pdf",
+      "sha256": "sha256:561fb8b0eee310f2a3ec6744bc5a912c59cd44a0b3834f0ad027a49da8a1678c",
+      "expected_hash_matched": true
+    },
+    "1907-news1116": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-08-1907/news1116.html",
+      "sha256": "sha256:27d4ea6a56488d7e1a9509857b219c0c96bba34910b3aec9511506b2051a2fde",
+      "expected_hash_matched": true
+    },
+    "1907-peer-1904": {
+      "verification": "official_source_metadata_no_local_hash"
+    }
+  },
+  "publication_display_mapping": {
+    "original_sections_and_delivery_kept": true,
+    "project_source_section": "transition",
+    "project_display_section": "developments",
+    "original_developments_narrative_included_in_display": true,
+    "project_ids": [
+      "1907-hualien-biomass",
+      "1907-electrokraft",
+      "1907-black-liquor-membrane",
+      "1907-bipolar-membrane",
+      "1907-regenerated-fiber",
+      "1907-barrier-coating",
+      "1907-agri-paper",
+      "1907-sbr-ai-latex",
+      "1907-paper-quality-ai",
+      "1907-industrial-srf",
+      "1907-kuishan-rot",
+      "1907-xinwu-biogas",
+      "1907-taitung-biogas",
+      "1907-distributed-ems",
+      "1907-carbon-management",
+      "1907-vietnam-packaging",
+      "1907-household-machine",
+      "1907-consumer-brand",
+      "1907-rfid-iot",
+      "1907-sino-bank-rights",
+      "1907-guanyin-asset-sale"
+    ],
+    "project_count": 21,
+    "research_content_changed": false
+  },
+  "adoption_rules": {
+    "whole_company_count": 1,
+    "today_new_count": 0,
+    "carryover_count": 1,
+    "origin_date": "2026-10-30",
+    "historical_not_new_event": true,
+    "no_recent_meeting_or_event_card_added": true,
+    "cutoff_not_advanced": true
+  }
+}
