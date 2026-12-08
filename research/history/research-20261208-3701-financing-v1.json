@@ -1,0 +1,632 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261208-3701-financing-v1",
+    "ready": true,
+    "created_at": "2026-12-08T15:43:43.154786+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:512cd7a975bbd3fececca3b6077955bd54c2b4eddeb52b3845f141683ca8bbf2",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "validation": {
+      "official_bodies_read": true,
+      "baseline_verified": true,
+      "existing_cape_project_preserved": true,
+      "later_correction_used": true,
+      "same_investment_not_doubled": true,
+      "payment_not_assumed": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261208-3701-financing-v1-developments",
+      "task_id": "monitor-review-3701.TW|2026-12-04|135659|2",
+      "project_id": "3701-pro3c-cape-malaysia",
+      "origin_date": "2026-12-08",
+      "company_code": "3701",
+      "company_name": "大眾控",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:bb3fe2b9287b8d77943b7638f2c05185ec603041c295dc71e29585da89636084",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:b05da9104b1bff85db290ccaec06329f7aa4e22fb9c8107ad74a945ac37d90a9",
+      "expected_overview_version": "sha256:c90194edb230709fb3a5d1995fcb60fdbb4dcab6b7ffac0e467fa82d82c5daf5",
+      "old_content": {
+        "text": "大眾控子公司PRO3C計畫與Cape合作，擴充馬來西亞的營運與製造配套，並安排附條件的5,000萬令吉投資。接下來要確認董事會批准、正式協議及認購付款進度。\n大眾控於2026/10/18代子公司PRO3C (Malaysia) Sdn. Bhd.公告，10/16與非關係人Cape EMS Berhad簽署策略合作MOA及RCPS協議。兩份公告構成同一馬來西亞柔佛州營運與產能擴充合作，分別為營運合作意向與附條件投資安排，不是兩筆已完成併購。\n【營運合作】Cape擬以Senai廠區提供物料配套、倉儲、製造及整合支援；另就PRO3C租賃廠房與取得購買選擇權達成意向。各項範圍、費用、商業條件仍須另訂確定協議，MOA所附條款表不具法律拘束力。MOA期限自2026/10/16至全部確定協議簽署日或2027/12/31，以較早者為準，可書面延長；雙方承諾盡力於2026年12月前簽確定協議。此為協商目標，不等於確定投產日或保證簽約。\n【資本投入】RCPS為可贖回可轉換特別股，約定投資額馬來西亞幣RM50 million（5,000萬令吉）。公告沒有說已付款或已取得普通股，不換算未核對匯率的新台幣金額。實際認購須先決條件全部成就或獲豁免後，由PRO3C提出通知、指定實際認購人並繳款；大眾控董事會核准是先決條件之一，條件須於2027/3/31前成就，否則任一方得終止。持有人及關係企業轉換後合計Cape普通股不得超過其已發行股份10%，亦受馬來西亞公眾持股規定限制。公告未提供完整轉換價格、股息率、贖回收益與完整違約條款，不推算投資報酬。\n【收入與風險】公司對兩項安排均稱現階段對財務業務無重大影響。合作方不等於已確認終端客戶；公告未揭露新增產能數量、客戶訂單、ASP、開工／商用年月、租金、購廠價及營收／獲利貢獻。RM50 million是附條件投資額，不是營收、已付資本支出或已認列損失。後續查核點為董事會批准、確定協議、條件成就、認購繳款及實際產能／訂單；任一環節未成就可能延後或終止，不能直接預期獲利挹注。\n",
+        "period": "10/16簽署、10/18公告",
+        "sources": [
+          "3701-210723",
+          "3701-210746"
+        ],
+        "projects": [
+          {
+            "project_id": "3701-pro3c-cape-malaysia",
+            "name": "PRO3C與Cape馬來西亞營運合作及RCPS投資",
+            "type": "既有業務海外產能擴充／附條件策略投資",
+            "uses_and_customers": "柔佛Senai營運、倉儲與製造配套；Cape是合作方，終端客戶未揭露",
+            "status": "10/16已簽MOA及附條件RCPS協議；確定協議與認購尚待條件",
+            "commercial_timing": "未揭露投產日；2026年12月前為盡力簽約目標，非商用日",
+            "revenue_contribution": "未揭露；RM50 million為附條件投資額",
+            "sources": [
+              "3701-210723",
+              "3701-210746"
+            ]
+          }
+        ],
+        "reviewed_at": "2026-10-21"
+      },
+      "new_content": {
+        "text": "大眾控子公司PRO3C計畫與Cape合作，擴充馬來西亞的營運與製造配套，並安排附條件的5,000萬令吉投資。接下來要確認董事會批准、正式協議及認購付款進度。\n大眾控於2026/10/18代子公司PRO3C (Malaysia) Sdn. Bhd.公告，10/16與非關係人Cape EMS Berhad簽署策略合作MOA及RCPS協議。兩份公告構成同一馬來西亞柔佛州營運與產能擴充合作，分別為營運合作意向與附條件投資安排，不是兩筆已完成併購。\n【營運合作】Cape擬以Senai廠區提供物料配套、倉儲、製造及整合支援；另就PRO3C租賃廠房與取得購買選擇權達成意向。各項範圍、費用、商業條件仍須另訂確定協議，MOA所附條款表不具法律拘束力。MOA期限自2026/10/16至全部確定協議簽署日或2027/12/31，以較早者為準，可書面延長；雙方承諾盡力於2026年12月前簽確定協議。此為協商目標，不等於確定投產日或保證簽約。\n【資本投入】RCPS為可贖回可轉換特別股，約定投資額馬來西亞幣RM50 million（5,000萬令吉）。公告沒有說已付款或已取得普通股，不換算未核對匯率的新台幣金額。實際認購須先決條件全部成就或獲豁免後，由PRO3C提出通知、指定實際認購人並繳款；大眾控董事會核准是先決條件之一，條件須於2027/3/31前成就，否則任一方得終止。持有人及關係企業轉換後合計Cape普通股不得超過其已發行股份10%，亦受馬來西亞公眾持股規定限制。公告未提供完整轉換價格、股息率、贖回收益與完整違約條款，不推算投資報酬。\n【收入與風險】公司對兩項安排均稱現階段對財務業務無重大影響。合作方不等於已確認終端客戶；公告未揭露新增產能數量、客戶訂單、ASP、開工／商用年月、租金、購廠價及營收／獲利貢獻。RM50 million是附條件投資額，不是營收、已付資本支出或已認列損失。後續查核點為董事會批准、確定協議、條件成就、認購繳款及實際產能／訂單；任一環節未成就可能延後或終止，不能直接預期獲利挹注。\n\n【12/4–12/7資金配套】股臨會通過最高3000萬股私募額度，第一批13874900股49.73元，對象為主要股東和盟投資及董事長配偶任董事長的民君投資，用途為子公司資金需求。12/7更正繳款截止及增資基準日由12/7改12/8；尚未取得收足公告，不當完成或營收。\n12/4另批准對PRO3C(Malaysia)現金增資6.9億元或等值美元，支應高速光模組PCBA海外製造據點擴產、營運資金及財務結構。兩則增資公告同一筆，不加成13.8億元。股數及持股依最終匯款匯率計算，含本次直接41.01%、間接47.11%、合計88.12%不是交割證據。\n原Cape合作與本次均涉及馬來西亞，但無證據全數6.9億元用於Cape RCPS，不能認定MOA確定協議、先決條件或付款已完成。追蹤私募收足、實際匯款、個案協議及實際新增產能/收入，未揭不自估。",
+        "period": "10/16簽署、10/18公告；12/4決議及12/7更正；查至12/8固定cutoff",
+        "sources": [
+          "3701-210723",
+          "3701-210746",
+          "3701.TW|2026-12-04|135620|1",
+          "3701.TW|2026-12-04|135659|2",
+          "3701.TW|2026-12-04|162343|23",
+          "3701.TW|2026-12-04|162458|24",
+          "3701.TW|2026-12-07|164856|1"
+        ],
+        "projects": [
+          {
+            "project_id": "3701-pro3c-cape-malaysia",
+            "name": "PRO3C與Cape馬來西亞營運合作及RCPS投資",
+            "type": "既有業務海外產能擴充／附條件策略投資",
+            "uses_and_customers": "柔佛Senai營運、倉儲與製造配套；Cape是合作方，終端客戶未揭露",
+            "status": "10/16已簽MOA及附條件RCPS協議；確定協議與認購尚待條件",
+            "commercial_timing": "未揭露投產日；2026年12月前為盡力簽約目標，非商用日",
+            "revenue_contribution": "未揭露；RM50 million為附條件投資額",
+            "sources": [
+              "3701-210723",
+              "3701-210746"
+            ]
+          },
+          {
+            "project_id": "3701-private-placement-202612",
+            "name": "2026第一次私募普通股",
+            "type": "融資及既有業務擴產配套",
+            "status": "第一批定價；12/7更正12/8繳款截止及基準日，未核收足",
+            "uses_and_customers": "轉投資子公司資金需求；非客戶營收",
+            "commercial_timing": "未揭新增產能正式商轉；增資基準日不是商轉日",
+            "revenue_contribution": "投資/募資非收入，未估專案營收及未自行計實募額",
+            "sources": [
+              "3701.TW|2026-12-04|135620|1",
+              "3701.TW|2026-12-04|135659|2",
+              "3701.TW|2026-12-04|162343|23",
+              "3701.TW|2026-12-04|162458|24",
+              "3701.TW|2026-12-07|164856|1"
+            ]
+          },
+          {
+            "project_id": "3701-pro3c-equity-funding",
+            "name": "PRO3C馬來西亞增資擴產資金",
+            "type": "融資及既有業務擴產配套",
+            "status": "董事會批准6.9億元或等值美元，未核實際匯款",
+            "uses_and_customers": "高速光模組PCBA製造；終端客戶未揭",
+            "commercial_timing": "未揭新增產能正式商轉；增資基準日不是商轉日",
+            "revenue_contribution": "投資/募資非收入，未估專案營收及未自行計實募額",
+            "sources": [
+              "3701.TW|2026-12-04|135620|1",
+              "3701.TW|2026-12-04|135659|2",
+              "3701.TW|2026-12-04|162343|23",
+              "3701.TW|2026-12-04|162458|24",
+              "3701.TW|2026-12-07|164856|1"
+            ]
+          }
+        ],
+        "reviewed_at": "2026-10-21",
+        "scope": "event_only",
+        "whole_company_reviewed_at_update": false,
+        "limitations": [
+          "未核收足/匯款；未將PRO3C增資當Cape條件全成就；其他同公司未讀公告待續。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "3701.TW|2026-12-04|135620|1",
+          "publisher": "大眾控／公開資訊觀測站",
+          "title": "本公司115年第二次股東臨時會重要決議事項",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "135620",
+            "spoke_date": "20261204",
+            "co_id": "3701",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-04T13:56:20+08:00",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+          "json_pointer": "/official_company_announcements_in_current_and_prior_window/0/event",
+          "file_sha256": "f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+          "read_scope": "完整公告，股臨會/私募定價及更正、PRO3C同筆增資兩則"
+        },
+        {
+          "source_id": "3701.TW|2026-12-04|135659|2",
+          "publisher": "大眾控／公開資訊觀測站",
+          "title": "公告本公司董事會決議115年 第一次私募普通股發行價格之相關事宜。",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "2",
+            "spoke_time": "135659",
+            "spoke_date": "20261204",
+            "co_id": "3701",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-04T13:56:59+08:00",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+          "json_pointer": "/official_company_announcements_in_current_and_prior_window/1/event",
+          "file_sha256": "f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+          "read_scope": "完整公告，股臨會/私募定價及更正、PRO3C同筆增資兩則"
+        },
+        {
+          "source_id": "3701.TW|2026-12-04|162343|23",
+          "publisher": "大眾控／公開資訊觀測站",
+          "title": "本公司公告董事會決議進行投資計畫達股本 百分之二十以上",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "23",
+            "spoke_time": "162343",
+            "spoke_date": "20261204",
+            "co_id": "3701",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-04T16:23:43+08:00",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+          "json_pointer": "/official_company_announcements_in_current_and_prior_window/3/event",
+          "file_sha256": "f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+          "read_scope": "完整公告，股臨會/私募定價及更正、PRO3C同筆增資兩則"
+        },
+        {
+          "source_id": "3701.TW|2026-12-04|162458|24",
+          "publisher": "大眾控／公開資訊觀測站",
+          "title": "公告本公司董事會決議增資子公司",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "24",
+            "spoke_time": "162458",
+            "spoke_date": "20261204",
+            "co_id": "3701",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-04T16:24:58+08:00",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+          "json_pointer": "/official_company_announcements_in_current_and_prior_window/4/event",
+          "file_sha256": "f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+          "read_scope": "完整公告，股臨會/私募定價及更正、PRO3C同筆增資兩則"
+        },
+        {
+          "source_id": "3701.TW|2026-12-07|164856|1",
+          "publisher": "大眾控／公開資訊觀測站",
+          "title": "更正公告本公司董事會決議115年第一次私募普通股 發行價格之相關事宜。(更正繳款期間與增資基準日)",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "164856",
+            "spoke_date": "20261207",
+            "co_id": "3701",
+            "TYPEK": "sii"
+          },
+          "published_at": "2026-12-07T16:48:56+08:00",
+          "accessed_at": "2026-12-08",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+          "json_pointer": "/official_company_announcements_in_current_and_prior_window/27/event",
+          "file_sha256": "f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+          "read_scope": "完整公告，股臨會/私募定價及更正、PRO3C同筆增資兩則"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+      "research_completed_at": "2026-12-08T15:43:43.154786+08:00",
+      "event_keys": [
+        "3701.TW|2026-12-04|135620|1",
+        "3701.TW|2026-12-04|135659|2",
+        "3701.TW|2026-12-04|162343|23",
+        "3701.TW|2026-12-04|162458|24",
+        "3701.TW|2026-12-07|164856|1"
+      ],
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "既有馬來西亞擴產論點新增實質增資批准及私募定價/日期更正，條件與完成狀態更新"
+    }
+  ],
+  "before_official_record": {
+    "name": "大眾控",
+    "reviewed_at": null,
+    "research_completion": "partial",
+    "sources": {
+      "3701-210723": {
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+        "title": "代子公司 PRO3C (Malaysia) Sdn. Bhd.\r\n公告與Cape EMS Berhad 簽署策略合作備忘錄（MOA）",
+        "publisher": "證交所開放資料／大眾控",
+        "published_at": "2026-10-18",
+        "accessed_at": "2026-10-21",
+        "period": "2026-10-16簽署，10/18公告",
+        "source_evidence_file": "研究進度/來源留存/TWSE重大公告_20261019.json",
+        "statement": "1.事實發生日:115/10/16\n2.契約或承諾相對人:Cape EMS Berhad\n3.與公司關係:非關係人\n4.契約或承諾起迄日期（或解除日期）:自115/10/16起，至雙方簽署全部\n確定協議之日或 116/12/31（以較早者為準）止；得經雙方書面協議延長\n5.主要內容（解除者不適用）:本公司子公司 PRO3C (Malaysia) Sdn. Bhd.\n（下稱 PRO3C）與 Cape EMS Berhad（下稱 Cape）簽署策略合作備忘錄，\n由 Cape 擔任 PRO3C 於馬來西亞柔佛州之在地策略夥伴，於 Cape 位於\nSenai 之廠區提供物料配套、倉儲、製造支援及整合支援服務；雙方並就\nPRO3C 租賃 Cape Senai 廠房及取得購買選擇權之意向達成共識。各項合作\n之範圍、費用及商業條件將另以確定協議約定；備忘錄所附條款表不具法\n律拘束力。\n6.限制條款（解除者不適用）:依備忘錄約定\n7.承諾事項（解除者不適用）:雙方承諾依條款表誠信協商，並盡力於115年\n12月前簽署確定協議\n8.其他重要約定事項（解除者不適用）:依備忘錄約定\n9.對公司財務、業務之影響:本備忘錄為合作意向之確認，目前對本公司財務、\n業務無重大影響\n10.具體目的:藉由在地策略夥伴之廠房與支援服務，支援 PRO3C 於柔佛州之\n營運及產能擴充，提升供應鏈韌性與營運效率\n11.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時\n   符合證券交易法施行細則第7條第8款所定對股東權益或證券價格有重大影響之事項):\n無",
+        "supports": [
+          "developments"
+        ]
+      },
+      "3701-210746": {
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+        "title": "代子公司 PRO3C (Malaysia) Sdn. Bhd.公告與\r\nCape EMS Berhad 簽署RCPS協議",
+        "publisher": "證交所開放資料／大眾控",
+        "published_at": "2026-10-18",
+        "accessed_at": "2026-10-21",
+        "period": "2026-10-16簽署，10/18公告",
+        "source_evidence_file": "研究進度/來源留存/TWSE重大公告_20261019.json",
+        "statement": "1.事實發生日:115/10/16\n2.契約或承諾相對人:Cape EMS Berhad\n3.與公司關係:非關係人\n4.契約或承諾起迄日期（或解除日期）:自115/10/16 起。先決條件須於\n116/3/31前成就，否則任一方得終止\n5.主要內容（解除者不適用）:就認購可贖回可轉換特別股（Redeemable\n Convertible Preference Shares, RCPS）之合作架構及相關條件進行約定，\n投資金額馬來西亞幣 RM50 million。\n6.限制條款（解除者不適用）:持有人及其關係企業轉換後合計持有 Cape\n普通股不得超過 Cape 已發行股份總數之 10%，並不得違反馬來西亞公眾\n持股比例規定；RCPS 於本集團內移轉無須Cape同意，移轉予第三人須經\nCape同意\n7.承諾事項（解除者不適用）:於先決條件全部成就或獲豁免後將依約由\nPRO3C提出認購通知、指定實際認購人並辦理認購價款之繳付\n8.其他重要約定事項（解除者不適用）:本公司董事會核准為先決條件之一\n9.對公司財務、業務之影響:本協議之實際認購仍須待相關先決條件成就或\n獲豁免後始能辦理，目前對本公司財務及業務尚無重大影響\n10.具體目的:策略性投資在地合作夥伴，配合PRO3C於馬來西亞柔佛州之營運\n及產能擴充\n11.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時\n   符合證券交易法施行細則第7條第8款所定對股東權益或證券價格有重大影響之事項):\n本案實際投資主體及相關交易條件確認後，將依「公開發行公司取得或處分\n資產處理準則」辦理",
+        "supports": [
+          "developments"
+        ]
+      }
+    },
+    "limitations": [
+      "未取得完整契約，依兩份完整官方公告，未揭露條件不推算",
+      "非全公司研究完成",
+      "未確認後續條件成就或付款"
+    ],
+    "developments": {
+      "text": "大眾控子公司PRO3C計畫與Cape合作，擴充馬來西亞的營運與製造配套，並安排附條件的5,000萬令吉投資。接下來要確認董事會批准、正式協議及認購付款進度。\n大眾控於2026/10/18代子公司PRO3C (Malaysia) Sdn. Bhd.公告，10/16與非關係人Cape EMS Berhad簽署策略合作MOA及RCPS協議。兩份公告構成同一馬來西亞柔佛州營運與產能擴充合作，分別為營運合作意向與附條件投資安排，不是兩筆已完成併購。\n【營運合作】Cape擬以Senai廠區提供物料配套、倉儲、製造及整合支援；另就PRO3C租賃廠房與取得購買選擇權達成意向。各項範圍、費用、商業條件仍須另訂確定協議，MOA所附條款表不具法律拘束力。MOA期限自2026/10/16至全部確定協議簽署日或2027/12/31，以較早者為準，可書面延長；雙方承諾盡力於2026年12月前簽確定協議。此為協商目標，不等於確定投產日或保證簽約。\n【資本投入】RCPS為可贖回可轉換特別股，約定投資額馬來西亞幣RM50 million（5,000萬令吉）。公告沒有說已付款或已取得普通股，不換算未核對匯率的新台幣金額。實際認購須先決條件全部成就或獲豁免後，由PRO3C提出通知、指定實際認購人並繳款；大眾控董事會核准是先決條件之一，條件須於2027/3/31前成就，否則任一方得終止。持有人及關係企業轉換後合計Cape普通股不得超過其已發行股份10%，亦受馬來西亞公眾持股規定限制。公告未提供完整轉換價格、股息率、贖回收益與完整違約條款，不推算投資報酬。\n【收入與風險】公司對兩項安排均稱現階段對財務業務無重大影響。合作方不等於已確認終端客戶；公告未揭露新增產能數量、客戶訂單、ASP、開工／商用年月、租金、購廠價及營收／獲利貢獻。RM50 million是附條件投資額，不是營收、已付資本支出或已認列損失。後續查核點為董事會批准、確定協議、條件成就、認購繳款及實際產能／訂單；任一環節未成就可能延後或終止，不能直接預期獲利挹注。\n",
+      "period": "10/16簽署、10/18公告",
+      "sources": [
+        "3701-210723",
+        "3701-210746"
+      ],
+      "projects": [
+        {
+          "project_id": "3701-pro3c-cape-malaysia",
+          "name": "PRO3C與Cape馬來西亞營運合作及RCPS投資",
+          "type": "既有業務海外產能擴充／附條件策略投資",
+          "uses_and_customers": "柔佛Senai營運、倉儲與製造配套；Cape是合作方，終端客戶未揭露",
+          "status": "10/16已簽MOA及附條件RCPS協議；確定協議與認購尚待條件",
+          "commercial_timing": "未揭露投產日；2026年12月前為盡力簽約目標，非商用日",
+          "revenue_contribution": "未揭露；RM50 million為附條件投資額",
+          "sources": [
+            "3701-210723",
+            "3701-210746"
+          ]
+        }
+      ],
+      "reviewed_at": "2026-10-21"
+    },
+    "event_research": {
+      "batch_id": "research-20261021-3701-v1",
+      "event_date": "2026-10-16",
+      "status": "event_complete_with_disclosed_gaps",
+      "completed_at": "2026-10-21T00:05:26.339950+08:00"
+    }
+  },
+  "before_overview": {
+    "name": "大眾控",
+    "source_reviewed_at": "2026-10-03",
+    "imported_at": "2026-10-04",
+    "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+    "source_sheet": "其他上市業務",
+    "source_row": 602,
+    "business": "車用電子、工業電腦及電子製造服務投控",
+    "direction": "AR HUD、AI伺服器及光通訊產品延伸；個別新收入待核",
+    "profit_mechanism": "子公司電子產品及服務毛利；投資損益與合併範圍影響",
+    "status": "業務概述已整理；新案細節待補核",
+    "screening": "2025全年母公司淨損；2026H1母公司淨損；2025Q4母公司淨損；2026Q1母公司淨損；2026Q2母公司淨損",
+    "urls": [
+      "https://www.ficg.com.tw/product-list/precision-electronics/",
+      "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+    ],
+    "financial": {
+      "basis": "合併營業收入",
+      "fy2024": 131.01747,
+      "fy2025": 98.33198,
+      "q32025": 22.937,
+      "q42025": 21.59016,
+      "q12026": 19.6024,
+      "q22026": 20.95614,
+      "ttm": 85.0857,
+      "h1_operating_profit": -3.51115,
+      "h1_nonoperating": -0.7988000000000001,
+      "h1_pretax": -4.30995,
+      "h1_parent_profit": -3.03515,
+      "h1_operating_margin": -0.0865699307716698,
+      "h1_nonoperating_share": "",
+      "fy2025_parent_profit": -0.8886900000000001,
+      "q22026_parent_profit": -1.6481999999999999,
+      "screening": "2025全年母公司淨損；2026H1母公司淨損；2025Q4母公司淨損；2026Q1母公司淨損；2026Q2母公司淨損",
+      "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+      "h1_revenue": 40.55854,
+      "cumulative": {
+        "2024-Q4": {
+          "basis": "合併營業收入",
+          "revenue": 131.01747,
+          "net_income": 0.26327,
+          "eps": 0.11000000000000001,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q2": {
+          "basis": "合併營業收入",
+          "revenue": 53.80482,
+          "net_income": 2.2424,
+          "eps": 0.9500000000000001,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q3": {
+          "basis": "合併營業收入",
+          "revenue": 76.74182,
+          "net_income": 2.61386,
+          "eps": 1.11,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2025-Q4": {
+          "basis": "合併營業收入",
+          "revenue": 98.33198,
+          "net_income": -0.8886900000000001,
+          "eps": -0.38,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2026-Q1": {
+          "basis": "合併營業收入",
+          "revenue": 19.6024,
+          "net_income": -1.38695,
+          "eps": -0.5900000000000001,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2026-Q2": {
+          "basis": "合併營業收入",
+          "revenue": 40.55854,
+          "net_income": -3.03515,
+          "eps": -1.28,
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+          "source_reviewed_at": "2026-10-03"
+        },
+        "2020-Q4": {
+          "eps": -0.21,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2021-Q4": {
+          "eps": 1.32,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2022-Q4": {
+          "eps": 2.23,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        },
+        "2023-Q4": {
+          "eps": 1.49,
+          "basis": "合併營業收入",
+          "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+          "source_reviewed_at": "2026-10-04",
+          "eps_only": true
+        }
+      },
+      "rolling": {
+        "period": "2026-Q2",
+        "start_period": "2025-Q3",
+        "basis": "合併營業收入",
+        "quarters": [
+          {
+            "period": "2025-Q3",
+            "revenue": 22.937000000000005,
+            "eps": 0.16000000000000003,
+            "net_income": 0.3714599999999999
+          },
+          {
+            "period": "2025-Q4",
+            "revenue": 21.590159999999997,
+            "eps": -1.4900000000000002,
+            "net_income": -3.50255
+          },
+          {
+            "period": "2026-Q1",
+            "revenue": 19.6024,
+            "eps": -0.5900000000000001,
+            "net_income": -1.38695
+          },
+          {
+            "period": "2026-Q2",
+            "revenue": 20.95614,
+            "eps": -0.69,
+            "net_income": -1.6481999999999999
+          }
+        ],
+        "ttms": 85.0857,
+        "ttm_eps": -2.6100000000000003,
+        "ttm_parent_profit": -6.16624,
+        "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+      }
+    },
+    "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 85.09 億元；每股盈餘 -2.61 元；歸母淨利 -6.17 億元。營收未扣成本與費用，不等於獲利。獲利機制：子公司電子產品及服務毛利；投資損益與合併範圍影響。",
+    "events": [
+      {
+        "period": "2025全年",
+        "type": "虧損",
+        "status": "財報數值確認",
+        "text": "歸屬母公司淨損-0.89億元；原因尚未逐項核對。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2026H1",
+        "type": "虧損",
+        "status": "財報數值確認",
+        "text": "歸屬母公司淨損-3.04億元；原因尚未逐項核對。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2025Q4",
+        "type": "單季虧損",
+        "status": "累計差額計算",
+        "text": "歸屬母公司淨損-3.50億元；Q2／Q3／Q4由累計差額計算。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2026Q1",
+        "type": "單季虧損",
+        "status": "累計差額計算",
+        "text": "歸屬母公司淨損-1.39億元；Q2／Q3／Q4由累計差額計算。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      },
+      {
+        "period": "2026Q2",
+        "type": "單季虧損",
+        "status": "累計差額計算",
+        "text": "歸屬母公司淨損-1.65億元；Q2／Q3／Q4由累計差額計算。",
+        "urls": [
+          "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      }
+    ],
+    "outlooks": [
+      {
+        "type": "待補查／無可用金額",
+        "period": "未確認",
+        "scope": "整體營收",
+        "unit": null,
+        "low": null,
+        "high": null,
+        "published_at": null,
+        "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+        "urls": [
+          "https://www.ficg.com.tw/product-list/precision-electronics/"
+        ],
+        "source_reviewed_at": "2026-10-03"
+      }
+    ],
+    "balance_sheet": {
+      "statements": [
+        {
+          "symbol": "3701",
+          "name": "大眾控",
+          "date": "2026-06-30",
+          "type": "ci",
+          "basis": "合併",
+          "assets": 148.25249,
+          "liabilities": 81.66679,
+          "equity": 66.5857,
+          "parent_equity": 47.24543,
+          "cash": 24.84864,
+          "current_assets": 106.43173,
+          "current_liabilities": 52.44201,
+          "listed_borrowings": 4.33898,
+          "listed_leases": 5.79315,
+          "operating_cashflow": -0.7064,
+          "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=3694&companyId=3701&companyId=3702&companyId=3703&companyId=3704",
+          "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=3694&companyId=3701&companyId=3702&companyId=3703&companyId=3704",
+          "reviewed_at": "2026-10-04",
+          "unit": "億元",
+          "cashflow_period": "2026 上半年累計"
+        },
+        {
+          "symbol": "3701",
+          "name": "大眾控",
+          "date": "2025-12-31",
+          "type": "ci",
+          "basis": "合併",
+          "assets": 133.34115,
+          "liabilities": 68.2191,
+          "equity": 65.12205,
+          "parent_equity": 47.83748,
+          "cash": 32.62919,
+          "current_assets": 94.58611,
+          "current_liabilities": 34.64526,
+          "listed_borrowings": 3.30978,
+          "listed_leases": 6.69934,
+          "operating_cashflow": null,
+          "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=3694&companyId=3701&companyId=3702&companyId=3703&companyId=3704",
+          "cashflow_source_url": null,
+          "reviewed_at": "2026-10-04",
+          "unit": "億元",
+          "cashflow_period": null
+        }
+      ],
+      "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+      "basis": "合併",
+      "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=3694&companyId=3701&companyId=3702&companyId=3703&companyId=3704",
+      "regulatory": {
+        "capital_adequacy": null,
+        "npl_ratio": null,
+        "coverage_ratio": null,
+        "capital_type": "未取得／不適用"
+      }
+    }
+  },
+  "adopted_record_sha256": "sha256:f32ef204fbb1592a7360f700ff835ef7caa7326108f0353dd8b2990fe453388a",
+  "source_evidence_verification": [
+    {
+      "source_id": "3701.TW|2026-12-04|135620|1",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+      "sha256": "sha256:f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+      "event_key": "3701.TW|2026-12-04|135620|1"
+    },
+    {
+      "source_id": "3701.TW|2026-12-04|135659|2",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+      "sha256": "sha256:f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+      "event_key": "3701.TW|2026-12-04|135659|2"
+    },
+    {
+      "source_id": "3701.TW|2026-12-04|162343|23",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+      "sha256": "sha256:f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+      "event_key": "3701.TW|2026-12-04|162343|23"
+    },
+    {
+      "source_id": "3701.TW|2026-12-04|162458|24",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+      "sha256": "sha256:f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+      "event_key": "3701.TW|2026-12-04|162458|24"
+    },
+    {
+      "source_id": "3701.TW|2026-12-07|164856|1",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261208_3701.json",
+      "sha256": "sha256:f9ab3452d1496e84b321290462f36cf0677219627231e7bdea11d1a4ca9addb3",
+      "event_key": "3701.TW|2026-12-07|164856|1"
+    }
+  ],
+  "adoption_rules": {
+    "old_cape_project_unchanged": true,
+    "company_reviewed_at_preserved": true,
+    "project_ids": [
+      "3701-pro3c-cape-malaysia",
+      "3701-private-placement-202612",
+      "3701-pro3c-equity-funding"
+    ],
+    "added_project_count": 2,
+    "whole_company_count": 0,
+    "same_690m_not_doubled": true,
+    "corrected_date_1208_used": true,
+    "payment_not_assumed": true,
+    "global_cutoff_not_advanced": true
+  }
+}
