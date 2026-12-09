@@ -1,0 +1,250 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261209-2101-partial-v1",
+    "ready": true,
+    "created_at": "2026-12-09T13:40:29.419984+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 2,
+    "updates_sha256": "sha256:cbbb379cf25bba7c7aef671bc17e8ff303d4037f4ba88b839ff3271563561adc",
+    "work_type": "backfill",
+    "whole_company_count": 0,
+    "partial_company": true,
+    "validation": {
+      "official_sources_read": true,
+      "scanned_financial_tables_viewed": true,
+      "baseline_verified": true,
+      "company_reviewed_at_preserved": true,
+      "historical_not_recent_event": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261209-2101-partial-v1-business",
+      "task_id": "missed-quota-20261101-min1",
+      "project_id": "2101-company-research",
+      "origin_date": "2026-11-01",
+      "company_code": "2101",
+      "company_name": "南港",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:27b83017395ad73b199c63765d0581c858001617b526844543069765d13615ac",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:9656f4ba7ab15cc26bb2ff3204029c191869127c95508b55de5efb5cb402d3b8",
+      "expected_overview_version": "sha256:12dfe5e2f7c7a17a6d42c7006be1ef76f7fb0ee9c37786f77fd362a4550e4563",
+      "old_content": {
+        "text": "南港製造汽車、SUV、商用及機車等輪胎，集團亦經營房地產開發。2025 輪胎營收約 82.72 億元，房地產約 1.59 億元，須分開觀察。2025 年母公司收入另受三角貿易接單路徑調整影響，不宜將母公司收入增幅當作集團輪胎銷量增幅。",
+        "period": "2025 年報",
+        "sources": [
+          "annual"
+        ]
+      },
+      "new_content": {
+        "text": "南港本業為汽車、SUV、輕卡、機車與特殊用途輪胎，上游為天然/合成橡膠、碳黑、簾布及鋼絲，下游為新車廠、經銷商/代理商及替換胎市場；另透過南榮經營世界明珠房產，不能用合併營收直接代表輪胎需求。2025合併輪胎收入8272491仟元、房產159498仟元；汽車胎佔合併收入97.10%。母公司收入增加包含三角貿易接單由南港國際轉回台灣，非集團同幅銷量增加。\n年報稱新豐日設備產能2萬餘條、張家港最高1.8萬餘條，均非實際產量；年報所列2026母公司銷量560萬條、稼動率93%以上為公司計畫，未核實績。2025無進貨商超過10%，合併輪胎無單一客戶超過10%；2026前三季財報亦無單一客戶收入達合併10%。客戶未具名，不推定特定車廠。\n年報外銷94%文字與輪胎外銷87%、合併85.54%表格口徑不一致，採表格及分母揭露，不混為同一市占率。歐洲為重要輪胎市場；歷史2020全球排名不當最新排名。相似同業（研究判斷）：2105正新、2106建大均有輪胎製造及替換市場，可比原料、匯率、產品組合；但工廠區域與產品結構不同，南港房產交屋及泰豐權益法更不能套為純輪胎估值。",
+        "period": "2025年報及2026Q3；查閱2026-12-09",
+        "sources": [
+          "2101-annual-2025",
+          "2101-q3-2026"
+        ],
+        "scope": "partial_company_business_earnings",
+        "reviewed_at": "2026-12-09",
+        "whole_company_reviewed_at_update": false,
+        "limitations": [
+          "本批只完成業務與獲利段查核，不計整家公司完成。",
+          "新品固定項目、最新上市/客戶/收入、股東會及最新法說原件仍待核；全公司reviewed_at保留。",
+          "年報RD預計費用7500仟元與前期投入數差異未釐清，不據此預測。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2101-annual-2025",
+          "title": "2025年報",
+          "publisher": "南港輪胎",
+          "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+          "published_at": "2026-03-28",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-09",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+          "file_sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+          "read_scope": "PDF5–8、79–88、98–108文字；年度表與新版季報交叉核對",
+          "supports": [
+            "business",
+            "earnings"
+          ]
+        },
+        {
+          "source_id": "2101-q3-2026",
+          "title": "2026第三季合併財報",
+          "publisher": "南港輪胎",
+          "url": "https://www.nankang-tyre.com/files/investors_financial_reports/1794807889923.pdf",
+          "published_at": null,
+          "publication_missing_reason": "財報核閱11/11非首次上傳日；未核首次發布日",
+          "accessed_at": "2026-12-09",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-q3.pdf",
+          "file_sha256": "sha256:193c4ca61736a35f931b82259ccf5101a63b966531e6738e7ba6e6ef5a6f24e3",
+          "read_scope": "PDF3–6、8–9、65–66原表影像；13–23、26–27、31–33、45文字",
+          "supports": [
+            "business",
+            "earnings"
+          ]
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261209_2101.json",
+      "research_completed_at": "2026-12-09T13:40:29.419984+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "歷史業務/獲利缺漏補齊，非近期重大事件或全公司完成"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261209-2101-partial-v1-earnings",
+      "task_id": "missed-quota-20261101-min1",
+      "project_id": "2101-company-research",
+      "origin_date": "2026-11-01",
+      "company_code": "2101",
+      "company_name": "南港",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:27b83017395ad73b199c63765d0581c858001617b526844543069765d13615ac",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:9aab7f21eb64f216853c9ac64510553f21fa5e89ce359d399364529b575bd7ea",
+      "expected_overview_version": "sha256:12dfe5e2f7c7a17a6d42c7006be1ef76f7fb0ee9c37786f77fd362a4550e4563",
+      "old_content": {
+        "text": "2025 合併營收約 84.32 億元，較 2024 的 152.24 億元下降，淨利由約 29.48 億元降至 8.10 億元。房地銷售收入由約 62.26 億元降至 1.59 億元，為營收大幅變動的重要因素；輪胎營收也由約 89.98 億元下降，不能把變化全部歸因房產。",
+        "period": "2024–2025 年",
+        "sources": [
+          "annual"
+        ]
+      },
+      "new_content": {
+        "text": "2026前三季合併收入17905498仟元，其中輪胎5514971仟元（去年同期6695339）、房地12385321仟元（去年同期0）、租賃5206仟元。營業利益5685697仟元、歸母淨利4198565仟元、EPS5.81元；Q3單季收入4855813仟元、歸母1257150仟元、EPS1.74。前三季開發建築部門營業利益5367142仟元，台灣輪胎292334、大陸輪胎虧21244、其他47465，均為部門營業損益，不是各部門歸母淨利。由虧轉盈不能歸因輪胎需求全面復甦。\n財報21頁指出歐洲對中國實施反傾銷調查使張家港產能大幅衰退，前三季認列資產減損742575仟元；這是2026前三季已認列歷史事項，非12/9新事件。權益法淨損144072仟元含南冠損156369、泰豐損5825等，與自有輪胎營業損益分開。泰豐持股31.43%僅重大影響、不具控制，採權益法而非全額合併；其不動產公允價值調整與母公司投資帳面不可當現金或輪胎營收。\n前三季營業現金淨流入7156063仟元，含存貨、預收款與工程結算變動，非單靠本業利潤；投資淨流入3591256含其他金融資產減少3931191，非產品收入；償還長借9445276、股利938670仟元。9月底現金2000003、待售房地21193796、合約負債7809411；世界明珠聯貸4485174仟元列一年內到期，116/3/26到期且須維持南榮51%以上及控制力。未計算精確淨負債。\n待售房地1198723仟元轉自用資產、3359441仟元轉投資性不動產，是用途重分類而非房屋全已賣出。已簽預售合約14855550及已收7805341仟元均含稅，不能加上過去累計銷售或當全額當期營收。2025房產收入大降與2026交屋回升須按期間區分。",
+        "period": "2025年報及2026Q3；查閱2026-12-09",
+        "sources": [
+          "2101-annual-2025",
+          "2101-q3-2026"
+        ],
+        "scope": "partial_company_business_earnings",
+        "reviewed_at": "2026-12-09",
+        "whole_company_reviewed_at_update": false,
+        "limitations": [
+          "本批只完成業務與獲利段查核，不計整家公司完成。",
+          "新品固定項目、最新上市/客戶/收入、股東會及最新法說原件仍待核；全公司reviewed_at保留。",
+          "年報RD預計費用7500仟元與前期投入數差異未釐清，不據此預測。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2101-annual-2025",
+          "title": "2025年報",
+          "publisher": "南港輪胎",
+          "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+          "published_at": "2026-03-28",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-09",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+          "file_sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+          "read_scope": "PDF5–8、79–88、98–108文字；年度表與新版季報交叉核對",
+          "supports": [
+            "business",
+            "earnings"
+          ]
+        },
+        {
+          "source_id": "2101-q3-2026",
+          "title": "2026第三季合併財報",
+          "publisher": "南港輪胎",
+          "url": "https://www.nankang-tyre.com/files/investors_financial_reports/1794807889923.pdf",
+          "published_at": null,
+          "publication_missing_reason": "財報核閱11/11非首次上傳日；未核首次發布日",
+          "accessed_at": "2026-12-09",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-q3.pdf",
+          "file_sha256": "sha256:193c4ca61736a35f931b82259ccf5101a63b966531e6738e7ba6e6ef5a6f24e3",
+          "read_scope": "PDF3–6、8–9、65–66原表影像；13–23、26–27、31–33、45文字",
+          "supports": [
+            "business",
+            "earnings"
+          ]
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261209_2101.json",
+      "research_completed_at": "2026-12-09T13:40:29.419984+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "歷史業務/獲利缺漏補齊，非近期重大事件或全公司完成"
+    }
+  ],
+  "before_official_record": {
+    "name": "南港",
+    "reviewed_at": "2026-10-03",
+    "sources": {
+      "annual": {
+        "title": "2025 年度年報（民國 114 年，2026-03-28 刊印；第 1–3、78–79、97 頁）",
+        "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+        "publisher": "南港",
+        "published_at": "2026-03-28",
+        "accessed_at": "2026-10-03"
+      }
+    },
+    "business": {
+      "text": "南港製造汽車、SUV、商用及機車等輪胎，集團亦經營房地產開發。2025 輪胎營收約 82.72 億元，房地產約 1.59 億元，須分開觀察。2025 年母公司收入另受三角貿易接單路徑調整影響，不宜將母公司收入增幅當作集團輪胎銷量增幅。",
+      "period": "2025 年報",
+      "sources": [
+        "annual"
+      ]
+    },
+    "earnings": {
+      "text": "2025 合併營收約 84.32 億元，較 2024 的 152.24 億元下降，淨利由約 29.48 億元降至 8.10 億元。房地銷售收入由約 62.26 億元降至 1.59 億元，為營收大幅變動的重要因素；輪胎營收也由約 89.98 億元下降，不能把變化全部歸因房產。",
+      "period": "2024–2025 年",
+      "sources": [
+        "annual"
+      ]
+    },
+    "transition": {
+      "text": "輪胎業務朝節能、電動車及較高附加價值產品發展，同時改善製程自動化、良率與固定成本。房產開發則形成不同於輪胎的收入認列節奏。研究判讀為輪胎升級與資產開發並行；公司宣稱的效率改善須再對照獲利，不能僅靠新品或接單推定。",
+      "period": "2025 回顧／2026 經營方向",
+      "sources": [
+        "annual"
+      ]
+    },
+    "developments": {
+      "text": "年報規劃 2026 推出歐洲全季胎 AW-9、日本雪胎 AW-1 EVO、北美競技胎 CR-SR，並擴充 SUV 與性能胎系列。這些為產品計畫，尚未補查上市及貢獻。世界明珠房產累計銷售金額也不等於 2025 當年認列營收，仍須逐期核對交屋與收入。",
+      "period": "2026 新品計畫／2025 房產說明",
+      "sources": [
+        "annual"
+      ]
+    },
+    "limitations": [
+      "尚未補齊 2023 年及 2026 最新財務；未取得各輪胎產品獲利。",
+      "2026 新品及房產交屋最新進度待查；房產累計銷售不能當作當年認列營收。"
+    ]
+  },
+  "before_overview_sha256": "sha256:12dfe5e2f7c7a17a6d42c7006be1ef76f7fb0ee9c37786f77fd362a4550e4563",
+  "adopted_record_sha256": "sha256:0a756b62a578bfb5410b14062b36190c9b40c2a8c83c772459481a24dc17685e",
+  "source_evidence_verification": {
+    "2101-annual-2025": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+      "sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+      "expected_hash_matched": true
+    },
+    "2101-q3-2026": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-q3.pdf",
+      "sha256": "sha256:193c4ca61736a35f931b82259ccf5101a63b966531e6738e7ba6e6ef5a6f24e3",
+      "expected_hash_matched": true
+    }
+  },
+  "adoption_rules": {
+    "only_business_earnings_changed": true,
+    "transition_developments_unchanged": true,
+    "company_reviewed_at_preserved": true,
+    "whole_company_count": 0,
+    "carryover_count": 0,
+    "no_lookup_complete_marker_added": true,
+    "historical_not_recent_event": true,
+    "global_cutoff_not_advanced": true
+  }
+}
