@@ -4733,7 +4733,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "6168.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-15",
+        "description": "本公司受邀參加群益金鼎證券股份有限公司主辦之線 上法 說會，說明本公司營業概況。",
+        "end_date": "2026-12-15",
+        "kind": "法說會",
+        "location": "線上法說會",
+        "name": "宏齊",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "6168.TW",
+        "time": "15:30"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -27217,6 +27228,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "1234.TW",
       "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-15",
+      "description": "本公司受邀參加群益金鼎證券股份有限公司主辦之線 上法 說會，說明本公司營業概況。",
+      "end_date": "2026-12-15",
+      "kind": "法說會",
+      "location": "線上法說會",
+      "name": "宏齊",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "6168.TW",
+      "time": "15:30"
     },
     {
       "cancelled": false,
@@ -75381,5 +75404,5 @@
       "time": "14:30"
     }
   ],
-  "updated_at": "2026-12-09T13:40:54+08:00"
+  "updated_at": "2026-12-09T13:45:11+08:00"
 }
