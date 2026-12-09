@@ -112,3 +112,6 @@ test('new structured developments replace old company-specific outlook prose and
  assert.match(html,/CIH/);assert.match(html,/10\/13/);assert.match(html,/未[^。<]*(?:核准|掛牌)/);assert.match(html,/Cimpor Global Holding/);
  assert.doesNotMatch(html,/2026 上半年資料顯示，水泥仍是主要營收來源/);
 });
+
+
+test('project details keep development narrative and avoid duplicating an already included narrative',()=>{const a=load();a.context.projectProfile={sources:{},transition:{text:'既有研究內容。',sources:[]},developments:{text:'新廠預算891億元，付款尚待完成。',sources:[],projects:[{project_id:'new-project',name:'新計畫',status:'依正文'}]}};const rendered=a.run('developmentProjectsHtml(projectProfile)');assert.match(rendered,/891/);assert.match(rendered,/既有研究內容/);assert.match(rendered,/data-development-project="new-project"/);a.run('projectProfile.transition.text=projectProfile.developments.text');const repeated=a.run('developmentProjectsHtml(projectProfile)');assert.equal((repeated.match(/891/g)||[]).length,1)});

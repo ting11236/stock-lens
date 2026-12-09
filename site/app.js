@@ -330,7 +330,9 @@ function developmentProjectsHtml(profile){
  const clean=text=>plainDirectionText(text).replace(/\[[^\]]*\]/g,'');
  const projects=profile.developments?.projects||[];
  const transition=profile.transition?fusedResearchNarrative(profile,[{...profile.transition,text:clean(profile.transition.text)}],false):'';
- return transition+'<h3>各項發展進度</h3>'+projects.map(project=>'<article class="overview-block" data-development-project="'+esc(project.project_id)+'"><h4>'+esc(project.name)+'</h4><ul class="overview-points">'+[['type','項目類型'],['uses_and_customers','用途與客戶'],['status','目前進度'],['commercial_timing','時間與目標'],['revenue_contribution','營收貢獻']].map(([key,label])=>'<li><b>'+label+'：</b>'+esc(clean(project[key]||'未揭露'))+'</li>').join('')+'</ul></article>').join('');
+ const developmentText=profile.developments?.text;
+ const development=developmentText&&!String(profile.transition?.text||'').includes(developmentText)?fusedResearchNarrative(profile,[{...profile.developments,text:clean(developmentText)}],false):'';
+ return transition+development+'<h3>各項發展進度</h3>'+projects.map(project=>'<article class="overview-block" data-development-project="'+esc(project.project_id)+'"><h4>'+esc(project.name)+'</h4><ul class="overview-points">'+[['type','項目類型'],['uses_and_customers','用途與客戶'],['status','目前進度'],['commercial_timing','時間與目標'],['revenue_contribution','營收貢獻']].map(([key,label])=>'<li><b>'+label+'：</b>'+esc(clean(project[key]||'未揭露'))+'</li>').join('')+'</ul></article>').join('');
 }
 function companyOutlookHtml(stock,p){
  const o=p.overview||{},valid=(o.outlooks||[]).filter(x=>!x.is_historical&&Number.isFinite(x.low));
