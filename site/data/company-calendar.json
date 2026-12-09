@@ -695,7 +695,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "1535.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-11",
+        "description": "本公司業務及財務相關資訊",
+        "end_date": "2026-12-11",
+        "kind": "法說會",
+        "location": "台北文創大樓(台北市信義區菸廠路88號6樓)",
+        "name": "中宇",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "1535.TW",
+        "time": "14:30"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -2059,7 +2070,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "2425.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-14",
+        "description": "公司營運成果及未來展望",
+        "end_date": "2026-12-14",
+        "kind": "法說會",
+        "location": "福邦證券(台北市中正區忠孝西路一段6號14樓)",
+        "name": "承啟",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "2425.TW",
+        "time": "14:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -3198,7 +3220,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "3038.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-22",
+        "description": "本公司受邀參加元大證券舉辦之線上法說會，報告本公司營運狀況暨財務報告。",
+        "end_date": "2026-12-22",
+        "kind": "法說會",
+        "location": "線上法說會",
+        "name": "全台",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "3038.TW",
+        "time": "14:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -6357,7 +6390,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "9930.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-11",
+        "description": "本公司業務及財務相關資訊",
+        "end_date": "2026-12-11",
+        "kind": "法說會",
+        "location": "台北文創大樓(台北市信義區菸廠路88號6樓)",
+        "name": "中聯資源",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "9930.TW",
+        "time": "15:15"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -27033,6 +27077,18 @@
     {
       "cancelled": false,
       "date": "2026-12-11",
+      "description": "本公司業務及財務相關資訊",
+      "end_date": "2026-12-11",
+      "kind": "法說會",
+      "location": "台北文創大樓(台北市信義區菸廠路88號6樓)",
+      "name": "中宇",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "1535.TW",
+      "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-11",
       "description": "本公司營運及財務概況相關資訊",
       "end_date": "2026-12-11",
       "kind": "法說會",
@@ -27092,6 +27148,18 @@
     },
     {
       "cancelled": false,
+      "date": "2026-12-11",
+      "description": "本公司業務及財務相關資訊",
+      "end_date": "2026-12-11",
+      "kind": "法說會",
+      "location": "台北文創大樓(台北市信義區菸廠路88號6樓)",
+      "name": "中聯資源",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "9930.TW",
+      "time": "15:15"
+    },
+    {
+      "cancelled": false,
       "date": "2026-12-14",
       "description": "本公司受邀參加台新綜合證券股份有限公司舉辦之法人說明會，說明本公司營運概況暨未來展望。",
       "end_date": "2026-12-14",
@@ -27101,6 +27169,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "2405.TW",
       "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-14",
+      "description": "公司營運成果及未來展望",
+      "end_date": "2026-12-14",
+      "kind": "法說會",
+      "location": "福邦證券(台北市中正區忠孝西路一段6號14樓)",
+      "name": "承啟",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "2425.TW",
+      "time": "14:00"
     },
     {
       "cancelled": false,
@@ -27341,6 +27421,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "2395.TW",
       "time": "15:10"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-22",
+      "description": "本公司受邀參加元大證券舉辦之線上法說會，報告本公司營運狀況暨財務報告。",
+      "end_date": "2026-12-22",
+      "kind": "法說會",
+      "location": "線上法說會",
+      "name": "全台",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "3038.TW",
+      "time": "14:00"
     },
     {
       "cancelled": false,
@@ -75289,5 +75381,5 @@
       "time": "14:30"
     }
   ],
-  "updated_at": "2026-12-09T05:59:20+08:00"
+  "updated_at": "2026-12-09T13:40:54+08:00"
 }
