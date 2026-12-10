@@ -1,0 +1,731 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261210-2101-completion-v1",
+    "ready": true,
+    "created_at": "2026-12-10T15:46:25.501464+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 2,
+    "updates_sha256": "sha256:d9c75b916043ad074635991e3f63fce53245f0a9c9f94e1bdec15b3860206bb3",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "partial_company": false,
+    "depends_on": [
+      "research-20261209-2101-partial-v1"
+    ],
+    "validation": {
+      "official_sources_read": true,
+      "baseline_verified": true,
+      "agm_scans_viewed": true,
+      "latest_meeting_checked": true,
+      "reasonable_lookup_completed_unknowns_disclosed": true,
+      "historical_not_recent_event": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261210-2101-completion-v1-transition",
+      "task_id": "missed-quota-20261101-min1",
+      "origin_date": "2026-11-01",
+      "project_id": "2101-company-research",
+      "company_code": "2101",
+      "company_name": "南港",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:0a756b62a578bfb5410b14062b36190c9b40c2a8c83c772459481a24dc17685e",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:1996563199292ca0ee2502c5caf88ed36a499cb5dd4152dee04dea1d1ae69a6a",
+      "expected_overview_version": "sha256:12dfe5e2f7c7a17a6d42c7006be1ef76f7fb0ee9c37786f77fd362a4550e4563",
+      "old_content": {
+        "text": "輪胎業務朝節能、電動車及較高附加價值產品發展，同時改善製程自動化、良率與固定成本。房產開發則形成不同於輪胎的收入認列節奏。研究判讀為輪胎升級與資產開發並行；公司宣稱的效率改善須再對照獲利，不能僅靠新品或接單推定。",
+        "period": "2025 回顧／2026 經營方向",
+        "sources": [
+          "annual"
+        ]
+      },
+      "new_content": {
+        "text": "南港以輪胎高值化、自動化及房產開發並行，非已成純電動車或AI公司。2025/12/11法說已稱AS-3EV上市，2025電動車胎規格增加28%，2026再增加30%為公司目標；NEX-1於2025–2026每年再擴50規格亦為目標，非2026已完成數。年報列2026母公司560萬條與稼動93%以上為年度計畫，不是合併輪胎出貨實績。AI主要用於製程、管理及新品設計，無對外AI收入揭露。\n2026Q3財報已認列張家港受歐洲反傾銷調查產能衰退與742,575仟元減損，須優先於2025法說的樂觀產品策略及當時預定調查時間；不因舊簡報預計2026/12/5終裁就宣稱終裁確已發生。應追蹤產地/市場調配與實際輪胎毛利，不能把房產交屋帶動歸母獲利當成輪胎復甦。世界明珠預售、交屋、存貨改自用/投資性不動產與現金回收各自不同；2026Q3已有12,385,321仟元房產收入，沿用已核獲利章，不重加年報住宅已售265億/辦公67億歷史數。\n已補查115年股東會議事錄主議程及營業報告，議案無股東提問、臨時動議無；議事錄自述僅記程序及表決，以錄音為準，未聲稱聽完錄音。115年各月官方法說索引無本公司新場，最新列示2025/12/11原件與公司版雜湊相同，影片索引標無法人提問，不杜撰Q&A。完成合理公開查找後，具名新品客戶、分案收入/毛利、若干產品實際商用日及可核對法人金額財測仍未揭露；未知不是零貢獻。",
+        "period": "2025/12/11法說、2025年報、2026股東會/Q3及12/10產品頁查找",
+        "sources": [
+          "2101-call-20251211",
+          "2101-agm-2026",
+          "2101-annual-2025",
+          "2101-products",
+          "2101-product-as3",
+          "2101-product-ev",
+          "2101-product-nex1",
+          "2101-video-index",
+          "2101-latest-index"
+        ],
+        "reviewed_at": "2026-12-10",
+        "scope": "remaining_company_lookup_completed_with_disclosed_gaps",
+        "limitations": [
+          "年度新品計畫不等於全部已上市；AW-9/AT-PRO/AW-1EVO/CRS-R確切商用日期未取得官方證實",
+          "沒有分案收入/具名客戶/金額財測；不推估填補",
+          "股東會PDF1–8及法說重點影像實讀，非43頁議事錄附錄全讀或實際影音問答",
+          "研發預計費用7500仟與歷史投入口徑差異仍未釐清，不據以預測"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2101-call-20251211",
+          "title": "2025/12/11法說",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/files/investors_stock_legal/1765441806396.pdf",
+          "published_at": "2025-12-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/call.pdf",
+          "file_sha256": "sha256:f81f8758c61a83511d7b0e3f256f348215f0afdbb9bf433e5586c6ce1620407a",
+          "read_scope": "2025/12/11法說；48頁文字已讀，19/20/22/24/44原圖核對"
+        },
+        {
+          "source_id": "2101-agm-2026",
+          "title": "115/5/26議事錄43頁中PDF1–8主議程及營業報告原圖",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/agm-minutes.pdf",
+          "file_sha256": "sha256:899e35358e0f428e39f49a8187c16a096b6454094a47044a837f3c081f42a412",
+          "read_scope": "115/5/26議事錄43頁中PDF1–8主議程及營業報告原圖；非全冊"
+        },
+        {
+          "source_id": "2101-annual-2025",
+          "title": "PDF5–8、79–88產品/策略及供應鏈",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+          "file_sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+          "read_scope": "PDF5–8、79–88產品/策略及供應鏈"
+        },
+        {
+          "source_id": "2101-products",
+          "title": "特色及規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/135",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-135.html",
+          "file_sha256": "sha256:6282ae3a80235b949787cb9093ac4dc094a7a24e7f898ed8302d67fc974f6fc4",
+          "read_scope": "特色及規格；型號圖片核為R/T+"
+        },
+        {
+          "source_id": "2101-product-as3",
+          "title": "AS-3特色與規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/101",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-101.html",
+          "file_sha256": "sha256:c2a9db4a2d791a98760cc37af90dd3cf6ab79585d39e82e9a317883fc89abbd8",
+          "read_scope": "AS-3特色與規格"
+        },
+        {
+          "source_id": "2101-product-ev",
+          "title": "EV特色及18–20吋規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/96",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-96.html",
+          "file_sha256": "sha256:7e33f57786ed59c7924e95bbedf6da6a480cca9a48ac9d2554fc5b2f898c93cc",
+          "read_scope": "EV特色及18–20吋規格"
+        },
+        {
+          "source_id": "2101-product-nex1",
+          "title": "NEX-1特色及規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/105",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-105.html",
+          "file_sha256": "sha256:02bca85b4273e624134d5068d535c479852f22615feade56413ae1ab06e734c3",
+          "read_scope": "NEX-1特色及規格"
+        },
+        {
+          "source_id": "2101-video-index",
+          "title": "114/12/11標記無法人提問，僅讀索引未聽影片",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/tw/investors/video",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/video.html",
+          "file_sha256": "sha256:4cfeb9cb50ffe7467dc699058140bce432dcb80be5b0a6fc9d809848de4cbff4",
+          "read_scope": "114/12/11標記無法人提問，僅讀索引未聽影片"
+        },
+        {
+          "source_id": "2101-latest-index",
+          "publisher": "公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1",
+          "published_at": null,
+          "publication_missing_reason": "索引無單一發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2101最新已開會及股東會索引_20261210.json",
+          "read_scope": "115年1–12月查找結果與114/12最新已開2025/12/11；MOPS檔210120260126M001與公司簡報SHA相同，不能將檔名當會議日"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2101最新完整基線_20261210_續查.json",
+      "research_completed_at": "2026-12-10T15:35:12.668971+08:00",
+      "whole_company_count": 1,
+      "whole_company_reviewed_at_update": true,
+      "publication_rationale": "承接舊任務補完剩餘章節；連同12/9業務/獲利完成所需範圍公開查找，未揭露明列，不列近期事件"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261210-2101-completion-v1-developments",
+      "task_id": "missed-quota-20261101-min1",
+      "origin_date": "2026-11-01",
+      "project_id": "2101-company-research",
+      "company_code": "2101",
+      "company_name": "南港",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:0a756b62a578bfb5410b14062b36190c9b40c2a8c83c772459481a24dc17685e",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:571c4ec05549826dc9b1c82080516b60ffa41713ffd04c838fa38027b8631d77",
+      "expected_overview_version": "sha256:12dfe5e2f7c7a17a6d42c7006be1ef76f7fb0ee9c37786f77fd362a4550e4563",
+      "old_content": {
+        "text": "年報規劃 2026 推出歐洲全季胎 AW-9、日本雪胎 AW-1 EVO、北美競技胎 CR-SR，並擴充 SUV 與性能胎系列。這些為產品計畫，尚未補查上市及貢獻。世界明珠房產累計銷售金額也不等於 2025 當年認列營收，仍須逐期核對交屋與收入。",
+        "period": "2026 新品計畫／2025 房產說明",
+        "sources": [
+          "annual"
+        ]
+      },
+      "new_content": {
+        "text": "固定項目12案含7款年報新品、AS-3EV、CVR-6、世界明珠、太陽能、自動化。屬歷史補齊，不把本次查閱當近期新事件。",
+        "period": "2025/12/11法說、2025年報、2026股東會/Q3及12/10產品頁查找",
+        "sources": [
+          "2101-call-20251211",
+          "2101-agm-2026",
+          "2101-annual-2025",
+          "2101-products",
+          "2101-product-as3",
+          "2101-product-ev",
+          "2101-product-nex1",
+          "2101-video-index",
+          "2101-latest-index"
+        ],
+        "reviewed_at": "2026-12-10",
+        "scope": "remaining_company_lookup_completed_with_disclosed_gaps",
+        "limitations": [
+          "年度新品計畫不等於全部已上市；AW-9/AT-PRO/AW-1EVO/CRS-R確切商用日期未取得官方證實",
+          "沒有分案收入/具名客戶/金額財測；不推估填補",
+          "股東會PDF1–8及法說重點影像實讀，非43頁議事錄附錄全讀或實際影音問答",
+          "研發預計費用7500仟與歷史投入口徑差異仍未釐清，不據以預測"
+        ],
+        "projects": [
+          {
+            "project_id": "2101-AW-9",
+            "title": "AW-9",
+            "uses": "歐洲轎車四季胎",
+            "stage_evidence": "年報2026計畫；已查官方四季胎清單與官網定向搜尋，未核官方確切商用日，第三方秋季上市說法不當公司證實",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "年報2026計畫；已查官方四季胎清單與官網定向搜尋，未核官方確切商用日，第三方秋季上市說法不當公司證實",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-AT-PRO",
+            "title": "AT-PRO",
+            "uses": "歐洲全地形胎",
+            "stage_evidence": "2026年報開發計畫；官方135確認為R/T+，不誤配AT-PRO。官網定向搜尋及產品清單未核官方確切商用日，保留未揭露。",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "2026年報開發計畫；官方135確認為R/T+，不誤配AT-PRO。官網定向搜尋及產品清單未核官方確切商用日，保留未揭露。",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-AW-1EVO",
+            "title": "AW-1EVO",
+            "uses": "日本新型雪胎",
+            "stage_evidence": "年報2026開發計畫；官方雪胎清單未核確切對應型號與商用日",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "年報2026開發計畫；官方雪胎清單未核確切對應型號與商用日",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-CRS-R",
+            "title": "CRS-R",
+            "uses": "北美新半熱熔賽車胎",
+            "stage_evidence": "2025/12/11法說預估2026推出；不得將已上市CR-S或瑞典R-däck通稱當本案已商用",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "2025/12/11法說預估2026推出；不得將已上市CR-S或瑞典R-däck通稱當本案已商用",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-NEX-1",
+            "title": "NEX-1",
+            "uses": "SUV胎",
+            "stage_evidence": "官網105有產品及規格；2025法說2025–2026每年增50規格為目標非完成實績",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "官網105有產品及規格；2025法說2025–2026每年增50規格為目標非完成實績",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-AS-3",
+            "title": "AS-3",
+            "uses": "性能轎車胎",
+            "stage_evidence": "官網101有產品及規格；年報擴大開發，不是從零研發未上市",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "官網101有產品及規格；年報擴大開發，不是從零研發未上市",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-RT-plus",
+            "title": "RT-plus",
+            "uses": "RT系列越野胎",
+            "stage_evidence": "官方135與型號圖片確認R/T+，產品規格已公開列示；新增規格及收入未分揭。",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "官方135與型號圖片確認R/T+，產品規格已公開列示；新增規格及收入未分揭。",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-AS-3EV",
+            "title": "AS-3EV",
+            "uses": "電動車專用胎",
+            "stage_evidence": "2025法說已上市，2026再增30%規格屬計畫；官方96列18–20吋與B/A評級，不當全部未上市",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "2025法說已上市，2026再增30%規格屬計畫；官方96列18–20吋與B/A評級，不當全部未上市",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-CVR-6",
+            "title": "CVR-6",
+            "uses": "復古賽車胎",
+            "stage_evidence": "法說稱2025已推出，具名客戶與收入未揭露",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "法說稱2025已推出，具名客戶與收入未揭露",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-world-pearl",
+            "title": "world-pearl",
+            "uses": "南榮世界明珠住宅/辦公",
+            "stage_evidence": "2025法說交屋圖為舊階段；2026Q3既有earnings查核為新基準，歷史已售265/67億不當2026當期認列",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "2025法說交屋圖為舊階段；2026Q3既有earnings查核為新基準，歷史已售265/67億不當2026當期認列",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-solar-xinfeng",
+            "title": "solar-xinfeng",
+            "uses": "新豐廠太陽能第三期",
+            "stage_evidence": "2025法說預計2026/1完成，未查驗完工實績，不當已完成",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "2025法說預計2026/1完成，未查驗完工實績，不當已完成",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          },
+          {
+            "project_id": "2101-digital-manufacturing",
+            "title": "digital-manufacturing",
+            "uses": "AI與自動化製造",
+            "stage_evidence": "年報述提升效率/控固定成本，無單案收益揭露，不當AI對外業務",
+            "named_customers": "未揭露",
+            "revenue_contribution": "未分案揭露，不視為0",
+            "commercial_timing": "年報述提升效率/控固定成本，無單案收益揭露，不當AI對外業務",
+            "sources": [
+              "2101-annual-2025",
+              "2101-call-20251211"
+            ],
+            "evidence_type": "公司揭露/公司計畫；解讀與缺漏明列"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2101-call-20251211",
+          "title": "2025/12/11法說",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/files/investors_stock_legal/1765441806396.pdf",
+          "published_at": "2025-12-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/call.pdf",
+          "file_sha256": "sha256:f81f8758c61a83511d7b0e3f256f348215f0afdbb9bf433e5586c6ce1620407a",
+          "read_scope": "2025/12/11法說；48頁文字已讀，19/20/22/24/44原圖核對"
+        },
+        {
+          "source_id": "2101-agm-2026",
+          "title": "115/5/26議事錄43頁中PDF1–8主議程及營業報告原圖",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://doc.twse.com.tw/server-java/t57sb01",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/agm-minutes.pdf",
+          "file_sha256": "sha256:899e35358e0f428e39f49a8187c16a096b6454094a47044a837f3c081f42a412",
+          "read_scope": "115/5/26議事錄43頁中PDF1–8主議程及營業報告原圖；非全冊"
+        },
+        {
+          "source_id": "2101-annual-2025",
+          "title": "PDF5–8、79–88產品/策略及供應鏈",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+          "file_sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+          "read_scope": "PDF5–8、79–88產品/策略及供應鏈"
+        },
+        {
+          "source_id": "2101-products",
+          "title": "特色及規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/135",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-135.html",
+          "file_sha256": "sha256:6282ae3a80235b949787cb9093ac4dc094a7a24e7f898ed8302d67fc974f6fc4",
+          "read_scope": "特色及規格；型號圖片核為R/T+"
+        },
+        {
+          "source_id": "2101-product-as3",
+          "title": "AS-3特色與規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/101",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-101.html",
+          "file_sha256": "sha256:c2a9db4a2d791a98760cc37af90dd3cf6ab79585d39e82e9a317883fc89abbd8",
+          "read_scope": "AS-3特色與規格"
+        },
+        {
+          "source_id": "2101-product-ev",
+          "title": "EV特色及18–20吋規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/96",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-96.html",
+          "file_sha256": "sha256:7e33f57786ed59c7924e95bbedf6da6a480cca9a48ac9d2554fc5b2f898c93cc",
+          "read_scope": "EV特色及18–20吋規格"
+        },
+        {
+          "source_id": "2101-product-nex1",
+          "title": "NEX-1特色及規格",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/product/detail/105",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-105.html",
+          "file_sha256": "sha256:02bca85b4273e624134d5068d535c479852f22615feade56413ae1ab06e734c3",
+          "read_scope": "NEX-1特色及規格"
+        },
+        {
+          "source_id": "2101-video-index",
+          "title": "114/12/11標記無法人提問，僅讀索引未聽影片",
+          "publisher": "南港輪胎/官方文件",
+          "url": "https://www.nankang-tyre.com/tw/investors/video",
+          "published_at": null,
+          "publication_missing_reason": "未核首次上傳日；不將會議日當發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/video.html",
+          "file_sha256": "sha256:4cfeb9cb50ffe7467dc699058140bce432dcb80be5b0a6fc9d809848de4cbff4",
+          "read_scope": "114/12/11標記無法人提問，僅讀索引未聽影片"
+        },
+        {
+          "source_id": "2101-latest-index",
+          "publisher": "公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1",
+          "published_at": null,
+          "publication_missing_reason": "索引無單一發布日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2101最新已開會及股東會索引_20261210.json",
+          "read_scope": "115年1–12月查找結果與114/12最新已開2025/12/11；MOPS檔210120260126M001與公司簡報SHA相同，不能將檔名當會議日"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2101最新完整基線_20261210_續查.json",
+      "research_completed_at": "2026-12-10T15:35:12.668971+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": true,
+      "publication_rationale": "承接舊任務補完剩餘章節；連同12/9業務/獲利完成所需範圍公開查找，未揭露明列，不列近期事件"
+    }
+  ],
+  "before_official_record": {
+    "name": "南港",
+    "reviewed_at": "2026-10-03",
+    "sources": {
+      "annual": {
+        "title": "2025 年度年報（民國 114 年，2026-03-28 刊印；第 1–3、78–79、97 頁）",
+        "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+        "publisher": "南港",
+        "published_at": "2026-03-28",
+        "accessed_at": "2026-10-03"
+      },
+      "2101-annual-2025": {
+        "title": "2025年報",
+        "publisher": "南港輪胎",
+        "url": "https://www.nankang-tyre.com/files/investors_shareholder_info/1781063361658.pdf",
+        "published_at": "2026-03-28",
+        "publication_missing_reason": null,
+        "accessed_at": "2026-12-09",
+        "source_evidence_file": "研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+        "file_sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+        "read_scope": "PDF5–8、79–88、98–108文字；年度表與新版季報交叉核對",
+        "supports": [
+          "business",
+          "earnings"
+        ]
+      },
+      "2101-q3-2026": {
+        "title": "2026第三季合併財報",
+        "publisher": "南港輪胎",
+        "url": "https://www.nankang-tyre.com/files/investors_financial_reports/1794807889923.pdf",
+        "published_at": null,
+        "publication_missing_reason": "財報核閱11/11非首次上傳日；未核首次發布日",
+        "accessed_at": "2026-12-09",
+        "source_evidence_file": "研究進度/來源留存/2026-12-09-公司原件/2101-q3.pdf",
+        "file_sha256": "sha256:193c4ca61736a35f931b82259ccf5101a63b966531e6738e7ba6e6ef5a6f24e3",
+        "read_scope": "PDF3–6、8–9、65–66原表影像；13–23、26–27、31–33、45文字",
+        "supports": [
+          "business",
+          "earnings"
+        ]
+      }
+    },
+    "business": {
+      "text": "南港本業為汽車、SUV、輕卡、機車與特殊用途輪胎，上游為天然/合成橡膠、碳黑、簾布及鋼絲，下游為新車廠、經銷商/代理商及替換胎市場；另透過南榮經營世界明珠房產，不能用合併營收直接代表輪胎需求。2025合併輪胎收入8272491仟元、房產159498仟元；汽車胎佔合併收入97.10%。母公司收入增加包含三角貿易接單由南港國際轉回台灣，非集團同幅銷量增加。\n年報稱新豐日設備產能2萬餘條、張家港最高1.8萬餘條，均非實際產量；年報所列2026母公司銷量560萬條、稼動率93%以上為公司計畫，未核實績。2025無進貨商超過10%，合併輪胎無單一客戶超過10%；2026前三季財報亦無單一客戶收入達合併10%。客戶未具名，不推定特定車廠。\n年報外銷94%文字與輪胎外銷87%、合併85.54%表格口徑不一致，採表格及分母揭露，不混為同一市占率。歐洲為重要輪胎市場；歷史2020全球排名不當最新排名。相似同業（研究判斷）：2105正新、2106建大均有輪胎製造及替換市場，可比原料、匯率、產品組合；但工廠區域與產品結構不同，南港房產交屋及泰豐權益法更不能套為純輪胎估值。",
+      "period": "2025年報及2026Q3；查閱2026-12-09",
+      "sources": [
+        "2101-annual-2025",
+        "2101-q3-2026"
+      ],
+      "scope": "partial_company_business_earnings",
+      "reviewed_at": "2026-12-09",
+      "whole_company_reviewed_at_update": false,
+      "limitations": [
+        "本批只完成業務與獲利段查核，不計整家公司完成。",
+        "新品固定項目、最新上市/客戶/收入、股東會及最新法說原件仍待核；全公司reviewed_at保留。",
+        "年報RD預計費用7500仟元與前期投入數差異未釐清，不據此預測。"
+      ],
+      "update_id": "research-20261209-2101-partial-v1-business"
+    },
+    "earnings": {
+      "text": "2026前三季合併收入17905498仟元，其中輪胎5514971仟元（去年同期6695339）、房地12385321仟元（去年同期0）、租賃5206仟元。營業利益5685697仟元、歸母淨利4198565仟元、EPS5.81元；Q3單季收入4855813仟元、歸母1257150仟元、EPS1.74。前三季開發建築部門營業利益5367142仟元，台灣輪胎292334、大陸輪胎虧21244、其他47465，均為部門營業損益，不是各部門歸母淨利。由虧轉盈不能歸因輪胎需求全面復甦。\n財報21頁指出歐洲對中國實施反傾銷調查使張家港產能大幅衰退，前三季認列資產減損742575仟元；這是2026前三季已認列歷史事項，非12/9新事件。權益法淨損144072仟元含南冠損156369、泰豐損5825等，與自有輪胎營業損益分開。泰豐持股31.43%僅重大影響、不具控制，採權益法而非全額合併；其不動產公允價值調整與母公司投資帳面不可當現金或輪胎營收。\n前三季營業現金淨流入7156063仟元，含存貨、預收款與工程結算變動，非單靠本業利潤；投資淨流入3591256含其他金融資產減少3931191，非產品收入；償還長借9445276、股利938670仟元。9月底現金2000003、待售房地21193796、合約負債7809411；世界明珠聯貸4485174仟元列一年內到期，116/3/26到期且須維持南榮51%以上及控制力。未計算精確淨負債。\n待售房地1198723仟元轉自用資產、3359441仟元轉投資性不動產，是用途重分類而非房屋全已賣出。已簽預售合約14855550及已收7805341仟元均含稅，不能加上過去累計銷售或當全額當期營收。2025房產收入大降與2026交屋回升須按期間區分。",
+      "period": "2025年報及2026Q3；查閱2026-12-09",
+      "sources": [
+        "2101-annual-2025",
+        "2101-q3-2026"
+      ],
+      "scope": "partial_company_business_earnings",
+      "reviewed_at": "2026-12-09",
+      "whole_company_reviewed_at_update": false,
+      "limitations": [
+        "本批只完成業務與獲利段查核，不計整家公司完成。",
+        "新品固定項目、最新上市/客戶/收入、股東會及最新法說原件仍待核；全公司reviewed_at保留。",
+        "年報RD預計費用7500仟元與前期投入數差異未釐清，不據此預測。"
+      ],
+      "update_id": "research-20261209-2101-partial-v1-earnings"
+    },
+    "transition": {
+      "text": "輪胎業務朝節能、電動車及較高附加價值產品發展，同時改善製程自動化、良率與固定成本。房產開發則形成不同於輪胎的收入認列節奏。研究判讀為輪胎升級與資產開發並行；公司宣稱的效率改善須再對照獲利，不能僅靠新品或接單推定。",
+      "period": "2025 回顧／2026 經營方向",
+      "sources": [
+        "annual"
+      ]
+    },
+    "developments": {
+      "text": "年報規劃 2026 推出歐洲全季胎 AW-9、日本雪胎 AW-1 EVO、北美競技胎 CR-SR，並擴充 SUV 與性能胎系列。這些為產品計畫，尚未補查上市及貢獻。世界明珠房產累計銷售金額也不等於 2025 當年認列營收，仍須逐期核對交屋與收入。",
+      "period": "2026 新品計畫／2025 房產說明",
+      "sources": [
+        "annual"
+      ]
+    },
+    "limitations": [
+      "僅完成公司業務與獲利來源兩章及2026Q3原件核對，非整家公司查找完成。",
+      "新品固定項目、股東會、最新法說與商用狀態仍待續查；2023及各輪胎產品獲利缺漏保留。"
+    ],
+    "partial_research": {
+      "status": "partial_company",
+      "completed_sections": [
+        "business",
+        "earnings"
+      ],
+      "remaining_sections": [
+        "transition",
+        "developments"
+      ],
+      "batch_id": "research-20261209-2101-partial-v1",
+      "reviewed_at": "2026-12-09",
+      "whole_company_count": 0
+    }
+  },
+  "before_overview_sha256": "sha256:12dfe5e2f7c7a17a6d42c7006be1ef76f7fb0ee9c37786f77fd362a4550e4563",
+  "adopted_record_sha256": "sha256:0433f7da975ccbc5cd41423bdc10f1a9c86c4e9086c2784e3396a219d30e31ae",
+  "source_evidence_verification": {
+    "2101-call-20251211": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/call.pdf",
+      "sha256": "sha256:f81f8758c61a83511d7b0e3f256f348215f0afdbb9bf433e5586c6ce1620407a",
+      "declared_hash_matched": true
+    },
+    "2101-agm-2026": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/agm-minutes.pdf",
+      "sha256": "sha256:899e35358e0f428e39f49a8187c16a096b6454094a47044a837f3c081f42a412",
+      "declared_hash_matched": true
+    },
+    "2101-annual-2025-completion-20261210": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-公司原件/2101-annual.pdf",
+      "sha256": "sha256:56e2cf75a02ee36f778bba31d51574c2a85927b75efd919f74f1078ff127eb84",
+      "declared_hash_matched": true
+    },
+    "2101-products": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-135.html",
+      "sha256": "sha256:6282ae3a80235b949787cb9093ac4dc094a7a24e7f898ed8302d67fc974f6fc4",
+      "declared_hash_matched": true
+    },
+    "2101-product-as3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-101.html",
+      "sha256": "sha256:c2a9db4a2d791a98760cc37af90dd3cf6ab79585d39e82e9a317883fc89abbd8",
+      "declared_hash_matched": true
+    },
+    "2101-product-ev": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-96.html",
+      "sha256": "sha256:7e33f57786ed59c7924e95bbedf6da6a480cca9a48ac9d2554fc5b2f898c93cc",
+      "declared_hash_matched": true
+    },
+    "2101-product-nex1": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/product-105.html",
+      "sha256": "sha256:02bca85b4273e624134d5068d535c479852f22615feade56413ae1ab06e734c3",
+      "declared_hash_matched": true
+    },
+    "2101-video-index": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/video.html",
+      "sha256": "sha256:4cfeb9cb50ffe7467dc699058140bce432dcb80be5b0a6fc9d809848de4cbff4",
+      "declared_hash_matched": true
+    },
+    "2101-latest-index": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2101最新已開會及股東會索引_20261210.json",
+      "sha256": "sha256:1453ee2cd2aa89dfb3508ff16c149cd91f8259476000f8b7c0d46b0a397ce302",
+      "declared_hash_matched": false
+    }
+  },
+  "publication_source_id_mapping": {
+    "2101-call-20251211": "2101-call-20251211",
+    "2101-agm-2026": "2101-agm-2026",
+    "2101-annual-2025": "2101-annual-2025-completion-20261210",
+    "2101-products": "2101-products",
+    "2101-product-as3": "2101-product-as3",
+    "2101-product-ev": "2101-product-ev",
+    "2101-product-nex1": "2101-product-nex1",
+    "2101-video-index": "2101-video-index",
+    "2101-latest-index": "2101-latest-index"
+  },
+  "adoption_rules": {
+    "dependency_published_verified": "research-20261209-2101-partial-v1",
+    "business_earnings_preserved_verbatim": true,
+    "company_reviewed_at_preserved": true,
+    "partial_scope_resolved_by_followup": true,
+    "project_ids": [
+      "2101-AW-9",
+      "2101-AT-PRO",
+      "2101-AW-1EVO",
+      "2101-CRS-R",
+      "2101-NEX-1",
+      "2101-AS-3",
+      "2101-RT-plus",
+      "2101-AS-3EV",
+      "2101-CVR-6",
+      "2101-world-pearl",
+      "2101-solar-xinfeng",
+      "2101-digital-manufacturing"
+    ],
+    "project_count": 12,
+    "whole_company_count": 1,
+    "today_new_count": 0,
+    "carryover_count": 1,
+    "origin_date": "2026-11-01",
+    "historical_not_recent_event": true,
+    "no_recent_meeting_or_event_card_added": true,
+    "global_cutoff_not_advanced": true
+  },
+  "publication_metadata_normalizations": [
+    {
+      "source_id": "2101-latest-index",
+      "field": "title",
+      "original": null,
+      "published": "南港官方最新法說及股東會來源索引查找紀錄",
+      "reason": "補來源列表識別名稱，非新增研究判斷。"
+    }
+  ],
+  "meeting_file_identity_verification": {
+    "company_pdf": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/call.pdf",
+    "mops_pdf": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2101/call-mops.pdf",
+    "sha256": "sha256:f81f8758c61a83511d7b0e3f256f348215f0afdbb9bf433e5586c6ce1620407a",
+    "byte_identical": true,
+    "document_meeting_date": "2025-12-11",
+    "filename_not_used_as_meeting_date": true
+  }
+}
