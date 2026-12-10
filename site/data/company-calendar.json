@@ -644,7 +644,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "1512.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-11",
+        "description": "本公司受邀參加中國信託綜合證券股份有限公司舉辦之法人說明會",
+        "end_date": "2026-12-11",
+        "kind": "法說會",
+        "location": "線上法說會",
+        "name": "瑞利",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "1512.TW",
+        "time": "09:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -5177,7 +5188,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "6405.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-11",
+        "description": "受邀參加凱基證券舉辦之線上法說會，說明本公司營運狀況。",
+        "end_date": "2026-12-11",
+        "kind": "法說會",
+        "location": "線上法說會",
+        "name": "悅城",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "6405.TW",
+        "time": "14:30"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -26913,6 +26935,18 @@
     {
       "cancelled": false,
       "date": "2026-12-11",
+      "description": "本公司受邀參加中國信託綜合證券股份有限公司舉辦之法人說明會",
+      "end_date": "2026-12-11",
+      "kind": "法說會",
+      "location": "線上法說會",
+      "name": "瑞利",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "1512.TW",
+      "time": "09:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-11",
       "description": "公司簡報及營運狀況說明。",
       "end_date": "2026-12-11",
       "kind": "法說會",
@@ -27153,6 +27187,18 @@
     {
       "cancelled": false,
       "date": "2026-12-11",
+      "description": "受邀參加凱基證券舉辦之線上法說會，說明本公司營運狀況。",
+      "end_date": "2026-12-11",
+      "kind": "法說會",
+      "location": "線上法說會",
+      "name": "悅城",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "6405.TW",
+      "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-11",
       "description": "公司營運情形及未來展望之線上法人說明會",
       "end_date": "2026-12-11",
       "kind": "法說會",
@@ -27317,6 +27363,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "6168.TW",
       "time": "15:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-15",
+      "description": "本公司將於2026/12/15參加兆豐金舉辦之\"2026Q4投資論壇\"，就本公司已公布之經營績效等相關資訊做說明。",
+      "end_date": "2026-12-15",
+      "kind": "法說會",
+      "location": "兆豐金證券總公司(台北市中正區忠孝東路二段95號13F)",
+      "name": "聯茂",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "6213.TW",
+      "time": "14:50"
     },
     {
       "cancelled": false,
@@ -75938,5 +75996,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2026-12-10T15:20:07+08:00"
+  "updated_at": "2026-12-10T15:53:01+08:00"
 }
