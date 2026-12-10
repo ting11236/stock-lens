@@ -1,0 +1,795 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261210-2103-v1",
+    "ready": true,
+    "created_at": "2026-12-10T15:09:10.806893+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 4,
+    "updates_sha256": "sha256:ea34afb28117ff1a9e59cde090bbc43944c420af46f044c68c929f464f56d862",
+    "work_type": "backfill",
+    "whole_company_count": 1,
+    "partial_company": false,
+    "validation": {
+      "official_sources_read": true,
+      "financial_tables_viewed": true,
+      "baseline_verified": true,
+      "historical_not_recent_event": true,
+      "company_lookup_completed_with_disclosed_gaps": true,
+      "actual_QA_not_claimed": true
+    },
+    "publication_status": "pending_website_adoption"
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261210-2103-v1-business",
+      "task_id": "daily-backfill-20261210-min1",
+      "project_id": "2103-company-research",
+      "origin_date": "2026-12-10",
+      "company_code": "2103",
+      "company_name": "台橡",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "business",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:89eb2085424644167cae9fcb3be9bb755adc64dd017995801dd3dcb2ae5a5b99",
+      "old_content": null,
+      "new_content": {
+        "text": "台橡供應E-SBR乳化丁苯橡膠、S-SBR溶液丁苯橡膠、BR聚丁二烯橡膠、SBC/TPE及調配應用材料。E-SBR用於輪胎、鞋材、輸送帶與膠管；S-SBR用於低滾阻及高性能輪胎；BR亦供耐衝擊塑膠改質與鞋材。SBC/TPE延伸黏著劑、塑料改質、薄膜、醫療材料及瀝青，調配材料延伸線纜、鞋用發泡、嬰幼兒用品與工具包覆。不能把合成橡膠部門收入全部當成輪胎用途。\n2025收入36,472,948仟元，合成橡膠部門35,808,259仟元約98%，非合成部門664,689仟元；主要處於上游單體與下游輪胎/橡塑加工、黏著劑及醫材製造商之間。丁二烯來源含中油、6505台塑石化及進口；苯乙烯來源含1310台苯、1326台化及1312國喬，這些是供應鏈關係，非直接同業。2025合成橡膠銷售606,386噸、應用材料9,169噸。年報援引IISRP容量排名第七，屬公司引用之產能排序，不等同營收市占。\n年報近兩年無單一進貨商或客戶達10%；未揭露具名輪胎或醫材客戶，不推定特定國際大廠。亞洲為重要市場，另服務美洲及歐洲。相似同業2108南帝（研究判斷）：同有合成橡膠及TPE、原料與客戶認證機制可比較；但南帝含NBR/SBR乳膠與手套應用，台橡乾式輪胎橡膠及SBC結構不同，不能套同一獲利倍數。",
+        "period": "2025年報、2026股東會及2026Q3/11月法說",
+        "sources": [
+          "2103-call",
+          "2103-summary",
+          "2103-q3",
+          "2103-annual",
+          "2103-agm",
+          "2108-peer",
+          "2103-20261209-intragroup"
+        ],
+        "reviewed_at": "2026-12-10",
+        "scope": "company_required_lookup_completed_with_disclosed_gaps",
+        "limitations": [
+          "非全冊逐頁審計；閱讀範圍逐件列明",
+          "未取得獨立實際Q&A逐字稿；法說摘要不可替代問答",
+          "新案分案收入、具名客戶與多數商用日期未揭露",
+          "已核12/9 Trimurti分派10,269,191美元四則；子公司盈餘分派不作合併新增營收/新產品貢獻，不新增公共重大事件。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2103-call",
+          "title": "2026/11/11法說簡報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-TSRC-Investor-Conference-PPT-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/call.pdf",
+          "file_sha256": "sha256:c77a33409988b24111788bf65e1fa9756a62570a340ef2423f51fb54e9c92901",
+          "read_scope": "PDF6–8、11–14、16、19及免責/議程；財務與項目原表影像核對"
+        },
+        {
+          "source_id": "2103-summary",
+          "title": "2026/11/11法說摘要",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-Investor-Conference-Summary-Statement-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/summary.pdf",
+          "file_sha256": "sha256:664b178a4690eb1de99872abda69384f56b0067fef2d567e1fd36786af406414",
+          "read_scope": "全1頁；是摘要，非實際Q&A逐字稿"
+        },
+        {
+          "source_id": "2103-q3",
+          "title": "2026Q3合併財報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2026Q3%E5%AD%A3%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/q3.pdf",
+          "file_sha256": "sha256:2e24c8e3999d7bbee9b74fdac2070cc26530ad54a65f038525a16e63764e5a41",
+          "read_scope": "PDF3–4、6、8–9、19–22、37、46–47、49；部門表影像核對",
+          "official_listing_at": "2026-11-06T15:43:59+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-annual",
+          "title": "2025年報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/05/2025%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/annual.pdf",
+          "file_sha256": "sha256:3d104d2e971f94760e29786c16cb85d3b7a729b23890070bbdff25f31f336bb3",
+          "read_scope": "PDF67–72、75–76；73僅部分，不聲稱全冊閱讀",
+          "official_listing_at": "2026-05-08T14:01:55+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-agm",
+          "title": "2026股東會議事錄",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/06/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/agm.pdf",
+          "file_sha256": "sha256:3b86ee5eeac211427b02e0de2103a1a3ae31e56f05fa514f82e971ced532fa43",
+          "read_scope": "PDF1–3掃描主議程影像；4–7營業報告及年度報表",
+          "official_listing_at": "2026-06-05T14:58:32+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2108-peer",
+          "title": "南帝主要營業概況",
+          "publisher": "南帝",
+          "url": "https://www.nantex.com.tw/index.php?id=318&index=4&lang=cht&option=module&task=pageinfo",
+          "published_at": null,
+          "publication_missing_reason": "頁面未標發布日",
+          "accessed_at": "2026-12-10",
+          "read_scope": "主要營業產品及用途表；僅用於同業比較"
+        },
+        {
+          "source_id": "2103-20261209-intragroup",
+          "title": "Trimurti股東臨時會及盈餘分派四則",
+          "publisher": "台橡/公開資訊觀測站",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "published_at": "2026-12-09",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-官方監看/區間公告及正文.json",
+          "read_scope": "event_key 2103.TW|2026-12-09|150322|1、150429|2、150447|3、150516|4四則完整正文"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261210_2103.json",
+      "research_completed_at": "2026-12-10T15:08:08.032896+08:00",
+      "whole_company_count": 1,
+      "whole_company_reviewed_at_update": true,
+      "publication_rationale": "歷史完整範圍補齊，不新增公告會議/重大訊息卡"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261210-2103-v1-earnings",
+      "task_id": "daily-backfill-20261210-min1",
+      "project_id": "2103-company-research",
+      "origin_date": "2026-12-10",
+      "company_code": "2103",
+      "company_name": "台橡",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:89eb2085424644167cae9fcb3be9bb755adc64dd017995801dd3dcb2ae5a5b99",
+      "old_content": null,
+      "new_content": {
+        "text": "數字均為官方原表仟元，未代網站計算TTM或淨負債。2026前三季合併營收33,028,574、毛利4,908,477、營業利益2,859,722、業外734,848、稅前3,594,570。合併總淨利2,307,535，歸母2,082,497、非控制225,038；EPS2.52。Q3單季營收10,816,508、營業利益397,393、合併總淨利255,343、歸母215,886、EPS0.26。法說列2,082百萬元淨利應依季報辨識為歸母，不是總淨利。2025全年歸母448,455、EPS0.54，不與2026九個月直接當全年增幅。\n九個月部門外部收入合成橡膠32,437,036、非合成591,538；部門損益3,500,852、-12,622及其他106,340合計為稅前利益，不能稱各部門營業利益或歸母。業外含權益法683,631（去年406,756）、利息109,216、股利152,651，並扣財務成本302,661。印度ISRPL持股50%採權益法，法說認列利益約586百萬元；阿朗台橡50%認列約98百萬元，不能把兩公司全額營收/淨利併加集團。\n營業現金流1,697,126，購置設備支付2,656,755，融資流入1,738,223，匯率效果581,933，期末現金9,024,205；現金增加不全是自由現金流。申華搬遷補償合約人民幣479,677仟元，累計收款新台幣1,936,450仟元；扣舊資產等後遞延依相關資產年限攤認，前三季利益72,661、Q3為18,170，非全額一次營收，亦不可與當期補償收現205,953混同。未認列設備/廠房承諾1,359,984，與當期設備付款不同。\n11/5季報為核閱：部分非重要子公司及權益法投資財報未經核閱，核閱報告說明相關範圍限制；不能稱完整無保留年度查核。獲利仍受原料價差、匯率、產品組合、稼動率及合資事業影響，不能全歸因新產品。",
+        "period": "2025年報、2026股東會及2026Q3/11月法說",
+        "sources": [
+          "2103-call",
+          "2103-summary",
+          "2103-q3",
+          "2103-annual",
+          "2103-agm",
+          "2108-peer",
+          "2103-20261209-intragroup"
+        ],
+        "reviewed_at": "2026-12-10",
+        "scope": "company_required_lookup_completed_with_disclosed_gaps",
+        "limitations": [
+          "非全冊逐頁審計；閱讀範圍逐件列明",
+          "未取得獨立實際Q&A逐字稿；法說摘要不可替代問答",
+          "新案分案收入、具名客戶與多數商用日期未揭露",
+          "已核12/9 Trimurti分派10,269,191美元四則；子公司盈餘分派不作合併新增營收/新產品貢獻，不新增公共重大事件。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2103-call",
+          "title": "2026/11/11法說簡報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-TSRC-Investor-Conference-PPT-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/call.pdf",
+          "file_sha256": "sha256:c77a33409988b24111788bf65e1fa9756a62570a340ef2423f51fb54e9c92901",
+          "read_scope": "PDF6–8、11–14、16、19及免責/議程；財務與項目原表影像核對"
+        },
+        {
+          "source_id": "2103-summary",
+          "title": "2026/11/11法說摘要",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-Investor-Conference-Summary-Statement-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/summary.pdf",
+          "file_sha256": "sha256:664b178a4690eb1de99872abda69384f56b0067fef2d567e1fd36786af406414",
+          "read_scope": "全1頁；是摘要，非實際Q&A逐字稿"
+        },
+        {
+          "source_id": "2103-q3",
+          "title": "2026Q3合併財報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2026Q3%E5%AD%A3%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/q3.pdf",
+          "file_sha256": "sha256:2e24c8e3999d7bbee9b74fdac2070cc26530ad54a65f038525a16e63764e5a41",
+          "read_scope": "PDF3–4、6、8–9、19–22、37、46–47、49；部門表影像核對",
+          "official_listing_at": "2026-11-06T15:43:59+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-annual",
+          "title": "2025年報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/05/2025%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/annual.pdf",
+          "file_sha256": "sha256:3d104d2e971f94760e29786c16cb85d3b7a729b23890070bbdff25f31f336bb3",
+          "read_scope": "PDF67–72、75–76；73僅部分，不聲稱全冊閱讀",
+          "official_listing_at": "2026-05-08T14:01:55+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-agm",
+          "title": "2026股東會議事錄",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/06/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/agm.pdf",
+          "file_sha256": "sha256:3b86ee5eeac211427b02e0de2103a1a3ae31e56f05fa514f82e971ced532fa43",
+          "read_scope": "PDF1–3掃描主議程影像；4–7營業報告及年度報表",
+          "official_listing_at": "2026-06-05T14:58:32+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2108-peer",
+          "title": "南帝主要營業概況",
+          "publisher": "南帝",
+          "url": "https://www.nantex.com.tw/index.php?id=318&index=4&lang=cht&option=module&task=pageinfo",
+          "published_at": null,
+          "publication_missing_reason": "頁面未標發布日",
+          "accessed_at": "2026-12-10",
+          "read_scope": "主要營業產品及用途表；僅用於同業比較"
+        },
+        {
+          "source_id": "2103-20261209-intragroup",
+          "title": "Trimurti股東臨時會及盈餘分派四則",
+          "publisher": "台橡/公開資訊觀測站",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "published_at": "2026-12-09",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-官方監看/區間公告及正文.json",
+          "read_scope": "event_key 2103.TW|2026-12-09|150322|1、150429|2、150447|3、150516|4四則完整正文"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261210_2103.json",
+      "research_completed_at": "2026-12-10T15:08:08.032896+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": true,
+      "publication_rationale": "歷史完整範圍補齊，不新增公告會議/重大訊息卡"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261210-2103-v1-transition",
+      "task_id": "daily-backfill-20261210-min1",
+      "project_id": "2103-company-research",
+      "origin_date": "2026-12-10",
+      "company_code": "2103",
+      "company_name": "台橡",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "transition",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:89eb2085424644167cae9fcb3be9bb755adc64dd017995801dd3dcb2ae5a5b99",
+      "old_content": null,
+      "new_content": {
+        "text": "公司由標準合成橡膠延伸高值S-SBR、SEBS/SIS等SBC與醫療/循環材料，屬既有材料能力延伸，不是已轉成純醫療或電池公司。11/11簡報與摘要對2026下半年及2027仍保守：供給過剩、需求偏弱、油價及通膨成本、關稅與貿易重整影響；醫療、綠色/電動車輪胎及利基應用為成長方向。最新說法優先於年初展望，不由九個月獲利推算2027EPS。\n申華E-SBR新廠已於2025商轉，現階段重點為生產穩定與效率；S-SBR新線仍施工及客戶驗證，公司規劃2027商用，兩案不可混寫為已完工貢獻。醫療第一代調配料已有量產穩供，醫療導管新配方仍研發；循環TPE取得商業訂單不等於全部環保產品已大量營收。具體案見固定項目。\n合理查找年報、股東會主議程/營業報告、最新法說簡報與官方摘要及Q3後，未取得各新案具名客戶、分案收入/獲利、完整商用時間及可核對法人金額財測，列為來源未揭露而非零貢獻。簡報Q&A佔位頁不是實際問答；未取得獨立逐字稿，不冒稱已讀。",
+        "period": "2025年報、2026股東會及2026Q3/11月法說",
+        "sources": [
+          "2103-call",
+          "2103-summary",
+          "2103-q3",
+          "2103-annual",
+          "2103-agm",
+          "2108-peer",
+          "2103-20261209-intragroup"
+        ],
+        "reviewed_at": "2026-12-10",
+        "scope": "company_required_lookup_completed_with_disclosed_gaps",
+        "limitations": [
+          "非全冊逐頁審計；閱讀範圍逐件列明",
+          "未取得獨立實際Q&A逐字稿；法說摘要不可替代問答",
+          "新案分案收入、具名客戶與多數商用日期未揭露",
+          "已核12/9 Trimurti分派10,269,191美元四則；子公司盈餘分派不作合併新增營收/新產品貢獻，不新增公共重大事件。"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2103-call",
+          "title": "2026/11/11法說簡報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-TSRC-Investor-Conference-PPT-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/call.pdf",
+          "file_sha256": "sha256:c77a33409988b24111788bf65e1fa9756a62570a340ef2423f51fb54e9c92901",
+          "read_scope": "PDF6–8、11–14、16、19及免責/議程；財務與項目原表影像核對"
+        },
+        {
+          "source_id": "2103-summary",
+          "title": "2026/11/11法說摘要",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-Investor-Conference-Summary-Statement-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/summary.pdf",
+          "file_sha256": "sha256:664b178a4690eb1de99872abda69384f56b0067fef2d567e1fd36786af406414",
+          "read_scope": "全1頁；是摘要，非實際Q&A逐字稿"
+        },
+        {
+          "source_id": "2103-q3",
+          "title": "2026Q3合併財報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2026Q3%E5%AD%A3%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/q3.pdf",
+          "file_sha256": "sha256:2e24c8e3999d7bbee9b74fdac2070cc26530ad54a65f038525a16e63764e5a41",
+          "read_scope": "PDF3–4、6、8–9、19–22、37、46–47、49；部門表影像核對",
+          "official_listing_at": "2026-11-06T15:43:59+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-annual",
+          "title": "2025年報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/05/2025%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/annual.pdf",
+          "file_sha256": "sha256:3d104d2e971f94760e29786c16cb85d3b7a729b23890070bbdff25f31f336bb3",
+          "read_scope": "PDF67–72、75–76；73僅部分，不聲稱全冊閱讀",
+          "official_listing_at": "2026-05-08T14:01:55+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-agm",
+          "title": "2026股東會議事錄",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/06/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/agm.pdf",
+          "file_sha256": "sha256:3b86ee5eeac211427b02e0de2103a1a3ae31e56f05fa514f82e971ced532fa43",
+          "read_scope": "PDF1–3掃描主議程影像；4–7營業報告及年度報表",
+          "official_listing_at": "2026-06-05T14:58:32+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2108-peer",
+          "title": "南帝主要營業概況",
+          "publisher": "南帝",
+          "url": "https://www.nantex.com.tw/index.php?id=318&index=4&lang=cht&option=module&task=pageinfo",
+          "published_at": null,
+          "publication_missing_reason": "頁面未標發布日",
+          "accessed_at": "2026-12-10",
+          "read_scope": "主要營業產品及用途表；僅用於同業比較"
+        },
+        {
+          "source_id": "2103-20261209-intragroup",
+          "title": "Trimurti股東臨時會及盈餘分派四則",
+          "publisher": "台橡/公開資訊觀測站",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "published_at": "2026-12-09",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-官方監看/區間公告及正文.json",
+          "read_scope": "event_key 2103.TW|2026-12-09|150322|1、150429|2、150447|3、150516|4四則完整正文"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261210_2103.json",
+      "research_completed_at": "2026-12-10T15:08:08.032896+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": true,
+      "publication_rationale": "歷史完整範圍補齊，不新增公告會議/重大訊息卡"
+    },
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261210-2103-v1-developments",
+      "task_id": "daily-backfill-20261210-min1",
+      "project_id": "2103-company-research",
+      "origin_date": "2026-12-10",
+      "company_code": "2103",
+      "company_name": "台橡",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:89eb2085424644167cae9fcb3be9bb755adc64dd017995801dd3dcb2ae5a5b99",
+      "old_content": null,
+      "new_content": {
+        "text": "固定項目逐案列示用途、客戶類型、階段、時間及收入缺漏；歷史補齊不列近期重大訊息。",
+        "period": "2025年報、2026股東會及2026Q3/11月法說",
+        "sources": [
+          "2103-call",
+          "2103-summary",
+          "2103-q3",
+          "2103-annual",
+          "2103-agm",
+          "2108-peer",
+          "2103-20261209-intragroup"
+        ],
+        "reviewed_at": "2026-12-10",
+        "scope": "company_required_lookup_completed_with_disclosed_gaps",
+        "limitations": [
+          "非全冊逐頁審計；閱讀範圍逐件列明",
+          "未取得獨立實際Q&A逐字稿；法說摘要不可替代問答",
+          "新案分案收入、具名客戶與多數商用日期未揭露",
+          "已核12/9 Trimurti分派10,269,191美元四則；子公司盈餘分派不作合併新增營收/新產品貢獻，不新增公共重大事件。"
+        ],
+        "projects": [
+          {
+            "project_id": "2103-esbr-shenhua",
+            "title": "申華E-SBR新廠",
+            "uses_and_customers": "輪胎、鞋材及工業橡膠加工客戶",
+            "status": "2025已商轉；最新重點穩定生產及效率",
+            "commercial_timing": "2025已商用",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-ssbr-line",
+            "title": "S-SBR新線",
+            "uses_and_customers": "低滾阻、高性能輪胎製造商",
+            "status": "施工里程碑推進及客戶驗證",
+            "commercial_timing": "公司預估2027商用，未核實績",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-ssbr-generation",
+            "title": "新世代S-SBR/Li-BR",
+            "uses_and_customers": "國際輪胎客戶",
+            "status": "第三代商業化；第四代仍客戶驗證/廠試",
+            "commercial_timing": "第四代未揭露商用日",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-ev-tire",
+            "title": "電動車輪胎材料",
+            "uses_and_customers": "夏季、冬季、全季輪胎",
+            "status": "研發滾阻、濕抓及耐磨平衡",
+            "commercial_timing": "未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-circular-rubber",
+            "title": "生質/循環E-SBR及BR",
+            "uses_and_customers": "重視循環原料之國際橡膠客戶",
+            "status": "年報述ISCC+材料經客戶審查認證",
+            "commercial_timing": "個別商用日未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-medical-blend",
+            "title": "第一代醫療調配料",
+            "uses_and_customers": "非PVC瓶塞、墊片等醫材客戶",
+            "status": "已量產穩定供應",
+            "commercial_timing": "已商用，精確起日未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-medical-tube",
+            "title": "醫療導管新配方",
+            "uses_and_customers": "需耐折及溶劑黏接之導管客戶",
+            "status": "持續材料開發/驗證",
+            "commercial_timing": "未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-uv-adhesive",
+            "title": "UV交聯SBC",
+            "uses_and_customers": "高耐熱、高剪切膠帶/黏著劑客戶",
+            "status": "年報列開發及應用推進",
+            "commercial_timing": "未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-cable-gel",
+            "title": "線纜填充膠",
+            "uses_and_customers": "線纜材料加工客戶",
+            "status": "雙嵌段材料改善黏度與滲油性能",
+            "commercial_timing": "未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-us-sbc",
+            "title": "美國高乙烯基SBS/SIS製程",
+            "uses_and_customers": "SBC下游加工客戶",
+            "status": "年報述建立廠內製程",
+            "commercial_timing": "個別產品商用日未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-rtpe",
+            "title": "rTPE再生材料",
+            "uses_and_customers": "有再生成分要求之塑料加工客戶",
+            "status": "GRS再生材料已有商業訂單",
+            "commercial_timing": "已商用，精確起日未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-film",
+            "title": "功能薄膜材料",
+            "uses_and_customers": "低溫耐衝薄膜應用客戶",
+            "status": "年報述銷售成長",
+            "commercial_timing": "已有銷售",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          },
+          {
+            "project_id": "2103-emerging",
+            "title": "油品黏度改質/電子/電池材料",
+            "uses_and_customers": "相關材料開發客戶",
+            "status": "最新法說列拓展高值應用；未證實各案量產",
+            "commercial_timing": "未揭露",
+            "revenue_contribution": "未分案揭露金額或占比；不得視為0",
+            "forecast_type": "公司揭露/公司規劃，非研究人員業績保證",
+            "sources": [
+              "2103-annual",
+              "2103-call"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2103-call",
+          "title": "2026/11/11法說簡報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-TSRC-Investor-Conference-PPT-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/call.pdf",
+          "file_sha256": "sha256:c77a33409988b24111788bf65e1fa9756a62570a340ef2423f51fb54e9c92901",
+          "read_scope": "PDF6–8、11–14、16、19及免責/議程；財務與項目原表影像核對"
+        },
+        {
+          "source_id": "2103-summary",
+          "title": "2026/11/11法說摘要",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2H2026-Investor-Conference-Summary-Statement-CN-final.pdf",
+          "published_at": "2026-11-11",
+          "publication_missing_reason": null,
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/summary.pdf",
+          "file_sha256": "sha256:664b178a4690eb1de99872abda69384f56b0067fef2d567e1fd36786af406414",
+          "read_scope": "全1頁；是摘要，非實際Q&A逐字稿"
+        },
+        {
+          "source_id": "2103-q3",
+          "title": "2026Q3合併財報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/11/2026Q3%E5%AD%A3%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/q3.pdf",
+          "file_sha256": "sha256:2e24c8e3999d7bbee9b74fdac2070cc26530ad54a65f038525a16e63764e5a41",
+          "read_scope": "PDF3–4、6、8–9、19–22、37、46–47、49；部門表影像核對",
+          "official_listing_at": "2026-11-06T15:43:59+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-annual",
+          "title": "2025年報",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/05/2025%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/annual.pdf",
+          "file_sha256": "sha256:3d104d2e971f94760e29786c16cb85d3b7a729b23890070bbdff25f31f336bb3",
+          "read_scope": "PDF67–72、75–76；73僅部分，不聲稱全冊閱讀",
+          "official_listing_at": "2026-05-08T14:01:55+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2103-agm",
+          "title": "2026股東會議事錄",
+          "publisher": "台橡",
+          "url": "https://www.tsrc.com.tw/app/uploads/2026/06/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+          "published_at": null,
+          "publication_missing_reason": "官方索引上傳時間另列official_listing_at；公司網站原件發布日未標，不將會議/核閱日當上傳日",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/agm.pdf",
+          "file_sha256": "sha256:3b86ee5eeac211427b02e0de2103a1a3ae31e56f05fa514f82e971ced532fa43",
+          "read_scope": "PDF1–3掃描主議程影像；4–7營業報告及年度報表",
+          "official_listing_at": "2026-06-05T14:58:32+08:00",
+          "listing_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/2103最新已開會文件與Q3索引_20261210.json"
+        },
+        {
+          "source_id": "2108-peer",
+          "title": "南帝主要營業概況",
+          "publisher": "南帝",
+          "url": "https://www.nantex.com.tw/index.php?id=318&index=4&lang=cht&option=module&task=pageinfo",
+          "published_at": null,
+          "publication_missing_reason": "頁面未標發布日",
+          "accessed_at": "2026-12-10",
+          "read_scope": "主要營業產品及用途表；僅用於同業比較"
+        },
+        {
+          "source_id": "2103-20261209-intragroup",
+          "title": "Trimurti股東臨時會及盈餘分派四則",
+          "publisher": "台橡/公開資訊觀測站",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "published_at": "2026-12-09",
+          "accessed_at": "2026-12-10",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-官方監看/區間公告及正文.json",
+          "read_scope": "event_key 2103.TW|2026-12-09|150322|1、150429|2、150447|3、150516|4四則完整正文"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261210_2103.json",
+      "research_completed_at": "2026-12-10T15:08:08.032896+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": true,
+      "publication_rationale": "歷史完整範圍補齊，不新增公告會議/重大訊息卡"
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:89eb2085424644167cae9fcb3be9bb755adc64dd017995801dd3dcb2ae5a5b99",
+  "adopted_record_sha256": "sha256:d94abd0c99f16799d176bbe8ef4c41821542080369e95223765c95bb7c948897",
+  "source_evidence_verification": {
+    "2103-call": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/call.pdf",
+      "sha256": "sha256:c77a33409988b24111788bf65e1fa9756a62570a340ef2423f51fb54e9c92901",
+      "declared_hash_matched": true
+    },
+    "2103-summary": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/summary.pdf",
+      "sha256": "sha256:664b178a4690eb1de99872abda69384f56b0067fef2d567e1fd36786af406414",
+      "declared_hash_matched": true
+    },
+    "2103-q3": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/q3.pdf",
+      "sha256": "sha256:2e24c8e3999d7bbee9b74fdac2070cc26530ad54a65f038525a16e63764e5a41",
+      "declared_hash_matched": true
+    },
+    "2103-annual": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/annual.pdf",
+      "sha256": "sha256:3d104d2e971f94760e29786c16cb85d3b7a729b23890070bbdff25f31f336bb3",
+      "declared_hash_matched": true
+    },
+    "2103-agm": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-2103/agm.pdf",
+      "sha256": "sha256:3b86ee5eeac211427b02e0de2103a1a3ae31e56f05fa514f82e971ced532fa43",
+      "declared_hash_matched": true
+    },
+    "2108-peer": {
+      "verification": "official_source_metadata_no_local_hash"
+    },
+    "2103-20261209-intragroup": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-10-官方監看/區間公告及正文.json",
+      "sha256": "sha256:4e0a635796bf7310e41f989dae1dc457466b4b04caa493b89c59a0cdef129f74",
+      "declared_hash_matched": false,
+      "official_event_keys_verified": [
+        "2103.TW|2026-12-09|150322|1",
+        "2103.TW|2026-12-09|150429|2",
+        "2103.TW|2026-12-09|150447|3",
+        "2103.TW|2026-12-09|150516|4"
+      ]
+    }
+  },
+  "adoption_rules": {
+    "project_ids": [
+      "2103-esbr-shenhua",
+      "2103-ssbr-line",
+      "2103-ssbr-generation",
+      "2103-ev-tire",
+      "2103-circular-rubber",
+      "2103-medical-blend",
+      "2103-medical-tube",
+      "2103-uv-adhesive",
+      "2103-cable-gel",
+      "2103-us-sbc",
+      "2103-rtpe",
+      "2103-film",
+      "2103-emerging"
+    ],
+    "project_count": 13,
+    "whole_company_count": 1,
+    "today_new_count": 1,
+    "carryover_count": 0,
+    "company_reviewed_at_not_refreshed": true,
+    "official_summary_not_actual_qa": true,
+    "intragroup_dividends_not_product_revenue_or_new_event": true,
+    "historical_not_new_event": true,
+    "no_recent_meeting_or_event_card_added": true,
+    "cutoff_not_advanced": true
+  }
+}
