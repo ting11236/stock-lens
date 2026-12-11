@@ -1,0 +1,327 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261211-2882-investment-correction-v1",
+    "ready": true,
+    "created_at": "2026-12-11T18:08:29.173677+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:8a8a054b76dedaca48007a72fce4506c1d5722dd6f4a32cd7952cc703a1672ac",
+    "work_type": "change_update",
+    "whole_company_count": 0,
+    "validation": {
+      "official_body_read": true,
+      "baseline_verified": true,
+      "source_date_preserved": true,
+      "company_reviewed_at_preserved": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261211-2882-investment-correction-v1-developments",
+      "task_id": "monitor-2882-aip-ix-20261208",
+      "project_id": "2882-aip-capital-fund-ix",
+      "event_id": "2882-aip-ix-20261208-correction",
+      "company_code": "2882",
+      "company_name": "國泰金",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:17ce172f03821f9ed5d20308283dae2bbdbdd817c3ecda9d981d0e8a4c4472c8",
+      "old_content": null,
+      "new_content": {
+        "text": "國泰金12/8代國泰人壽變更10/16的American Industrial Partners Capital Fund IX, L.P.認購公告：依基金公司確認資料，原認購總額與累積持有金額50,000,000美元、約0.63%，改為0美元、0%。因此本項不再沿用原5000萬美元投資/承諾口徑，亦不能把此筆列為已投資新業務。\n公告未說明是退款、未交割或其他具體原因，不自行稱已回收5000萬美元現金、已實現處分損益或基金清算；處分損益欄不適用，公司稱變動後財務業務無影響。原附列各類有價證券占總資產/權益比率與新0%不同欄位基礎，不把原72.26%/695.95%解讀為本單一基金占比。最近期營運資金數字更新亦非可直接歸因本次退款。僅更新本案投資資料更正，整家公司投資組合/獲利仍未完整查核。",
+        "period": "事件2026-12-08；承接舊公告查閱2026-12-11",
+        "reviewed_at": "2026-12-11",
+        "sources": [
+          "2882-aip-official-20261208"
+        ],
+        "scope": "event_only",
+        "limitations": [
+          "未揭具體變更原因與資金收付，保留缺漏，不推算損益"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2882-aip-official-20261208",
+          "title": "本公司代子公司國泰人壽變更公告取得 American Industrial Partners Capital Fund IX, L.P.",
+          "publisher": "國泰金/公開資訊觀測站",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "published_at": "2026-12-08",
+          "accessed_at": "2026-12-11",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-官方監看/區間公告及正文.json",
+          "file_sha256": "sha256:30333ee596a8cee8362d5e83052744bbc78bd7a4a409f92a85269f28c7648ab3",
+          "read_scope": "2882.TW|2026-12-08|172433|1"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/承接投資展望完整基線_20261210_2882.json",
+      "research_completed_at": "2026-12-11T18:08:29.173677+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "既有5000萬美元投資資訊改0的實質更正，按原事件日期列示，不冒稱12/11新發生"
+    }
+  ],
+  "before_official_records": {
+    "2882.TW": null
+  },
+  "before_overviews": {
+    "2882.TW": {
+      "name": "國泰金",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "臺灣50業務",
+      "source_row": 18,
+      "business": "國泰人壽、國泰世華銀行、產險、證券及投信",
+      "direction": "2026導入代理型AI、數位同事試驗與金融服務平台；尚未量化為新增營收",
+      "profit_mechanism": "銀行利差與手續費、保險服務及投資收益；受IFRS17制度轉換影響",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "本次財務篩選未觸發；非無風險認定",
+      "urls": [
+        "https://www.cathayholdings.com/holdings/ir/financial_information/results_presentation",
+        "https://www.cathayholdings.com/holdings/brand/fintech",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "金控淨收益",
+        "fy2024": 3577.1691699999997,
+        "fy2025": 3504.04915,
+        "q32025": 1189.3389499999998,
+        "q42025": 1006.2549799999999,
+        "q12026": 725.38053,
+        "q22026": 883.35024,
+        "ttm": 3804.3246999999997,
+        "h1_operating_profit": null,
+        "h1_nonoperating": null,
+        "h1_pretax": 910.24711,
+        "h1_parent_profit": 762.70308,
+        "h1_operating_margin": null,
+        "h1_nonoperating_share": "",
+        "fy2025_parent_profit": 1071.4192,
+        "q22026_parent_profit": 446.76497,
+        "screening": "未觸發本次篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 1608.73077,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "金控淨收益",
+            "revenue": 3577.1691699999997,
+            "net_income": 1102.69745,
+            "eps": 7.29,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "金控淨收益",
+            "revenue": 1308.4552199999998,
+            "net_income": 460.00311,
+            "eps": 2.89,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "金控淨收益",
+            "revenue": 2497.7941699999997,
+            "net_income": 746.22032,
+            "eps": 4.84,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "金控淨收益",
+            "revenue": 3504.04915,
+            "net_income": 1071.4192,
+            "eps": 7.06,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "金控淨收益",
+            "revenue": 725.38053,
+            "net_income": 315.93811,
+            "eps": 2.15,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "金控淨收益",
+            "revenue": 1608.73077,
+            "net_income": 762.70308,
+            "eps": 4.95,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 5.41,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 10.34,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 2.58,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 3.24,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "金控淨收益",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 1189.3389499999998,
+              "eps": 1.9499999999999997,
+              "net_income": 286.21721
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 1006.2549800000002,
+              "eps": 2.2199999999999998,
+              "net_income": 325.19888000000003
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 725.38053,
+              "eps": 2.15,
+              "net_income": 315.93811
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 883.3502399999999,
+              "eps": 2.8000000000000003,
+              "net_income": 446.76497
+            }
+          ],
+          "ttms": 3804.3247,
+          "ttm_eps": 9.12,
+          "ttm_parent_profit": 1374.11917,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）金控淨收益 3,804.32 億元；每股盈餘 9.12 元；歸母淨利 1,374.12 億元。營收未扣成本與費用，不等於獲利。獲利機制：銀行利差與手續費、保險服務及投資收益；受IFRS17制度轉換影響。",
+      "events": [],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.cathayholdings.com/holdings/ir/financial_information/results_presentation",
+            "https://www.cathayholdings.com/holdings/brand/fintech"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "2882",
+            "name": "國泰金",
+            "date": "2026-06-30",
+            "type": "fh",
+            "basis": "合併",
+            "assets": 149665.42374,
+            "liabilities": 138363.22946,
+            "equity": 11302.19428,
+            "parent_equity": 11239.08237,
+            "cash": 3594.5321599999997,
+            "current_assets": null,
+            "current_liabilities": null,
+            "listed_borrowings": null,
+            "listed_leases": 207.35866,
+            "operating_cashflow": -1224.0482499999998,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "2882",
+            "name": "國泰金",
+            "date": "2025-12-31",
+            "type": "fh",
+            "basis": "合併",
+            "assets": 143416.18353,
+            "liabilities": 134072.30263000002,
+            "equity": 9343.8809,
+            "parent_equity": 9282.86508,
+            "cash": 3619.11485,
+            "current_assets": null,
+            "current_liabilities": null,
+            "listed_borrowings": null,
+            "listed_leases": 205.37825999999998,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "金融／異業報表。流動比率及現金覆蓋比不套用一般業判讀。資本適足率已補銀行、金控及華票；保險與證券監理指標未補齊。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2891&companyId=3017&companyId=2882&companyId=2327&companyId=2345\nhttps://mopsfin.twse.com.tw/compare/adequacy?compareItem=FinancialHoldingCapitalAdequacy&ys=20262&qnumber=2&quarter=true&finCompanyId=2880&finCompanyId=2881&finCompanyId=2882&finCompanyId=2883&finCompanyId=2884&finCompanyId=2885&finCompanyId=2886&finCompanyId=2887&finCompanyId=2889&finCompanyId=2890&finCompanyId=2891&finCompanyId=2892&finCompanyId=5880",
+        "regulatory": {
+          "capital_adequacy": 1.17200005,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "金控集團"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "2882.TW": "sha256:5e564b2bfb2e96ffec0a584e4c674fffa90dea5a72461d13f5f1a77905bd1e90"
+  },
+  "source_evidence_verification": [
+    {
+      "source_id": "2882-aip-official-20261208",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-09-官方監看/區間公告及正文.json",
+      "sha256": "sha256:30333ee596a8cee8362d5e83052744bbc78bd7a4a409f92a85269f28c7648ab3",
+      "official_event_keys": [
+        "2882.TW|2026-12-08|172433|1"
+      ],
+      "full_bodies_verified": true
+    }
+  ],
+  "adoption_rules": {
+    "company_reviewed_at_preserved": true,
+    "old_sources_and_unaffected_chapters_preserved": true,
+    "2882_original_50m_usd_commitment_corrected_to_zero": true,
+    "refund_or_disposal_loss_not_assumed": true,
+    "conditions_and_stages_preserved": true,
+    "other_candidates_internal_only": true,
+    "whole_company_count": 0,
+    "company_event_count": 1,
+    "global_cutoff_not_advanced": true
+  }
+}
