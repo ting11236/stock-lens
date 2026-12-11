@@ -1,7 +1,26 @@
 {
   "as_of": "2026-12-11",
   "events": [],
-  "margins": [],
+  "margins": [
+    {
+      "below": false,
+      "lower_bound": true,
+      "name": "上市",
+      "value": "≥ 150.4%"
+    },
+    {
+      "below": true,
+      "lower_bound": true,
+      "name": "上櫃",
+      "value": "≥ 148.2%"
+    },
+    {
+      "below": true,
+      "lower_bound": true,
+      "name": "上市＋上櫃",
+      "value": "≥ 149.8%"
+    }
+  ],
   "market": {
     "breadth": {
       "down": 1009,
