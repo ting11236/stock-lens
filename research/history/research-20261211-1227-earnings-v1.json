@@ -1,0 +1,88 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261211-1227-earnings-v1",
+    "ready": true,
+    "created_at": "2026-12-11T18:14:25.224114+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:4a166a7786ab3adf7f0fe764130692aa8ae9d66ca2ba03e3478325f07d6c3d70",
+    "work_type": "backfill",
+    "whole_company_count": 0,
+    "validation": {
+      "official_source_read": true,
+      "baseline_verified": true,
+      "section_only": true,
+      "company_reviewed_at_preserved": true
+    }
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261211-1227-earnings-v1-earnings",
+      "task_id": "daily-backfill-20261211-min1",
+      "company_code": "1227",
+      "company_name": "佳格",
+      "market": "TWSE",
+      "work_type": "backfill",
+      "operation": "replace",
+      "section": "earnings",
+      "expected_old_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:69b253669e22268d6dc06f82223b167dffc2cfe3463f6df638c65314878263cf",
+      "old_content": null,
+      "new_content": {
+        "text": "佳格2026年前三季合併營收21,876,505仟元，高於去年同期20,336,366仟元；但毛利4,875,221仟元、營業利益830,431仟元，均低於去年5,111,884及1,006,602仟元。業外273,874仟元高於去年123,275仟元，歸母淨利870,502仟元、EPS0.96元；不可把營收成長直接當成本業獲利改善。\n報導部門的利益口徑合計調節至稅前淨利，包含利息及財務成本，並非各部門營業利益。佳格部門1,405,281仟元、佳乳344,235仟元，中國佳格虧損486,527仟元（去年獲利70,018仟元），其他部門虧損141,310仟元，另有調節銷除；中國外部客戶收入10,551,640仟元雖較去年9,019,972仟元增加，獲利卻轉負。最新11月法說多項獲利說明使用上半年口徑，不延伸成第三季已改善。\n單第三季營業利益252,848仟元、業外虧損30,922仟元，歸母淨利139,729仟元、EPS0.15元。前三季公允價值損益利益100,458仟元、匯兌利益49,990仟元；單第三季公允價值損失77,601仟元，須分清累計與單季。不能將所有業外稱為一次性。\n前三季營業現金流224,661仟元，低於去年1,482,847仟元；預付款增加903,013仟元、存貨增加376,570仟元、應收票據及帳款增加315,201仟元形成資金占用。取得不動產廠房設備付款588,939仟元；短期借款現金流增加1,778,686仟元。期末現金及約當現金2,157,745仟元，僅為現金口徑，未計算完整淨負債。\n本季報為保留結論核閱，部分非重要子公司未經核閱，其資產占合併27%、負債14%；不能稱無保留查核年報。上述為已揭露財報事實及口徑判讀；數值匯入與衍生計算由網站處理。",
+        "period": "2026年前三季及單第三季／合併／新台幣仟元，EPS元",
+        "reviewed_at": "2026-12-11",
+        "scope": "earnings_only",
+        "sources": [
+          "1227-q3-2026"
+        ],
+        "limitations": [
+          "僅交付財報獲利與現金流章節；業務、轉型、固定發展項目、同業與完整會議仍未查找完成",
+          "中國部門轉虧的細部因果尚未充分取得官方說明，不直接歸因全部為原料成本或匯率"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "1227-q3-2026",
+          "publisher": "佳格食品",
+          "title": "115年前三季合併財務報告",
+          "url": "https://www.sfworldwide.com/storage/architecture/page~118/page~131/page~134/page~143/115Q3_consolidated.pdf",
+          "published_at": "2026-11-13",
+          "accessed_at": "2026-12-11",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-11-1227/q3.pdf",
+          "file_sha256": "sha256:113612493ad106c2c596aeb39f690f534e5dc16a31e8b939969519545efe86ab",
+          "read_scope": "PDF3-10、34-35、50-51、54-55；部門表PDF55已逐欄視覺核對"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261211_1227.json",
+      "research_completed_at": "2026-12-11T18:14:25.224114+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "歷史資料補齊，只更新獲利章節，不加入近期公告／重大訊息清單"
+    }
+  ],
+  "before_official_record": null,
+  "before_overview_sha256": "sha256:69b253669e22268d6dc06f82223b167dffc2cfe3463f6df638c65314878263cf",
+  "adopted_record_sha256": "sha256:4931722ac5e881b57579ceec924fc8aab2575270ad649d297b4ad62ffba61138",
+  "source_evidence_verification": {
+    "1227-q3-2026": {
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-11-1227/q3.pdf",
+      "sha256": "sha256:113612493ad106c2c596aeb39f690f534e5dc16a31e8b939969519545efe86ab",
+      "expected_hash_matched": true
+    }
+  },
+  "adoption_rules": {
+    "earnings_section_only": true,
+    "whole_company_count": 0,
+    "company_reviewed_at_preserved": true,
+    "no_lookup_complete_marker_added": true,
+    "historical_not_recent_event": true,
+    "no_recent_event_card_added": true,
+    "segment_profit_not_operating_profit": true,
+    "global_cutoff_not_advanced": true
+  }
+}
