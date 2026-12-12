@@ -25985,6 +25985,26 @@
         "source_evidence_file": "研究進度/來源留存/2026-12-11-1227/q3.pdf",
         "file_sha256": "sha256:113612493ad106c2c596aeb39f690f534e5dc16a31e8b939969519545efe86ab",
         "read_scope": "PDF3-10、34-35、50-51、54-55；部門表PDF55已逐欄視覺核對"
+      },
+      "1227-annual": {
+        "title": "佳格2025年報",
+        "publisher": "佳格食品",
+        "url": "https://www.sfworldwide.com/storage/architecture/page~118/page~131/page~134/page~147/2025_Annual_Report_ch.pdf",
+        "published_at": "2026-05-27",
+        "accessed_at": "2026-12-12",
+        "source_evidence_file": "研究進度/來源留存/2026-12-11-1227/annual.pdf",
+        "file_sha256": "sha256:8f8f71f34956ae0dacb5a795ce3d6bdda062bd07fec39ed9311f591bcb0e8060",
+        "read_scope": "PDF5-8、99-113"
+      },
+      "1227-call": {
+        "title": "佳格2026/11/2法人說明會簡報",
+        "publisher": "佳格食品",
+        "url": "https://www.sfworldwide.com/storage/architecture/page~118/page~131/page~134/page~148/2026_InvestorConference.pdf",
+        "published_at": "2026-11-02",
+        "accessed_at": "2026-12-12",
+        "source_evidence_file": "研究進度/來源留存/2026-12-11-1227/call.pdf",
+        "file_sha256": "sha256:6acf9374924f844d223e77ee8716db5d93981aecbe190d13317d088696d7008a",
+        "read_scope": "PDF1-26；非影音問答"
       }
     },
     "earnings": {
@@ -26004,22 +26024,31 @@
     "partial_research": {
       "status": "partial_company",
       "completed_sections": [
-        "earnings"
+        "earnings",
+        "business"
       ],
       "remaining_sections": [
-        "business",
         "transition",
         "developments"
       ],
-      "batch_id": "research-20261211-1227-earnings-v1",
-      "reviewed_at": "2026-12-11",
+      "batch_id": "research-20261212-1227-business-v1",
+      "reviewed_at": "2026-12-12",
       "whole_company_count": 0
     },
     "limitations": [
-      "本批僅獲利來源章節及官方財報查核，非整家公司研究完成。",
-      "其他章節、最新業務展望及會議原件仍由研究端分章續查。",
-      "中國部門利益屬調節至稅前淨利的部門利益，非部門營業利益。"
-    ]
+      "已完成公司業務與獲利來源兩章，其他發展方向、轉型項目、同業與風險仍待續查，非整家公司研究完成。"
+    ],
+    "business": {
+      "text": "佳格以營養食品、乳品飲料及食用油等品牌食品製造銷售為主。台灣主要品牌包括桂格、福樂、得意的一天、天地合補、完膳及康研家；中國以多力油品、樂奔拓特殊營養品等布局。穀物與乳品供日常早餐及蛋白營養，油品供家庭烹飪與餐飲；成人及銀髮特殊營養食品供特定營養需求，不把食品當治療藥物。\n產業鏈從燕麥、原油、生乳、奶粉及包材採購，經配方研發、食品加工與品牌行銷，透過零售、電商、藥局、醫院營養及B2B餐飲通路銷售。年報列燕麥主要來自澳洲，奶粉來源含紐澳、歐洲與國內；原料成本、產品組合、品牌溢價與通路費用影響獲利，銷售額不等同毛利。\n2025年報營養類占營收37%、廚房54%、其他9%；11/2簡報的2026年1至9月分類為乳品/穀物23%、保健/特殊營養14%、油品/廚房58%、其他5%。期間與分類不同，不以差額直接推算各品類成長。同期區域台灣47%、中國49%、其他4%，其他亦含電子製造服務等業務，不把集團全部歸為純食品或AI公司。\n年報2025年匿名主要客戶甲占銷貨15.6%，2026第一季占15.2%；未揭名稱，不猜測特定量販店。品牌合作或聯名不是主要客戶身分證據，B2B餐飲、航空及醫院等場景不自行補具名客戶。供應來源集中與原料價格需連同供應商及通路議價能力看待。\n公司推動全齡營養、高附加價值產品與全通路布局為經營方向；年報2026年預估合併銷售量400896噸是公司計畫，非已達實績，也不是整體營收金額財測。本次僅補業務、用途、市場與供應鏈章節，相似同業官方查證及新發展固定項目仍待續查，不計整家公司完成。",
+      "period": "2025年／2026年前三季；各口徑分開",
+      "reviewed_at": "2026-12-12",
+      "scope": "business_only",
+      "sources": [
+        "1227-annual",
+        "1227-call"
+      ],
+      "update_id": "research-20261212-1227-business-v1-business"
+    }
   },
   "3653.TW": {
     "name": "健策",
