@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -6235,150 +6235,6 @@
   },
   "errors": [],
   "events": [
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "東和",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1414.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "集盛",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1455.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "昶和",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1468.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "鑽全",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1527.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "大山",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1615.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "億泰",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1616.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "凌陽",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "2401.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "谷崧",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3607.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "合勤控",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3704.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "中傑-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "6965.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "鴻勁",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "7769.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-15",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-15",
-      "kind": "股東常會",
-      "location": "",
-      "name": "山林水",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "8473.TW",
-      "time": ""
-    },
     {
       "cancelled": false,
       "date": "2026-06-16",
@@ -32479,6 +32335,10 @@
       "eps": {
         "detected_at": "2026-11-19",
         "period": "2026-Q3"
+      },
+      "revenue_growth": {
+        "detected_at": null,
+        "period": "2026-11"
       }
     },
     "2887.TW": {
@@ -32511,6 +32371,10 @@
       "eps": {
         "detected_at": "2026-11-22",
         "period": "2026-Q3"
+      },
+      "revenue_growth": {
+        "detected_at": null,
+        "period": "2026-11"
       }
     },
     "2892.TW": {
@@ -38485,37 +38349,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "name": "2026-11 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
     },
     {
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -76911,5 +76775,5 @@
       "symbol": "9958.TW"
     }
   ],
-  "updated_at": "2026-12-12T21:35:35+08:00"
+  "updated_at": "2026-12-13T10:04:46+08:00"
 }
