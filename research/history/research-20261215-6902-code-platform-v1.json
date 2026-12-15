@@ -1,0 +1,373 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261215-6902-code-platform-v1",
+    "ready": true,
+    "created_at": "2026-12-15T20:57:42.190839+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:7edcc77048a79b611ab6c38046deb108573ee81796045407bdd80c0f65f28f86",
+    "work_type": "change_update",
+    "whole_company_count": 0
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261215-6902-code-platform-v1-developments",
+      "task_id": "monitor-6902-code-platform-20261211",
+      "project_id": "6902-code-platform-security",
+      "event_id": "6902-code-platform-20261211",
+      "company_code": "6902",
+      "company_name": "走著瞧",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:05ef3bbeea295aa33f0956875fb2da29991265a8708dae375c688c8f9bb02956",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:ec7a7a50f4c05375fbfb9a0160f11c2a26f16d95db3699dc3474c7511aa91915",
+      "old_content": null,
+      "new_content": {
+        "text": "Gogolook於12/11公告偵測公司程式碼管理平台遭未經授權存取，已啟動防禦及攔阻機制，潛在影響持續評估。公司初步評估對營運、客戶服務與財務尚無重大影響；此為公司當時初估，不代表調查已結案、損失確定為零或所有資料均未外洩。保險理賠金額尚待評估。\n此為母公司程式碼平台事件，與11/25子公司袋鼠金融Roo.Cash個資外洩及功能暫停分案追蹤；不得以本次初估無重大影響，推論前案已恢復或否認前案已確認外洩。公告未揭存取範圍、原始碼是否遭攜出、影響人數、確定損失及結案時間，保留缺漏。",
+        "period": "事件2026-12-11；查閱2026-12-15",
+        "reviewed_at": "2026-12-15",
+        "scope": "event_only",
+        "sources": [
+          "6902-code-platform-20261211"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "6902-code-platform-20261211",
+          "title": "公告本公司資通安全事件",
+          "publisher": "Gogolook/公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-11",
+          "accessed_at": "2026-12-15",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-12-官方監看/區間公告及正文.json",
+          "file_sha256": "sha256:2ace76e7c260e899d10d55f7e043e1edfd4938f945944ca6e20fbf4df454c47b",
+          "read_scope": "6902.TW|2026-12-11|235358|1"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/晚間完整基線_20261212_6902.json",
+      "research_completed_at": "2026-12-15T20:57:42.190839+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "publication_rationale": "新增程式碼平台資安風險，分開既有子公司個資案；事件日期保留12/11"
+    }
+  ],
+  "before_official_records": {
+    "6902.TW": {
+      "name": "走著瞧",
+      "reviewed_at": null,
+      "research_completion": "partial",
+      "sources": {
+        "6902-official-20261127-16": {
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "body_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "代子公司袋鼠金融科技股份有限公司公告資通安全事件",
+          "publisher": "公開資訊觀測站／證交所官方開放資料",
+          "published_at": "2026-11-26",
+          "published_time": "143943",
+          "accessed_at": "2026-11-27",
+          "source_evidence_file": "研究進度/來源留存/2026-11-27-官方監看/區間公告及正文.json",
+          "file_sha256": "b2ebb7e772a1a268996dd95ee56306ca4defc20e5ff42927748c43cd8dc5c7e9",
+          "event_index": 16,
+          "detail_parameters": {
+            "seq_no": "1",
+            "spoke_time": "143943",
+            "spoke_date": "20261126",
+            "co_id": "6902",
+            "TYPEK": "sii"
+          },
+          "read_scope": "公告完整原文",
+          "json_pointer": "/events/16",
+          "official_statement": "1.事實發生日:115/11/25\n2.發生緣由:\n 子公司袋鼠金融科技股份有限公司發現其營運之袋鼠金融（Roo.Cash）\n 平台遭受外部攻擊，致部分使用者個人資料外洩，爰發布重大訊息。\n3.處理過程:\n 子公司獲悉相關情事後，已立即啟動資安事件應變機制，暫停受影響系統之兌換及\n 查詢功能，並採取系統安全修補及強化存取管制等防護措施，目前正持續進行事件\n 調查及影響範圍之確認。\n4.預計可能損失或影響:\n 經初步評估，截至目前為止對本公司財務及業務尚無重大影響。\n5.可能獲得保險理賠之金額:尚待評估。\n6.改善情形及未來因應措施:\n (1)子公司已啟動資安事件應變作業，暫停受影響之系統功能，並同步進行資安檢視\n 及採取必要之強化措施。\n (2)子公司將依相關法令規定辦理受影響當事人之通知作業，並加強反詐騙宣導，以\n 降低使用者遭受詐騙之風險。\n (3)本公司將持續督導子公司進行資安鑑識、系統安全強化及相關風險控管作業，並\n 強化集團資訊安全監督機制，以維護使用者權益及資訊安全。\n7.其他應敘明事項:子公司已就本案向相關主管機關通報。"
+        }
+      },
+      "limitations": [
+        "僅完成本次實質事件查核，未完成整家公司研究。"
+      ],
+      "transition": {
+        "text": "袋鼠金融Roo.Cash資安事件：11/26公告，事實發生日11/25，子公司袋鼠金融科技平台遭攻擊，部分使用者個人資料外洩；已暫停受影響的兌換及查詢功能，執行修補、權限控管並調查攻擊及影響範圍。已依程序通報，使用者通知及防詐提醒另依公告辦理。公司初估對母公司財務業務無重大影響，不代表沒有外洩、所有服務均恢復或損失已確定為零；保險理賠金額仍評估。未披露外洩人數、完整資料類別、最終損失或全面恢復時間，不自行填入。實質更新為已確認個資外洩及服務限制，後續追蹤通知、修復、監理及理賠結果。",
+        "period": "11/26–11/27實質事件；各事實與預計執行日分列",
+        "sources": [
+          "6902-official-20261127-16"
+        ],
+        "reviewed_at": "2026-11-27",
+        "research_completion": "event_lookup_complete_with_disclosed_gaps",
+        "update_id": "research-20261127-material-events-v1-6902"
+      }
+    }
+  },
+  "before_overviews": {
+    "6902.TW": {
+      "name": "GOGOLOOK",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "其他上市業務",
+      "source_row": 886,
+      "business": "Whoscall防詐、企業信任科技及金融媒合服務",
+      "direction": "AI防詐、ScamAdviser、Roo.Cash及SpotOne人力平台延伸；產品貢獻另核",
+      "profit_mechanism": "訂閱、企業服務及媒合相關收益；用戶、企業客戶、行銷及研發影響",
+      "status": "業務概述已整理；新案細節待補核",
+      "screening": "2024全年母公司淨損",
+      "urls": [
+        "https://www.gogolook.com/",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 8.6685,
+        "fy2025": 10.48183,
+        "q32025": 2.66935,
+        "q42025": 3.00619,
+        "q12026": 3.0310799999999998,
+        "q22026": 3.09716,
+        "ttm": 11.80378,
+        "h1_operating_profit": 1.18597,
+        "h1_nonoperating": 0.02703,
+        "h1_pretax": 1.213,
+        "h1_parent_profit": 1.17627,
+        "h1_operating_margin": 0.193525384123337,
+        "h1_nonoperating_share": 0.0222835943940643,
+        "fy2025_parent_profit": 0.53846,
+        "q22026_parent_profit": 0.59606,
+        "screening": "2024全年母公司淨損",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 6.12824,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 8.6685,
+            "net_income": -0.39658000000000004,
+            "eps": -1.24,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 4.80629,
+            "net_income": 0.00657,
+            "eps": 0.02,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 7.47564,
+            "net_income": 0.07685,
+            "eps": 0.23,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 10.48183,
+            "net_income": 0.53846,
+            "eps": 1.58,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 3.0310799999999998,
+            "net_income": 0.58021,
+            "eps": 1.64,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 6.12824,
+            "net_income": 1.17627,
+            "eps": 3.33,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2021-Q4": {
+            "eps": -2.04,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": -1.9,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 0.16,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 2.6693500000000006,
+              "eps": 0.21000000000000002,
+              "net_income": 0.07028
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 3.00619,
+              "eps": 1.35,
+              "net_income": 0.4616100000000001
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 3.0310799999999998,
+              "eps": 1.64,
+              "net_income": 0.58021
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 3.09716,
+              "eps": 1.6900000000000002,
+              "net_income": 0.5960599999999999
+            }
+          ],
+          "ttms": 11.80378,
+          "ttm_eps": 4.890000000000001,
+          "ttm_parent_profit": 1.70816,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 11.80 億元；每股盈餘 4.89 元；歸母淨利 1.71 億元。營收未扣成本與費用，不等於獲利。獲利機制：訂閱、企業服務及媒合相關收益；用戶、企業客戶、行銷及研發影響。",
+      "events": [
+        {
+          "period": "2024全年",
+          "type": "虧損",
+          "status": "財報數值確認",
+          "text": "歸屬母公司淨損-0.40億元；原因尚未逐項核對。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "event_id": "6902-20261126-roo-cash-data-breach",
+          "type": "袋鼠金融Roo.Cash資安事件",
+          "period": "11/26–11/27實質事件；各事實與預計執行日分列",
+          "status": "已公告實質進度，後續依各案追蹤",
+          "text": "袋鼠金融Roo.Cash資安事件：11/26公告，事實發生日11/25，子公司袋鼠金融科技平台遭攻擊，部分使用者個人資料外洩；已暫停受影響的兌換及查詢功能，執行修補、權限控管並調查攻擊及影響範圍。已依程序通報，使用者通知及防詐提醒另依公告辦理。公司初估對母公司財務業務無重大影響，不代表沒有外洩、所有服務均恢復或損失已確定為零；保險理賠金額仍評估。未披露外洩人數、完整資料類別、最終損失或全面恢復時間，不自行填入。實質更新為已確認個資外洩及服務限制，後續追蹤通知、修復、監理及理賠結果。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t05st01"
+          ],
+          "event_date": "2026-11-26",
+          "reviewed_at": "2026-11-27",
+          "batch_id": "research-20261127-material-events-v1"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.gogolook.com/"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "6902",
+            "name": "GOGOLOOK",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 14.296560000000001,
+            "liabilities": 6.15059,
+            "equity": 8.14597,
+            "parent_equity": 8.14597,
+            "cash": 4.01781,
+            "current_assets": 11.82332,
+            "current_liabilities": 5.11689,
+            "listed_borrowings": 3.46257,
+            "listed_leases": 0.33563000000000004,
+            "operating_cashflow": 0.38966,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=6902&companyId=6906&companyId=6908&companyId=6909&companyId=6914",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=6902&companyId=6906&companyId=6908&companyId=6909&companyId=6914",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "6902",
+            "name": "GOGOLOOK",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 12.89405,
+            "liabilities": 5.89731,
+            "equity": 6.99674,
+            "parent_equity": 6.99674,
+            "cash": 3.09992,
+            "current_assets": 10.323360000000001,
+            "current_liabilities": 4.73997,
+            "listed_borrowings": 2.75925,
+            "listed_leases": 0.39704,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=6902&companyId=6906&companyId=6908&companyId=6909&companyId=6914",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=6902&companyId=6906&companyId=6908&companyId=6909&companyId=6914",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "6902.TW": "sha256:edb21bf289a451c06a532b7f18378c78907220d18664e89d8d25df1ed30c2017"
+  },
+  "source_evidence_verification": [
+    {
+      "source_id": "6902-code-platform-20261211",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-12-官方監看/區間公告及正文.json",
+      "sha256": "sha256:2ace76e7c260e899d10d55f7e043e1edfd4938f945944ca6e20fbf4df454c47b",
+      "official_event_keys": [
+        "6902.TW|2026-12-11|235358|1"
+      ],
+      "full_bodies_verified": true
+    }
+  ],
+  "adoption_rules": {
+    "company_reviewed_at_preserved": true,
+    "old_sources_and_unaffected_chapters_preserved": true,
+    "6902_code_platform_distinct_from_RooCash_legacy_preserved": true,
+    "conditions_and_stages_preserved": true,
+    "other_candidates_internal_only": true,
+    "whole_company_count": 0,
+    "company_event_count": 1,
+    "global_cutoff_not_advanced": true
+  }
+}
