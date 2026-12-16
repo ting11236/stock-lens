@@ -4971,7 +4971,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "6467.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2026-12-28",
+        "description": "1.公告本公司115年12月28日受邀參加元大證券舉辦之線上法人說明會說明公司營運概況。2.本次法說會採線上報名，有意參加者請至以下網址報名 https://www.yuanta.com.tw/prod/icevent?id=65846ec2-65dd-4bd4-aea5-b2eb9437daad",
+        "end_date": "2026-12-28",
+        "kind": "法說會",
+        "location": "線上法說會",
+        "name": "泰合",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+        "symbol": "6467.TW",
+        "time": "14:30"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": null
     },
@@ -26607,6 +26618,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "3051.TW",
       "time": "14:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-28",
+      "description": "1.公告本公司115年12月28日受邀參加元大證券舉辦之線上法人說明會說明公司營運概況。2.本次法說會採線上報名，有意參加者請至以下網址報名 https://www.yuanta.com.tw/prod/icevent?id=65846ec2-65dd-4bd4-aea5-b2eb9437daad",
+      "end_date": "2026-12-28",
+      "kind": "法說會",
+      "location": "線上法說會",
+      "name": "泰合",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "symbol": "6467.TW",
+      "time": "14:30"
     },
     {
       "cancelled": false,
@@ -76509,5 +76532,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2026-12-16T12:47:54+08:00"
+  "updated_at": "2026-12-16T13:42:08+08:00"
 }
