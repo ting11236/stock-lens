@@ -1,0 +1,227 @@
+{
+  "update_id": "2026-W46-price-20261215",
+  "asOf": "2026-12-15",
+  "checkedAt": "2026-12-15T21:01:01.583815+08:00",
+  "mode": "existing_database_price_only",
+  "technical_recalculated": false,
+  "companies": {
+    "2330": {
+      "price": 2000.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 2145.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "台積電官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "2308": {
+      "price": 919.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 1120.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "台達電官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "2345": {
+      "price": 1585.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 1620.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "智邦官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "2382": {
+      "price": 258.5,
+      "asOf": "2026-12-15",
+      "previous_report_price": 281.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "廣達官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "6669": {
+      "price": 1370.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 1570.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "緯穎官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "3711": {
+      "price": 482.5,
+      "asOf": "2026-12-15",
+      "previous_report_price": 511.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "日月光投控官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "2383": {
+      "price": 3550.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 3660.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "台光電官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "3017": {
+      "price": 2205.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 2795.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "奇鋐官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "1590": {
+      "price": 922.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 981.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "亞德客-KY官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "1256": {
+      "price": 166.0,
+      "asOf": "2026-12-15",
+      "previous_report_price": 158.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "鮮活果汁-KY官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "2108": {
+      "price": 23.75,
+      "asOf": "2026-12-15",
+      "previous_report_price": 24.4,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "南帝官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    },
+    "2408": {
+      "price": 278.5,
+      "asOf": "2026-12-15",
+      "previous_report_price": 306.0,
+      "previous_report_priceAsOf": "2026-11-26",
+      "change_pct": null,
+      "source": {
+        "title": "南亞科官方收盤（沿用網站日行情）",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999",
+        "published_at": null,
+        "published_at_reason": "每日動態介面未列單一發布時間。",
+        "accessed_at": "2026-12-15T21:01:01.583815+08:00",
+        "data_period": "2026-12-15",
+        "claim_type": "fact",
+        "database_downloaded_at": "2026-12-15T07:43:24+00:00",
+        "note": "沿用網站官方行情，未另抓財務或重算技術資料。"
+      }
+    }
+  },
+  "events": [],
+  "new_trades": 0
+}
