@@ -3594,7 +3594,7 @@
         "end_date": "2026-12-21",
         "kind": "法說會",
         "location": "台北市中正區重慶南路一段2號12F (台開金融大樓12M4會議室)",
-        "name": "上緯投控",
+        "name": "上緯控股",
         "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
         "symbol": "3708.TW",
         "time": "14:00"
@@ -5678,12 +5678,27 @@
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
+    "7843.TW": {
+      "next_conference": null,
+      "next_shareholders": null,
+      "summary_reviewed_at": null
+    },
     "7855.TW": {
       "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
+    "7861.TW": {
+      "next_conference": null,
+      "next_shareholders": null,
+      "summary_reviewed_at": null
+    },
     "7867.TW": {
+      "next_conference": null,
+      "next_shareholders": null,
+      "summary_reviewed_at": null
+    },
+    "7901.TW": {
       "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": null
@@ -8447,6 +8462,18 @@
       "name": "世界健身-KY",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
       "symbol": "2762.TW",
+      "time": ""
+    },
+    {
+      "cancelled": false,
+      "date": "2026-07-22",
+      "description": "已公告股東會日期",
+      "end_date": "2026-07-22",
+      "kind": "股東臨時會",
+      "location": "",
+      "name": "英柏得",
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
+      "symbol": "7843.TW",
       "time": ""
     },
     {
@@ -17490,6 +17517,18 @@
     {
       "cancelled": false,
       "date": "2026-11-16",
+      "description": "本次上市前業績發表會將由公司經營團隊說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司董事會暨上市審議委員會要求補充揭露事項",
+      "end_date": "2026-11-16",
+      "kind": "法說會",
+      "location": "台北遠東香格里拉飯店3樓宴會廳(台北市敦化南路二段201號)",
+      "name": "貝爾威勒",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "symbol": "7861.TW",
+      "time": "15:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-16",
       "description": "本公司11/16-17受邀參加麥格里證券舉辦之投資論壇，11/23-24受邀參加花旗證券舉辦之投資論壇，會中就本公司115年第3季營運實績進行說明。",
       "end_date": "2026-11-24",
       "kind": "法說會",
@@ -17965,6 +18004,18 @@
       "name": "創控",
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
       "symbol": "6909.TW",
+      "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-17",
+      "description": "(1)本公司依「臺灣證券交易所股份有限公司有價證券初次上市前業績發表會實施要點」規定，於上市前辦理股票初次上市前業績發表會。 (2)本次業績發表會將說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司董事會暨上市審議委員會要求補充揭露事項。",
+      "end_date": "2026-11-17",
+      "kind": "法說會",
+      "location": "台北萬豪酒店 (地址：台北市中山區樂群二路199號8樓)",
+      "name": "大大寬頻",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "symbol": "7901.TW",
       "time": "14:30"
     },
     {
@@ -21435,6 +21486,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
       "symbol": "7768.TW",
       "time": "14:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-27",
+      "description": "(1)本公司依「臺灣證券交易所股份有限公司有價證券初次上市前業績發表會實施要點」規定，於上市前辦理股票初次上市前業績發表會。 (2)本次業績發表會將由本公司經營團隊說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司董事會暨上市審議委員會要求補充揭露事項。",
+      "end_date": "2026-11-27",
+      "kind": "法說會",
+      "location": "台北君悅酒店三樓凱悅廳二區宴會廳 (台北市信義區松壽路2號)",
+      "name": "英柏得",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "symbol": "7843.TW",
+      "time": "14:30"
     },
     {
       "cancelled": false,
@@ -26640,7 +26703,7 @@
       "end_date": "2026-12-21",
       "kind": "法說會",
       "location": "台北市中正區重慶南路一段2號12F (台開金融大樓12M4會議室)",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "3708.TW",
       "time": "14:00"
@@ -37207,6 +37270,12 @@
         "period": "2026-11"
       }
     },
+    "7843.TW": {
+      "eps": {
+        "detected_at": null,
+        "period": "2026-Q3"
+      }
+    },
     "7855.TW": {
       "eps": {
         "detected_at": "2026-11-15",
@@ -37217,6 +37286,12 @@
         "period": "2026-11"
       }
     },
+    "7861.TW": {
+      "eps": {
+        "detected_at": null,
+        "period": "2026-Q3"
+      }
+    },
     "7867.TW": {
       "eps": {
         "detected_at": "2026-11-17",
@@ -37225,6 +37300,12 @@
       "revenue_growth": {
         "detected_at": "2026-12-12",
         "period": "2026-11"
+      }
+    },
+    "7901.TW": {
+      "eps": {
+        "detected_at": null,
+        "period": "2026-Q3"
       }
     },
     "8011.TW": {
@@ -38257,6 +38338,21 @@
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
       "summary_reviewed_at": null,
       "symbol": "6467.TW",
+      "time": ""
+    },
+    {
+      "cancelled": false,
+      "date": "2026-07-22",
+      "description": "已公告股東會日期",
+      "due_date": "2026-07-23",
+      "end_date": "2026-07-22",
+      "kind": "股東臨時會",
+      "location": "",
+      "name": "英柏得",
+      "reason": "股東臨時會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
+      "summary_reviewed_at": null,
+      "symbol": "7843.TW",
       "time": ""
     },
     {
@@ -55095,6 +55191,21 @@
       "symbol": "7827.TW"
     },
     {
+      "cancelled": false,
+      "date": "2026-11-16",
+      "description": "本次上市前業績發表會將由公司經營團隊說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司董事會暨上市審議委員會要求補充揭露事項",
+      "due_date": "2026-11-17",
+      "end_date": "2026-11-16",
+      "kind": "法說會",
+      "location": "台北遠東香格里拉飯店3樓宴會廳(台北市敦化南路二段201號)",
+      "name": "貝爾威勒",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "summary_reviewed_at": null,
+      "symbol": "7861.TW",
+      "time": "15:00"
+    },
+    {
       "date": "2026-11-17",
       "due_date": "2026-11-17",
       "kind": "財報",
@@ -55763,6 +55874,21 @@
       "summary_reviewed_at": "2026-10-03",
       "symbol": "7769.TW",
       "time": "09:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-17",
+      "description": "(1)本公司依「臺灣證券交易所股份有限公司有價證券初次上市前業績發表會實施要點」規定，於上市前辦理股票初次上市前業績發表會。 (2)本次業績發表會將說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司董事會暨上市審議委員會要求補充揭露事項。",
+      "due_date": "2026-11-18",
+      "end_date": "2026-11-17",
+      "kind": "法說會",
+      "location": "台北萬豪酒店 (地址：台北市中山區樂群二路199號8樓)",
+      "name": "大大寬頻",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "summary_reviewed_at": null,
+      "symbol": "7901.TW",
+      "time": "14:30"
     },
     {
       "cancelled": false,
@@ -60398,6 +60524,21 @@
       "summary_reviewed_at": "2026-10-03",
       "symbol": "7768.TW",
       "time": "14:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-27",
+      "description": "(1)本公司依「臺灣證券交易所股份有限公司有價證券初次上市前業績發表會實施要點」規定，於上市前辦理股票初次上市前業績發表會。 (2)本次業績發表會將由本公司經營團隊說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司董事會暨上市審議委員會要求補充揭露事項。",
+      "due_date": "2026-11-28",
+      "end_date": "2026-11-27",
+      "kind": "法說會",
+      "location": "台北君悅酒店三樓凱悅廳二區宴會廳 (台北市信義區松壽路2號)",
+      "name": "英柏得",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "summary_reviewed_at": null,
+      "symbol": "7843.TW",
+      "time": "14:30"
     },
     {
       "cancelled": false,
@@ -78533,5 +78674,5 @@
       "time": "14:30"
     }
   ],
-  "updated_at": "2026-12-19T00:22:11+08:00"
+  "updated_at": "2026-12-19T23:31:10+08:00"
 }
