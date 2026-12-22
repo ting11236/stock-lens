@@ -1,0 +1,498 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261222-2884-completion-v1",
+    "ready": true,
+    "created_at": "2026-12-22T21:32:13.803896+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:dfffa1982f81932b04f878fed75b7600442c782dccf82f0f7d2fc8b512f0cf39",
+    "whole_company_count": 0,
+    "work_type": "change_update"
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261222-2884-completion-v1-developments",
+      "task_id": "monitor-2884-esun-sitc-share-swap",
+      "project_id": "2884-esun-sitc-share-swap",
+      "event_id": "2884-esun-sitc-completed-20261220",
+      "company_code": "2884",
+      "company_name": "玉山金",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:461e7157ce46879d945bd76d5602e4595ee8db9912c75115f537b9cd8947875f",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:19fa855ad293914893a2ebe6d80d41c83d8546019ecc5c4916566c5c81755341",
+      "expected_overview_version": "sha256:887778698e86351fd5e4b2aa49eba26d91db126e8a25774dbdb7577d19ee4fbd",
+      "old_content": {
+        "text": "2026年10月5日玉山金公告取得三商美邦保險代理人100%股權，交割基準日訂為2026年11月6日；已取得金管會9月22日核准及公平會9月24日不禁止決議。10月5日為訂定交割日期，不能寫成已完成交割。標的是保險代理人公司，須與三商美邦人壽的股份轉換分開；本則未揭露交易金額或收入與獲利增量，不用人壽併購金額代填。\n（以上保代資料查閱於2026年10月7日；本次未追查交割結果。）\n\n公司發展方向：推進玉山投信的集團整合。2026年11月9日，玉山金與代子公司發布兩則公告，說明同一件股份轉換案的日期調整。\n預訂股份轉換基準日由2027年1月4日提前至2026年12月20日，尚未確認轉換完成。公司說明，調整是考量股東權益、產業競爭及集團整合需求。\n這次標的是玉山投信，與前段保險代理人交易及三商美邦人壽股份轉換分開記錄。公司表示這項時程變更對財務業務沒有影響；這兩則公告沒有新增對價、換股比例或收益預估。\n後續觀察：確認股份轉換是否按期完成，再追蹤整合成效。這是研究追蹤方向。",
+        "period": "原2026-10-05保代事件保留；新增2026-11-09投信時程修正",
+        "sources": [
+          "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15",
+          "esun-181413",
+          "esun-183719"
+        ],
+        "projects": [
+          {
+            "project_id": "2884-esun-sitc-share-swap",
+            "name": "玉山投信股份轉換時程調整",
+            "type": "既有併購／組織整合",
+            "uses_and_customers": "投信事業集團整合；本次公告未新增客戶資訊",
+            "status": "基準日調整，未確認轉換完成",
+            "commercial_timing": "預訂2026-12-20股份轉換基準日，原2027-01-04；非產品商用日",
+            "revenue_contribution": "時程變更公告稱財務業務影響無；未新增收益預估",
+            "sources": [
+              "esun-181413",
+              "esun-183719"
+            ],
+            "reviewed_at": "2026-11-12",
+            "event_date": "2026-11-09",
+            "research_completion": "event_complete_with_disclosed_gaps"
+          }
+        ],
+        "reviewed_at": "2026-11-12",
+        "update_id": "research-20261112-2884-v1-developments",
+        "research_completion": "event_complete_with_disclosed_gaps",
+        "retained_events": [
+          {
+            "event": "三商美邦保險代理人股權交割日期公告",
+            "reviewed_at": "2026-10-07",
+            "content": {
+              "text": "2026年10月5日玉山金公告取得三商美邦保險代理人100%股權，交割基準日訂為2026年11月6日；已取得金管會9月22日核准及公平會9月24日不禁止決議。10月5日為訂定交割日期，不能寫成已完成交割。標的是保險代理人公司，須與三商美邦人壽的股份轉換分開；本則未揭露交易金額或收入與獲利增量，不用人壽併購金額代填。",
+              "period": "2026-10-05公告／未來計畫另列",
+              "sources": [
+                "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15"
+              ],
+              "reviewed_at": "2026-10-07"
+            }
+          }
+        ]
+      },
+      "new_content": {
+        "text": "2026年10月5日玉山金公告取得三商美邦保險代理人100%股權，交割基準日訂為2026年11月6日；已取得金管會9月22日核准及公平會9月24日不禁止決議。10月5日為訂定交割日期，不能寫成已完成交割。標的是保險代理人公司，須與三商美邦人壽的股份轉換分開；本則未揭露交易金額或收入與獲利增量，不用人壽併購金額代填。\n（保代歷史資料本次未續查。）\n\n玉山金12/20公告，玉山投信股份轉換已於當日完成，成為100%持股子公司；本案經金管會12/14核准。原預訂轉換階段現更新為已完成股份轉換；公告另列股款交割日12/30，不能稱全部股款已交割。未新增收益或整合獲利量化，不以持股100%推算營收貢獻。保代及人壽交易仍分案。",
+        "period": "保代歷史事件保留；玉山投信2026-12-20轉換完成",
+        "sources": [
+          "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15",
+          "esun-181413",
+          "esun-183719",
+          "2884-esun-sitc-completed-20261220"
+        ],
+        "projects": [
+          {
+            "project_id": "2884-esun-sitc-share-swap",
+            "name": "玉山投信股份轉換時程調整",
+            "type": "既有併購／組織整合",
+            "uses_and_customers": "投信事業集團整合；本次公告未新增客戶資訊",
+            "status": "2026-12-20股份轉換完成，成為100%子公司；股款交割訂12/30",
+            "commercial_timing": "12/20轉換完成；12/30股款交割非商用日",
+            "revenue_contribution": "時程變更公告稱財務業務影響無；未新增收益預估",
+            "sources": [
+              "esun-181413",
+              "esun-183719",
+              "2884-esun-sitc-completed-20261220"
+            ],
+            "reviewed_at": "2026-12-22",
+            "event_date": "2026-12-20",
+            "research_completion": "event_complete_with_disclosed_gaps"
+          }
+        ],
+        "reviewed_at": "2026-12-22",
+        "update_id": "research-20261112-2884-v1-developments",
+        "research_completion": "event_complete_with_disclosed_gaps",
+        "retained_events": [
+          {
+            "event": "三商美邦保險代理人股權交割日期公告",
+            "reviewed_at": "2026-10-07",
+            "content": {
+              "text": "2026年10月5日玉山金公告取得三商美邦保險代理人100%股權，交割基準日訂為2026年11月6日；已取得金管會9月22日核准及公平會9月24日不禁止決議。10月5日為訂定交割日期，不能寫成已完成交割。標的是保險代理人公司，須與三商美邦人壽的股份轉換分開；本則未揭露交易金額或收入與獲利增量，不用人壽併購金額代填。",
+              "period": "2026-10-05公告／未來計畫另列",
+              "sources": [
+                "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15"
+              ],
+              "reviewed_at": "2026-10-07"
+            }
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2884-esun-sitc-completed-20261220",
+          "title": "玉山金控公告完成股份轉換案使玉山投信成為100% 持股子公司",
+          "publisher": "玉山金/公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-20",
+          "accessed_at": "2026-12-22",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-20-官方監看/區間公告及正文.json",
+          "file_sha256": "sha256:0586c1c1273a876bc4634b54de272f19f7d020245123c2ceda7a05e14e807624",
+          "read_scope": "2884.TW|2026-12-20|145716|1"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/最新完整基線_20261221_2884.json",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false,
+      "research_completed_at": "2026-12-22T21:32:13.803896+08:00"
+    }
+  ],
+  "before_official_records": {
+    "2884.TW": {
+      "name": "玉山金",
+      "reviewed_at": null,
+      "research_completion": "partial",
+      "sources": {
+        "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15": {
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "公告本公司取得三商美邦保險代理人股份有限公司100%股權案之股份買賣交割基準日",
+          "published_at": "2026-10-05",
+          "accessed_at": "2026-10-07",
+          "supports": "公司公告正文，官方10/6出表快照；本輪重新閱讀網站交接保存正文",
+          "publisher": "證交所／2884"
+        },
+        "esun-181413": {
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "本公司公告調整與玉山投信股份轉換案之股份轉換基準日",
+          "publisher": "玉山金／證交所",
+          "published_at": "2026-11-09",
+          "accessed_at": "2026-11-11",
+          "statement": "1.事實發生日:115/11/09\n2.原公告申報日期:115/09/01\n3.簡述原公告申報內容:\n玉山金控與玉山投信進行股份轉換（以下簡稱「本股份轉換案」）一案，\n原暫訂股份轉換基準日為民國116年1月4日。\n4.變動緣由及主要內容:\n考量股東權益及衡酌產業競爭與集團整合需求，依據115年9月1日\n董事會決議暨「股份轉換契約」第5.2條，經雙方董事長同意將股份轉換基準日\n從原116年1月4日調整為115年12月20日。\n5.變動後對公司財務業務之影響:無。\n6.其他應敘明事項:無。",
+          "source_evidence_file": "研究進度/來源留存/2026-11-11-官方監看/new-material-announcements.json.gz"
+        },
+        "esun-183719": {
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "玉山金控代子公司玉山投信公告\r\n調整股份轉換案之股份轉換基準日",
+          "publisher": "玉山金／證交所",
+          "published_at": "2026-11-09",
+          "accessed_at": "2026-11-11",
+          "statement": "1.事實發生日:115/11/09\n2.原公告申報日期:115/09/01\n3.簡述原公告申報內容:\n玉山金控與玉山投信進行股份轉換（以下簡稱「本股份轉換案」）一案，\n原暫訂股份轉換基準日為民國116年1月4日。\n4.變動緣由及主要內容:\n考量股東權益及衡酌產業競爭與集團整合需求，依據115年9月1日\n董事會決議暨「股份轉換契約」第5.2條，經雙方董事長同意將股份\n轉換基準日從原116年1月4日調整為115年12月20日。\n5.變動後對公司財務業務之影響:無。\n6.其他應敘明事項:無。",
+          "source_evidence_file": "研究進度/來源留存/2026-11-11-官方監看/new-material-announcements.json.gz"
+        }
+      },
+      "limitations": [
+        "僅部分章節已查核；完整公司研究尚未完成。",
+        "本次只查核受影響章節，不代表整家公司查核完成。"
+      ],
+      "developments": {
+        "text": "2026年10月5日玉山金公告取得三商美邦保險代理人100%股權，交割基準日訂為2026年11月6日；已取得金管會9月22日核准及公平會9月24日不禁止決議。10月5日為訂定交割日期，不能寫成已完成交割。標的是保險代理人公司，須與三商美邦人壽的股份轉換分開；本則未揭露交易金額或收入與獲利增量，不用人壽併購金額代填。\n（以上保代資料查閱於2026年10月7日；本次未追查交割結果。）\n\n公司發展方向：推進玉山投信的集團整合。2026年11月9日，玉山金與代子公司發布兩則公告，說明同一件股份轉換案的日期調整。\n預訂股份轉換基準日由2027年1月4日提前至2026年12月20日，尚未確認轉換完成。公司說明，調整是考量股東權益、產業競爭及集團整合需求。\n這次標的是玉山投信，與前段保險代理人交易及三商美邦人壽股份轉換分開記錄。公司表示這項時程變更對財務業務沒有影響；這兩則公告沒有新增對價、換股比例或收益預估。\n後續觀察：確認股份轉換是否按期完成，再追蹤整合成效。這是研究追蹤方向。",
+        "period": "原2026-10-05保代事件保留；新增2026-11-09投信時程修正",
+        "sources": [
+          "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15",
+          "esun-181413",
+          "esun-183719"
+        ],
+        "projects": [
+          {
+            "project_id": "2884-esun-sitc-share-swap",
+            "name": "玉山投信股份轉換時程調整",
+            "type": "既有併購／組織整合",
+            "uses_and_customers": "投信事業集團整合；本次公告未新增客戶資訊",
+            "status": "基準日調整，未確認轉換完成",
+            "commercial_timing": "預訂2026-12-20股份轉換基準日，原2027-01-04；非產品商用日",
+            "revenue_contribution": "時程變更公告稱財務業務影響無；未新增收益預估",
+            "sources": [
+              "esun-181413",
+              "esun-183719"
+            ],
+            "reviewed_at": "2026-11-12",
+            "event_date": "2026-11-09",
+            "research_completion": "event_complete_with_disclosed_gaps"
+          }
+        ],
+        "reviewed_at": "2026-11-12",
+        "update_id": "research-20261112-2884-v1-developments",
+        "research_completion": "event_complete_with_disclosed_gaps",
+        "retained_events": [
+          {
+            "event": "三商美邦保險代理人股權交割日期公告",
+            "reviewed_at": "2026-10-07",
+            "content": {
+              "text": "2026年10月5日玉山金公告取得三商美邦保險代理人100%股權，交割基準日訂為2026年11月6日；已取得金管會9月22日核准及公平會9月24日不禁止決議。10月5日為訂定交割日期，不能寫成已完成交割。標的是保險代理人公司，須與三商美邦人壽的股份轉換分開；本則未揭露交易金額或收入與獲利增量，不用人壽併購金額代填。",
+              "period": "2026-10-05公告／未來計畫另列",
+              "sources": [
+                "announcement-c9207837b71e93cade4c34f18a1c13b9218a9aaa5bad06dde809fa39db739a15"
+              ],
+              "reviewed_at": "2026-10-07"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "before_overviews": {
+    "2884.TW": {
+      "name": "玉山金",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "臺灣50業務",
+      "source_row": 25,
+      "business": "銀行、證券及金融投資；2026年9月納入三商壽",
+      "direction": "銀行以外擴及人壽與完整金融服務平台",
+      "profit_mechanism": "上半年主要仍由銀行利差與手續費貢獻；9月人壽併入尚未反映於H1",
+      "status": "業務概述已整理；分部獲利未逐項量化",
+      "screening": "收購／資本投入；壽險收購股份轉換",
+      "urls": [
+        "https://www.esunfhc.com/zh-tw/investor-relations/mergers-and-acquisitions",
+        "https://www.esunfhc.com/zh-tw/news-center/news-center/news?category=esunfhc",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "金控淨收益",
+        "fy2024": 761.4454499999999,
+        "fy2025": 917.09835,
+        "q32025": 246.25986,
+        "q42025": 239.63595999999998,
+        "q12026": 251.69421,
+        "q22026": 286.73885,
+        "ttm": 1024.32888,
+        "h1_operating_profit": null,
+        "h1_nonoperating": null,
+        "h1_pretax": 267.6935,
+        "h1_parent_profit": 214.34369,
+        "h1_operating_margin": null,
+        "h1_nonoperating_share": "",
+        "fy2025_parent_profit": 343.42232,
+        "q22026_parent_profit": 113.77412,
+        "screening": "未觸發本次篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 538.43306,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "金控淨收益",
+            "revenue": 761.4454499999999,
+            "net_income": 261.27505,
+            "eps": 1.63,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "金控淨收益",
+            "revenue": 431.20252999999997,
+            "net_income": 167.70432,
+            "eps": 1.04,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "金控淨收益",
+            "revenue": 677.46239,
+            "net_income": 262.03468,
+            "eps": 1.62,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "金控淨收益",
+            "revenue": 917.09835,
+            "net_income": 343.42232,
+            "eps": 2.12,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "金控淨收益",
+            "revenue": 251.69421,
+            "net_income": 100.56957,
+            "eps": 0.62,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "金控淨收益",
+            "revenue": 538.43306,
+            "net_income": 214.34369,
+            "eps": 1.32,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 1.43,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 1.54,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 1.1,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": 1.41,
+            "basis": "金控淨收益",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "金控淨收益",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 246.25986000000006,
+              "eps": 0.5800000000000001,
+              "net_income": 94.33035999999998
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 239.63595999999995,
+              "eps": 0.5,
+              "net_income": 81.38764000000003
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 251.69421,
+              "eps": 0.62,
+              "net_income": 100.56957
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 286.73884999999996,
+              "eps": 0.7000000000000001,
+              "net_income": 113.77412000000001
+            }
+          ],
+          "ttms": 1024.32888,
+          "ttm_eps": 2.4000000000000004,
+          "ttm_parent_profit": 390.06169000000006,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）金控淨收益 1,024.33 億元；每股盈餘 2.40 元；歸母淨利 390.06 億元。營收未扣成本與費用，不等於獲利。獲利機制：上半年主要仍由銀行利差與手續費貢獻；9月人壽併入尚未反映於H1。",
+      "events": [
+        {
+          "period": "2026-09-01",
+          "type": "收購／資本投入",
+          "status": "已核對公司新聞",
+          "text": "完成三商壽交割並成為子公司；董事會通過160億元增資。尚未反映2026H1財務。",
+          "urls": [
+            "https://www.esunfhc.com/zh-tw/news-center/news-center/news?category=esunfhc"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "period": "2026-09-01",
+          "type": "壽險收購股份轉換",
+          "status": "交易雙方官網確認；後續財報待核",
+          "text": "三商美邦加入玉山金控成為壽險子公司；本表2026H1仍是交易前口徑，不能當作交易後完整集團營收。",
+          "urls": [
+            "https://www.mli.com.tw/sites/mliportal/about/company",
+            "https://www.esunfhc.com/zh-tw/investor-relations/mergers-and-acquisitions"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "待補查／無可用金額",
+          "period": "未確認",
+          "scope": "整體營收",
+          "unit": null,
+          "low": null,
+          "high": null,
+          "published_at": null,
+          "limitations": "本次未取得可核對的整體营收金額預估；不代表公司從未提供財測或沒有法人研究",
+          "urls": [
+            "https://www.esunfhc.com/zh-tw/investor-relations/mergers-and-acquisitions",
+            "https://www.esunfhc.com/zh-tw/news-center/news-center/news?category=esunfhc"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "2884",
+            "name": "玉山金",
+            "date": "2026-06-30",
+            "type": "fh",
+            "basis": "合併",
+            "assets": 48710.65561,
+            "liabilities": 45888.95075,
+            "equity": 2821.70486,
+            "parent_equity": 2817.7310399999997,
+            "cash": 516.76634,
+            "current_assets": null,
+            "current_liabilities": null,
+            "listed_borrowings": null,
+            "listed_leases": 53.17768,
+            "operating_cashflow": -180.19743,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "2884",
+            "name": "玉山金",
+            "date": "2025-12-31",
+            "type": "fh",
+            "basis": "合併",
+            "assets": 45165.332030000005,
+            "liabilities": 42433.89213,
+            "equity": 2731.4399,
+            "parent_equity": 2727.43929,
+            "cash": 438.39304,
+            "current_assets": null,
+            "current_liabilities": null,
+            "listed_borrowings": null,
+            "listed_leases": 55.33787,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "金融／異業報表。流動比率及現金覆蓋比不套用一般業判讀。資本適足率已補銀行、金控及華票；保險與證券監理指標未補齊。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=2887&companyId=2382&companyId=2360&companyId=2885&companyId=2884\nhttps://mopsfin.twse.com.tw/compare/adequacy?compareItem=FinancialHoldingCapitalAdequacy&ys=20262&qnumber=2&quarter=true&finCompanyId=2880&finCompanyId=2881&finCompanyId=2882&finCompanyId=2883&finCompanyId=2884&finCompanyId=2885&finCompanyId=2886&finCompanyId=2887&finCompanyId=2889&finCompanyId=2890&finCompanyId=2891&finCompanyId=2892&finCompanyId=5880",
+        "regulatory": {
+          "capital_adequacy": 1.18579994,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "金控集團"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "2884.TW": "sha256:ae2e77c22291c24835f6d4bcea9a8ffd340dbe888ea2a3489b243508b1d569e0"
+  },
+  "source_evidence_verification": [
+    {
+      "source_id": "2884-esun-sitc-completed-20261220",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-20-官方監看/區間公告及正文.json",
+      "sha256": "sha256:0586c1c1273a876bc4634b54de272f19f7d020245123c2ceda7a05e14e807624",
+      "official_event_keys": [
+        "2884.TW|2026-12-20|145716|1"
+      ],
+      "full_bodies_verified": true
+    }
+  ],
+  "adoption_rules": {
+    "company_reviewed_at_preserved": true,
+    "old_sources_and_unaffected_chapters_preserved": true,
+    "6902_code_platform_distinct_from_RooCash_legacy_preserved": true,
+    "conditions_and_stages_preserved": true,
+    "other_candidates_internal_only": true,
+    "whole_company_count": 0,
+    "company_event_count": 1,
+    "global_cutoff_not_advanced": true
+  }
+}
