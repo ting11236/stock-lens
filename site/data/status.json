@@ -1,29 +1,29 @@
 {
   "errors": {},
-  "latest_price_date": "2026-12-22",
+  "latest_price_date": "2026-12-23",
   "price_source": {
     "note": "更新成功表示來源與格式檢查通過；行情日期以latest_price_date為準。",
-    "received_date": "2026-12-22",
+    "received_date": "2026-12-23",
     "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999"
   },
   "quarterly_coverage": {
     "balance": {
-      "received_companies": 1056,
-      "retained_statement_companies": 1057
+      "received_companies": 1057,
+      "retained_statement_companies": 1058
     },
     "eps": {
-      "received_companies": 1091,
-      "retained_statement_companies": 1092
+      "received_companies": 1092,
+      "retained_statement_companies": 1093
     },
     "income": {
-      "received_companies": 1056,
-      "retained_statement_companies": 1057
+      "received_companies": 1057,
+      "retained_statement_companies": 1058
     },
     "margins": {
-      "received_companies": 1061,
-      "retained_statement_companies": 1062
+      "received_companies": 1062,
+      "retained_statement_companies": 1063
     }
   },
-  "since": "2026-12-22T13:34:06+00:00",
+  "since": "2026-12-23T17:24:38+00:00",
   "state": "ok"
 }
