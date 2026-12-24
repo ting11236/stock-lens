@@ -1,11 +1,6 @@
 {
   "basis": "各標的當日收盤價×融資張數×1000，除以同日市場融資金額；缺價時為下限，含ETF。",
-  "errors": [
-    "2026-12-21 tpex_prices TimeoutError",
-    "2026-12-21 tpex ValueError",
-    "2026-12-22 tpex_prices TimeoutError",
-    "2026-12-22 tpex ValueError"
-  ],
+  "errors": [],
   "history": [
     {
       "combined": {
@@ -6844,5 +6839,5 @@
   ],
   "method_version": "same-day-collateral-v1",
   "schema_version": 1,
-  "updated_at": "2026-12-24T21:42:17+08:00"
+  "updated_at": "2026-12-25T01:21:04+08:00"
 }
