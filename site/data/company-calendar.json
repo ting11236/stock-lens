@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -3452,7 +3452,7 @@
     "3708.TW": {
       "next_conference": null,
       "next_shareholders": null,
-      "summary_reviewed_at": null
+      "summary_reviewed_at": "2026-10-03"
     },
     "3711.TW": {
       "next_conference": null,
@@ -5381,6 +5381,11 @@
       "summary_reviewed_at": null
     },
     "7867.TW": {
+      "next_conference": null,
+      "next_shareholders": null,
+      "summary_reviewed_at": null
+    },
+    "7874.TW": {
       "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": null
@@ -18768,6 +18773,18 @@
     {
       "cancelled": false,
       "date": "2026-11-26",
+      "description": "(1)本公司依「臺灣證券交易所股份有限公司有價證券初次上市前業績發表會實施要點」之規定，於上市前辦理股票初次上市前法人說明會。 (2)本次法人說明會將說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司上市審議委員會詢問重點暨臺灣證券交易所股份有限公司要求於公開說明書及評估報告補充揭露事項等項目。",
+      "end_date": "2026-11-26",
+      "kind": "法說會",
+      "location": "台北寒舍艾美 3 樓琥珀廳(地點：台北市信義區松仁路 38 號 3 樓)",
+      "name": "禾碩康-KY",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "symbol": "7874.TW",
+      "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-26",
       "description": "本公司受邀參加元大證券舉辦之線上法人說明會，說明115年第3季財務業務相關資訊。",
       "end_date": "2026-11-26",
       "kind": "法說會",
@@ -24551,7 +24568,7 @@
       "end_date": "2026-12-21",
       "kind": "法說會",
       "location": "台北市中正區重慶南路一段2號12F (台開金融大樓12M4會議室)",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "3708.TW",
       "time": "14:00"
@@ -25585,6 +25602,23 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
       "symbol": "2305.TW",
       "time": "14:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-24",
+      "description": "更新115年度簡式合併財務預測資訊",
+      "end_date": "2026-12-24",
+      "fact_date": "2026-12-24",
+      "kind": "重大訊息",
+      "name": "中工",
+      "research_impact": {
+        "policy": "research-impact-v1",
+        "reason": "財務預測變更",
+        "status": "material"
+      },
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "symbol": "2515.TW",
+      "time": "144200"
     },
     {
       "cancelled": false,
@@ -36338,6 +36372,12 @@
         "period": "2026-11"
       }
     },
+    "7874.TW": {
+      "eps": {
+        "detected_at": null,
+        "period": "2026-Q3"
+      }
+    },
     "7901.TW": {
       "eps": {
         "detected_at": null,
@@ -37324,37 +37364,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "name": "2026-11 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
     },
     {
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -44573,11 +44613,11 @@
       "date": "2026-11-11",
       "due_date": "2026-11-11",
       "kind": "財報",
-      "name": "上緯控股",
+      "name": "上緯投控",
       "period": "2026-Q3",
       "reason": "財報數字更新至 2026-Q3，摘要待同步",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": null,
+      "summary_reviewed_at": "2026-10-03",
       "symbol": "3708.TW"
     },
     {
@@ -58931,6 +58971,21 @@
     {
       "cancelled": false,
       "date": "2026-11-26",
+      "description": "(1)本公司依「臺灣證券交易所股份有限公司有價證券初次上市前業績發表會實施要點」之規定，於上市前辦理股票初次上市前法人說明會。 (2)本次法人說明會將說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任、臺灣證券交易所股份有限公司上市審議委員會詢問重點暨臺灣證券交易所股份有限公司要求於公開說明書及評估報告補充揭露事項等項目。",
+      "due_date": "2026-11-27",
+      "end_date": "2026-11-26",
+      "kind": "法說會",
+      "location": "台北寒舍艾美 3 樓琥珀廳(地點：台北市信義區松仁路 38 號 3 樓)",
+      "name": "禾碩康-KY",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
+      "summary_reviewed_at": null,
+      "symbol": "7874.TW",
+      "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-11-26",
       "description": "本公司受邀參加元大證券舉辦之線上法人說明會，說明115年第3季財務業務相關資訊。",
       "due_date": "2026-11-27",
       "end_date": "2026-11-26",
@@ -70735,11 +70790,11 @@
       "date": "2026-12-12",
       "due_date": "2026-12-12",
       "kind": "月營收",
-      "name": "上緯控股",
+      "name": "上緯投控",
       "period": "2026-11",
       "reason": "月營收數字更新至 2026-11，摘要待同步",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": null,
+      "summary_reviewed_at": "2026-10-03",
       "symbol": "3708.TW"
     },
     {
@@ -77970,10 +78025,10 @@
       "end_date": "2026-12-21",
       "kind": "法說會",
       "location": "台北市中正區重慶南路一段2號12F (台開金融大樓12M4會議室)",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
-      "summary_reviewed_at": null,
+      "summary_reviewed_at": "2026-10-03",
       "symbol": "3708.TW",
       "time": "14:00"
     },
@@ -78934,6 +78989,26 @@
     },
     {
       "cancelled": false,
+      "date": "2026-12-24",
+      "description": "更新115年度簡式合併財務預測資訊",
+      "due_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "fact_date": "2026-12-24",
+      "kind": "重大訊息",
+      "name": "中工",
+      "reason": "財務預測變更：更新115年度簡式合併財務預測資訊",
+      "research_impact": {
+        "policy": "research-impact-v1",
+        "reason": "財務預測變更",
+        "status": "material"
+      },
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "2515.TW",
+      "time": "144200"
+    },
+    {
+      "cancelled": false,
       "date": "2026-12-23",
       "description": "本公司受玉山證券邀請舉辦法人說明會",
       "due_date": "2026-12-24",
@@ -79638,5 +79713,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2026-12-25T01:21:12+08:00"
+  "updated_at": "2026-12-26T01:19:48+08:00"
 }
