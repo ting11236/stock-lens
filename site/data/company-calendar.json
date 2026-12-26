@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -3452,7 +3452,7 @@
     "3708.TW": {
       "next_conference": null,
       "next_shareholders": null,
-      "summary_reviewed_at": "2026-10-03"
+      "summary_reviewed_at": null
     },
     "3711.TW": {
       "next_conference": null,
@@ -5925,186 +5925,6 @@
   },
   "errors": [],
   "events": [
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "幸福",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1108.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "興泰",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1235.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "正峰",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1538.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "喬福",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1540.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "科妍",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "1786.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "百達-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "2236.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "第一店",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "2706.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "淘帝-KY",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "2929.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "喬鼎",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "3057.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "全球傳動",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "4540.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "元翎",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "4564.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東臨時會",
-      "location": "",
-      "name": "誠美材",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "4960.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "科定",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "6655.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "台鎔科技",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "6947.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-06-29",
-      "description": "已公告股東會日期",
-      "end_date": "2026-06-29",
-      "kind": "股東常會",
-      "location": "",
-      "name": "稜研科技*-創",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "7812.TW",
-      "time": ""
-    },
     {
       "cancelled": false,
       "date": "2026-06-30",
@@ -37364,37 +37184,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "name": "2026-11 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
     },
     {
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -44613,11 +44433,11 @@
       "date": "2026-11-11",
       "due_date": "2026-11-11",
       "kind": "財報",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "period": "2026-Q3",
       "reason": "財報數字更新至 2026-Q3，摘要待同步",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": "2026-10-03",
+      "summary_reviewed_at": null,
       "symbol": "3708.TW"
     },
     {
@@ -70790,11 +70610,11 @@
       "date": "2026-12-12",
       "due_date": "2026-12-12",
       "kind": "月營收",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "period": "2026-11",
       "reason": "月營收數字更新至 2026-11，摘要待同步",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": "2026-10-03",
+      "summary_reviewed_at": null,
       "symbol": "3708.TW"
     },
     {
@@ -78028,7 +77848,7 @@
       "name": "上緯控股",
       "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
-      "summary_reviewed_at": "2026-10-03",
+      "summary_reviewed_at": null,
       "symbol": "3708.TW",
       "time": "14:00"
     },
@@ -79713,5 +79533,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2026-12-26T01:19:48+08:00"
+  "updated_at": "2026-12-27T00:29:53+08:00"
 }
