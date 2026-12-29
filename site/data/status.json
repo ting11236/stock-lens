@@ -1,9 +1,9 @@
 {
   "errors": {},
-  "latest_price_date": "2026-12-28",
+  "latest_price_date": "2026-12-29",
   "price_source": {
     "note": "更新成功表示來源與格式檢查通過；行情日期以latest_price_date為準。",
-    "received_date": "2026-12-28",
+    "received_date": "2026-12-29",
     "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999"
   },
   "quarterly_coverage": {
@@ -24,6 +24,6 @@
       "retained_statement_companies": 1063
     }
   },
-  "since": "2026-12-28T20:51:37+00:00",
+  "since": "2026-12-29T13:30:29+00:00",
   "state": "ok"
 }
