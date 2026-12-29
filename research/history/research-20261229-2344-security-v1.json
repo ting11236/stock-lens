@@ -1,0 +1,378 @@
+{
+  "manifest": {
+    "schema_version": "1.0",
+    "batch_id": "research-20261229-2344-security-v1",
+    "ready": true,
+    "created_at": "2026-12-29T21:28:28.980374+08:00",
+    "updates_file": "updates.json",
+    "updates_count": 1,
+    "updates_sha256": "sha256:9e1c19a3fd709ae02937961e83642836a06cbeee61795d03f820f992556cd125",
+    "work_type": "change_update",
+    "whole_company_count": 0
+  },
+  "updates": [
+    {
+      "schema_version": "1.0",
+      "update_id": "research-20261229-2344-security-v1-developments",
+      "task_id": "monitor-2344-security-20261227",
+      "project_id": "2344-security-20261227",
+      "event_id": "2344-security-20261227",
+      "company_code": "2344",
+      "company_name": "華邦電",
+      "market": "TWSE",
+      "work_type": "change_update",
+      "operation": "replace",
+      "section": "developments",
+      "expected_old_version": "sha256:93997ac0f1a6857f2bfeb9cc7427be59491c0626a27941935c40e3fdfb7b52e3",
+      "expected_old_version_scope": "current_official_record",
+      "expected_old_section_version": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "expected_overview_version": "sha256:6358b9152b04329dfe21d14eff2bbd71dc60d9c9600f3651aea1a4db260bf6ca",
+      "old_content": null,
+      "new_content": {
+        "text": "華邦電12/28公告，事實發生日12/27，部分資訊系統遭未經授權存取，已採隔離、防護及存取管控，持續調查與資安鑑識。公司截至公告時稱營運與財務無重大影響；是否涉及資料外洩、資料內容及實際影響程度仍待評估。不得將無重大營運影響解讀為已排除外洩、損失確定為零或事件結案；保險理賠欄不適用。後續追蹤調查、必要通報通知與安全改善，本則未提供停產或客戶受損的確定證據，不自行推測。",
+        "period": "事實2026-12-27／公告12-28",
+        "reviewed_at": "2026-12-29",
+        "scope": "event_only",
+        "sources": [
+          "2344.TW|2026-12-28|005705|2"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "2344.TW|2026-12-28|005705|2",
+          "title": "本公司資通安全事故之說明",
+          "publisher": "華邦電/公開資訊觀測站",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "published_at": "2026-12-28",
+          "accessed_at": "2026-12-29",
+          "source_evidence_file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-28-官方監看/區間公告及正文.json",
+          "file_sha256": "sha256:29dd9c6c487bfd8601258f289d0f5ac1202f6405f0f72c077f3365563f170772",
+          "read_scope": "2344.TW|2026-12-28|005705|2"
+        }
+      ],
+      "baseline_file": "/Users/ting/Documents/Codex/台股研究交接/網站回報/事件展望完整基線_20261228_2344.json",
+      "research_completed_at": "2026-12-29T21:28:28.980374+08:00",
+      "whole_company_count": 0,
+      "whole_company_reviewed_at_update": false
+    }
+  ],
+  "before_official_records": {
+    "2344.TW": {
+      "name": "華邦電",
+      "reviewed_at": null,
+      "research_completion": "partial",
+      "sources": {
+        "2344-official-20261124-194124": {
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
+          "title": "公告本公司國內第五次無擔保轉換公司債收足債款",
+          "publisher": "華邦電／公開資訊觀測站",
+          "published_at": "2026-11-24",
+          "accessed_at": "2026-11-25",
+          "source_evidence_file": "研究進度/來源留存/2026-11-24-官方監看/區間公告及正文.json",
+          "json_pointer": "/events/82",
+          "official_statement": "公開資訊觀測站 本資料由 (上市公司) 2344 華邦電 公司提供 序號 1 發言日期 115/11/24 發言時間 19:41:24 發言人 范祥雲 發言人職稱 執行副總經理 發言人電話 (03)5678168 主旨 公告本公司國內第五次無擔保轉換公司債收足債款 符合條款 第 51 款 事實發生日 115/11/24 說明 1.事實發生日:115/11/24 2.公司名稱:華邦電子股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:依據「發行人募集與發行有價證券處理準則」第9條第1項第2款規定辦理 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項): 本公司發行國內第五次無擔保轉換公司債至公告日止，債款代收銀行業已收足所有 應募款項共計新台幣4,027,830,930元整，並匯撥至存儲專戶銀行，特此公告。 以上資料均由各公司依發言當時所屬市場別之規定申報後，由本系統對外公佈，資料如有虛偽不實，均由該公司負責。",
+          "official_request_parameters": {
+            "seq_no": "1",
+            "spoke_time": "194124",
+            "spoke_date": "20261124",
+            "co_id": "2344",
+            "TYPEK": "sii"
+          },
+          "published_timestamp": "2026-11-24T19:41:24+08:00"
+        }
+      },
+      "limitations": [
+        "僅完成2026/11/24收足轉債款事件查核，未完成整家公司研究。"
+      ],
+      "transition": {
+        "text": "2026/11/24融資執行進度：華邦電公告國內第五次無擔保轉換公司債至公告日，債款代收銀行已收足所有應募款項新臺幣4,027,830,930元，並匯撥至存儲專戶銀行。這是已收款的融資里程碑，與僅董事會通過、定價或申報生效不同；款項屬債券籌資，不是銷貨收入或本業獲利。\n研究影響：資金到位與後續債務／潛在稀釋追蹤須從計畫改為已收足債款；本則未揭已轉換股份、實際資金支用進度或下一期報表現金與負債餘額，不將40.2783093億元直接加進既有財報、算淨負債或宣稱已完成特定擴廠。公告未重述票息、轉換價、完整用途及所有條款，本單元不補猜、不用本案取代完整債務條款研究。整家公司財報／新業務仍未完成查核；只更新本項已確認收款事件。",
+        "sources": [
+          "2344-official-20261124-194124"
+        ],
+        "period": "2026/11/24公告事件",
+        "event_id": "2344-20261124-cb-funding-received",
+        "reviewed_at": "2026-11-25",
+        "update_id": "research-20261125-evening-events-v1-2344-transition",
+        "research_completion": "event_lookup_complete_with_disclosed_gaps"
+      }
+    }
+  },
+  "before_overviews": {
+    "2344.TW": {
+      "name": "華邦電",
+      "source_reviewed_at": "2026-10-03",
+      "imported_at": "2026-10-04",
+      "source_filename": "臺灣上市公司營運研究_202610033.numbers",
+      "source_sheet": "臺灣50業務",
+      "source_row": 38,
+      "business": "特殊型DRAM、NOR／NAND及新唐等子公司",
+      "direction": "邊緣AI記憶體；新製程／產能細節待核對",
+      "profit_mechanism": "記憶體售價與製造成本差額，並含新唐合併損益",
+      "status": "業務概述已整理；新案細節待補核",
+      "screening": "H1業外增幅篩選",
+      "urls": [
+        "https://www.winbond.com/hq/about-winbond/news-and-events/news/?__locale=en",
+        "https://winbond.com/hq/support/online-learning/video-item/Whats-Next-for-Memory-Why-AI-Demand-Is-Changing-the-Industry?__locale=en",
+        "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02"
+      ],
+      "financial": {
+        "basis": "合併營業收入",
+        "fy2024": 816.09768,
+        "fy2025": 894.06171,
+        "q32025": 217.70523,
+        "q42025": 266.25074,
+        "q12026": 382.53064,
+        "q22026": 598.43265,
+        "ttm": 1464.91926,
+        "h1_operating_profit": 415.2983,
+        "h1_nonoperating": 11.77,
+        "h1_pretax": 427.06829999999997,
+        "h1_parent_profit": 344.31342,
+        "h1_operating_margin": 0.423357636553352,
+        "h1_nonoperating_share": 0.0275599945020504,
+        "fy2025_parent_profit": 39.61929,
+        "q22026_parent_profit": 243.17032,
+        "screening": "H1業外增幅篩選",
+        "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+        "h1_revenue": 980.96329,
+        "cumulative": {
+          "2024-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 816.09768,
+            "net_income": 6.01001,
+            "eps": 0.14,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=113&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 410.10573999999997,
+            "net_income": -24.03575,
+            "eps": -0.53,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q3": {
+            "basis": "合併營業收入",
+            "revenue": 627.81097,
+            "net_income": 5.39575,
+            "eps": 0.12000000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=03",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2025-Q4": {
+            "basis": "合併營業收入",
+            "revenue": 894.06171,
+            "net_income": 39.61929,
+            "eps": 0.8800000000000001,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=04",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q1": {
+            "basis": "合併營業收入",
+            "revenue": 382.53064,
+            "net_income": 101.1431,
+            "eps": 2.25,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=01",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2026-Q2": {
+            "basis": "合併營業收入",
+            "revenue": 980.96329,
+            "net_income": 344.31342,
+            "eps": 7.65,
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "source_reviewed_at": "2026-10-03"
+          },
+          "2020-Q4": {
+            "eps": 0.33,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=109&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2021-Q4": {
+            "eps": 3.42,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=110&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2022-Q4": {
+            "eps": 3.25,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=111&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          },
+          "2023-Q4": {
+            "eps": -0.29,
+            "basis": "合併營業收入",
+            "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=112&season=04",
+            "source_reviewed_at": "2026-10-04",
+            "eps_only": true
+          }
+        },
+        "rolling": {
+          "period": "2026-Q2",
+          "start_period": "2025-Q3",
+          "basis": "合併營業收入",
+          "quarters": [
+            {
+              "period": "2025-Q3",
+              "revenue": 217.70523000000003,
+              "eps": 0.65,
+              "net_income": 29.4315
+            },
+            {
+              "period": "2025-Q4",
+              "revenue": 266.25073999999995,
+              "eps": 0.7600000000000001,
+              "net_income": 34.22354
+            },
+            {
+              "period": "2026-Q1",
+              "revenue": 382.53064,
+              "eps": 2.25,
+              "net_income": 101.1431
+            },
+            {
+              "period": "2026-Q2",
+              "revenue": 598.43265,
+              "eps": 5.4,
+              "net_income": 243.17032
+            }
+          ],
+          "ttms": 1464.9192600000001,
+          "ttm_eps": 9.06,
+          "ttm_parent_profit": 407.96846,
+          "formula": "前一年全年＋今年截至本季累計－去年截至同季累計；第四季直接使用全年數字"
+        }
+      },
+      "summary": "最近 12 個月（2025-Q3 至 2026-Q2）合併營業收入 1,464.92 億元；每股盈餘 9.06 元；歸母淨利 407.97 億元。營收未扣成本與費用，不等於獲利。獲利機制：記憶體售價與製造成本差額，並含新唐合併損益。",
+      "events": [
+        {
+          "period": "2026H1 vs 2025H1",
+          "type": "業外增加",
+          "status": "數值篩選；原因待核對",
+          "text": "業外由-7.04億元變為11.77億元；增額≥1億元且超過去年絕對值。未確認全屬非經常性。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&season=02",
+            "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=114&season=02"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        },
+        {
+          "event_id": "2344-20261124-cb-funding-received",
+          "type": "轉換公司債已收足債款",
+          "period": "2026-11-24公告",
+          "event_date": "2026-11-24",
+          "status": "債款已收足並匯撥專戶",
+          "text": "2026/11/24融資執行進度：華邦電公告國內第五次無擔保轉換公司債至公告日，債款代收銀行已收足所有應募款項新臺幣4,027,830,930元，並匯撥至存儲專戶銀行。這是已收款的融資里程碑，與僅董事會通過、定價或申報生效不同；款項屬債券籌資，不是銷貨收入或本業獲利。\n研究影響：資金到位與後續債務／潛在稀釋追蹤須從計畫改為已收足債款；本則未揭已轉換股份、實際資金支用進度或下一期報表現金與負債餘額，不將40.2783093億元直接加進既有財報、算淨負債或宣稱已完成特定擴廠。公告未重述票息、轉換價、完整用途及所有條款，本單元不補猜、不用本案取代完整債務條款研究。整家公司財報／新業務仍未完成查核；只更新本項已確認收款事件。",
+          "urls": [
+            "https://mopsov.twse.com.tw/mops/web/ajax_t05st01"
+          ],
+          "reviewed_at": "2026-11-25",
+          "batch_id": "research-20261125-evening-events-v1"
+        }
+      ],
+      "outlooks": [
+        {
+          "type": "法人共識（媒體轉載FactSet）",
+          "period": "2026全年",
+          "scope": "合併營收",
+          "unit": "新台幣億元",
+          "low": 2681.45,
+          "high": null,
+          "published_at": "2026-09-08",
+          "limitations": "营收中位數2681.45億元、最低2590.6609、最高2988.1798；非公司財測，後續修正待核。來源歷史EPS欄誤列淨利，未採用該欄。",
+          "urls": [
+            "https://news.cnyes.com/news/id/6600446"
+          ],
+          "source_reviewed_at": "2026-10-03"
+        }
+      ],
+      "balance_sheet": {
+        "statements": [
+          {
+            "symbol": "2344",
+            "name": "華邦電",
+            "date": "2026-06-30",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 2930.34319,
+            "liabilities": 1194.9180199999998,
+            "equity": 1735.42517,
+            "parent_equity": 1650.09628,
+            "cash": 430.14862,
+            "current_assets": 1471.6478499999998,
+            "current_liabilities": 921.04416,
+            "listed_borrowings": 255.55345,
+            "listed_leases": 18.85179,
+            "operating_cashflow": 356.72051999999996,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=3231&companyId=2301&companyId=2344&companyId=2412&companyId=3665",
+            "cashflow_source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=CashflowStatement&ys=20262&quarter=false&companyId=3231&companyId=2301&companyId=2344&companyId=2412&companyId=3665",
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": "2026 上半年累計"
+          },
+          {
+            "symbol": "2344",
+            "name": "華邦電",
+            "date": "2025-12-31",
+            "type": "ci",
+            "basis": "合併",
+            "assets": 1921.92067,
+            "liabilities": 780.61936,
+            "equity": 1141.3013099999998,
+            "parent_equity": 1079.3596699999998,
+            "cash": 157.33774,
+            "current_assets": 731.91129,
+            "current_liabilities": 466.15224,
+            "listed_borrowings": 291.38382,
+            "listed_leases": 21.06542,
+            "operating_cashflow": null,
+            "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20254&quarter=false&companyId=3231&companyId=2301&companyId=2344&companyId=2412&companyId=3665",
+            "cashflow_source_url": null,
+            "reviewed_at": "2026-10-04",
+            "unit": "億元",
+            "cashflow_period": null
+          }
+        ],
+        "note": "現金僅現金及約當現金，未含定存或其他金融資產。表列借款債券及其現金差非完整淨負債，一年內到期借款可能併入其他負債。",
+        "basis": "合併",
+        "source_url": "https://mopsfin.twse.com.tw/compare/report?compareItem=BalanceSheet&ys=20262&quarter=false&companyId=3231&companyId=2301&companyId=2344&companyId=2412&companyId=3665",
+        "regulatory": {
+          "capital_adequacy": null,
+          "npl_ratio": null,
+          "coverage_ratio": null,
+          "capital_type": "未取得／不適用"
+        }
+      }
+    }
+  },
+  "adopted_record_sha256": {
+    "2344.TW": "sha256:02b615fbdd3a4901377cf0f1229b9861d9c332663a5c15586344341daec9b3b2"
+  },
+  "source_evidence_verification": [
+    {
+      "source_id": "2344.TW|2026-12-28|005705|2",
+      "file": "/Users/ting/Documents/Codex/台股研究交接/研究進度/來源留存/2026-12-28-官方監看/區間公告及正文.json",
+      "sha256": "sha256:29dd9c6c487bfd8601258f289d0f5ac1202f6405f0f72c077f3365563f170772",
+      "official_event_keys": [
+        "2344.TW|2026-12-28|005705|2"
+      ],
+      "full_bodies_verified": true
+    }
+  ],
+  "adoption_rules": {
+    "company_reviewed_at_preserved": true,
+    "old_sources_and_unaffected_chapters_preserved": true,
+    "2344_investigation_and_unknown_impacts_preserved": true,
+    "conditions_and_stages_preserved": true,
+    "other_candidates_internal_only": true,
+    "whole_company_count": 0,
+    "company_event_count": 1,
+    "global_cutoff_not_advanced": true
+  }
+}
