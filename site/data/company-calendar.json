@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -1895,7 +1895,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "2454.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2027-01-04",
+        "description": "公告本公司116年1月4日至1月5日受邀出席麥格里證券於舊金山及洛杉磯舉辦之非籌資巡迴說明會，簡報資料請參閱公開資訊觀測站。‎",
+        "end_date": "2027-01-05",
+        "kind": "法說會",
+        "location": "舊金山、洛杉磯",
+        "name": "聯發科",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+        "symbol": "2454.TW",
+        "time": "09:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -2345,18 +2356,7 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "2705.TW": {
-      "next_conference": {
-        "cancelled": false,
-        "date": "2026-12-31",
-        "description": "本公司受邀參加兆豐證券舉辦之線上法人說明會，說明公司經營實績及未來展望。",
-        "end_date": "2026-12-31",
-        "kind": "法說會",
-        "location": "線上法人說明會",
-        "name": "六福",
-        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
-        "symbol": "2705.TW",
-        "time": "14:30"
-      },
+      "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -2491,7 +2491,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "2881.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2027-01-04",
+        "description": "討論富邦金控財務及業務相關資訊",
+        "end_date": "2027-01-05",
+        "kind": "法說會",
+        "location": "線上會議",
+        "name": "富邦金",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+        "symbol": "2881.TW",
+        "time": "09:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -2506,7 +2517,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "2884.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2027-01-06",
+        "description": "2026年第3季財業務資訊",
+        "end_date": "2027-01-08",
+        "kind": "法說會",
+        "location": "新加坡、香港",
+        "name": "玉山金",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+        "symbol": "2884.TW",
+        "time": "13:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -2786,18 +2808,7 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "3027.TW": {
-      "next_conference": {
-        "cancelled": false,
-        "date": "2026-12-31",
-        "description": "簡報本公司營運概況",
-        "end_date": "2026-12-31",
-        "kind": "法說會",
-        "location": "https://cathay.webex.com/cathay/j.php?MTID=m981bfdab2b169bd52f73b4d7db864dae",
-        "name": "盛達",
-        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
-        "symbol": "3027.TW",
-        "time": "15:00"
-      },
+      "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -2937,18 +2948,7 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "3057.TW": {
-      "next_conference": {
-        "cancelled": false,
-        "date": "2026-12-31",
-        "description": "115年營運說明暨未來展望",
-        "end_date": "2026-12-31",
-        "kind": "法說會",
-        "location": "新竹科學園區工業東四路21號1樓(本公司會議室)",
-        "name": "喬鼎",
-        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
-        "symbol": "3057.TW",
-        "time": "14:00"
-      },
+      "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -3018,7 +3018,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "3167.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2027-01-07",
+        "description": "本公司受邀參加Citi's 2027 Asia New Horizon Summit，說明營運概況。",
+        "end_date": "2027-01-08",
+        "kind": "法說會",
+        "location": "中國香港特別行政區中區法院道太古廣場(香港港島香格里拉大飯店)",
+        "name": "大量",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+        "symbol": "3167.TW",
+        "time": "11:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -4204,18 +4215,7 @@
     },
     "6214.TW": {
       "next_conference": null,
-      "next_shareholders": {
-        "cancelled": false,
-        "date": "2026-12-31",
-        "description": "已公告股東會日期",
-        "end_date": "2026-12-31",
-        "kind": "股東臨時會",
-        "location": "",
-        "name": "精誠",
-        "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-        "symbol": "6214.TW",
-        "time": ""
-      },
+      "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
     "6215.TW": {
@@ -4294,7 +4294,18 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "6281.TW": {
-      "next_conference": null,
+      "next_conference": {
+        "cancelled": false,
+        "date": "2027-01-04",
+        "description": "本公司受邀參加凱基證券主辦之線上法說會，說明本公司之營運概況、財務及業務相關資訊。",
+        "end_date": "2027-01-04",
+        "kind": "法說會",
+        "location": "線上法說會",
+        "name": "全國電",
+        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+        "symbol": "6281.TW",
+        "time": "14:00"
+      },
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -5137,18 +5148,7 @@
     },
     "7827.TW": {
       "next_conference": null,
-      "next_shareholders": {
-        "cancelled": false,
-        "date": "2026-12-31",
-        "description": "已公告股東會日期",
-        "end_date": "2026-12-31",
-        "kind": "股東臨時會",
-        "location": "",
-        "name": "漢康-KY創",
-        "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-        "symbol": "7827.TW",
-        "time": ""
-      },
+      "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
     "7835.TW": {
@@ -5547,18 +5547,7 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "9912.TW": {
-      "next_conference": {
-        "cancelled": false,
-        "date": "2026-12-31",
-        "description": "公司簡介及營運概況等說明",
-        "end_date": "2026-12-31",
-        "kind": "法說會",
-        "location": "台北市信義區信義路五段7號1樓(證交所資訊展示中心)",
-        "name": "偉聯",
-        "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
-        "symbol": "9912.TW",
-        "time": "14:00"
-      },
+      "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
     },
@@ -26207,6 +26196,30 @@
     {
       "cancelled": false,
       "date": "2027-01-04",
+      "description": "公告本公司116年1月4日至1月5日受邀出席麥格里證券於舊金山及洛杉磯舉辦之非籌資巡迴說明會，簡報資料請參閱公開資訊觀測站。‎",
+      "end_date": "2027-01-05",
+      "kind": "法說會",
+      "location": "舊金山、洛杉磯",
+      "name": "聯發科",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+      "symbol": "2454.TW",
+      "time": "09:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2027-01-04",
+      "description": "討論富邦金控財務及業務相關資訊",
+      "end_date": "2027-01-05",
+      "kind": "法說會",
+      "location": "線上會議",
+      "name": "富邦金",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+      "symbol": "2881.TW",
+      "time": "09:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2027-01-04",
       "description": "揭露本公司2026年第3季營運概況",
       "end_date": "2027-01-05",
       "kind": "法說會",
@@ -26215,6 +26228,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
       "symbol": "2886.TW",
       "time": "09:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2027-01-04",
+      "description": "本公司受邀參加凱基證券主辦之線上法說會，說明本公司之營運概況、財務及業務相關資訊。",
+      "end_date": "2027-01-04",
+      "kind": "法說會",
+      "location": "線上法說會",
+      "name": "全國電",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+      "symbol": "6281.TW",
+      "time": "14:00"
     },
     {
       "cancelled": false,
@@ -26275,6 +26300,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
       "symbol": "2356.TW",
       "time": "10:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2027-01-06",
+      "description": "2026年第3季財業務資訊",
+      "end_date": "2027-01-08",
+      "kind": "法說會",
+      "location": "新加坡、香港",
+      "name": "玉山金",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+      "symbol": "2884.TW",
+      "time": "13:00"
     },
     {
       "cancelled": false,
@@ -26347,6 +26384,18 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
       "symbol": "3008.TW",
       "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2027-01-07",
+      "description": "本公司受邀參加Citi's 2027 Asia New Horizon Summit，說明營運概況。",
+      "end_date": "2027-01-08",
+      "kind": "法說會",
+      "location": "中國香港特別行政區中區法院道太古廣場(香港港島香格里拉大飯店)",
+      "name": "大量",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01",
+      "symbol": "3167.TW",
+      "time": "11:00"
     },
     {
       "cancelled": false,
@@ -37360,37 +37409,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2026-12-31",
-      "name": "2026-11 法說會",
-      "status": "ok",
-      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11"
-    },
-    {
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "name": "2027-03 法說會",
+      "status": "ok",
+      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=03"
+    },
+    {
+      "checked_at": "2027-01-01",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -80592,7 +80641,97 @@
       "summary_reviewed_at": "2026-10-03",
       "symbol": "9946.TW",
       "time": "15:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-31",
+      "description": "本公司受邀參加兆豐證券舉辦之線上法人說明會，說明公司經營實績及未來展望。",
+      "due_date": "2027-01-01",
+      "end_date": "2026-12-31",
+      "kind": "法說會",
+      "location": "線上法人說明會",
+      "name": "六福",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "2705.TW",
+      "time": "14:30"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-31",
+      "description": "簡報本公司營運概況",
+      "due_date": "2027-01-01",
+      "end_date": "2026-12-31",
+      "kind": "法說會",
+      "location": "https://cathay.webex.com/cathay/j.php?MTID=m981bfdab2b169bd52f73b4d7db864dae",
+      "name": "盛達",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "3027.TW",
+      "time": "15:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-31",
+      "description": "115年營運說明暨未來展望",
+      "due_date": "2027-01-01",
+      "end_date": "2026-12-31",
+      "kind": "法說會",
+      "location": "新竹科學園區工業東四路21號1樓(本公司會議室)",
+      "name": "喬鼎",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "3057.TW",
+      "time": "14:00"
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-31",
+      "description": "已公告股東會日期",
+      "due_date": "2027-01-01",
+      "end_date": "2026-12-31",
+      "kind": "股東臨時會",
+      "location": "",
+      "name": "精誠",
+      "reason": "股東臨時會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "6214.TW",
+      "time": ""
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-31",
+      "description": "已公告股東會日期",
+      "due_date": "2027-01-01",
+      "end_date": "2026-12-31",
+      "kind": "股東臨時會",
+      "location": "",
+      "name": "漢康-KY創",
+      "reason": "股東臨時會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "7827.TW",
+      "time": ""
+    },
+    {
+      "cancelled": false,
+      "date": "2026-12-31",
+      "description": "公司簡介及營運概況等說明",
+      "due_date": "2027-01-01",
+      "end_date": "2026-12-31",
+      "kind": "法說會",
+      "location": "台北市信義區信義路五段7號1樓(證交所資訊展示中心)",
+      "name": "偉聯",
+      "reason": "法說會結束後，補讀簡報／議事資料並更新摘要",
+      "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12",
+      "summary_reviewed_at": "2026-10-03",
+      "symbol": "9912.TW",
+      "time": "14:00"
     }
   ],
-  "updated_at": "2026-12-31T05:23:11+08:00"
+  "updated_at": "2027-01-01T01:59:23+08:00"
 }
