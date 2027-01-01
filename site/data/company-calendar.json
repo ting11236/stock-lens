@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -4622,11 +4622,6 @@
       "summary_reviewed_at": "2026-10-03"
     },
     "6672.TW": {
-      "next_conference": null,
-      "next_shareholders": null,
-      "summary_reviewed_at": "2026-10-03"
-    },
-    "6674.TW": {
       "next_conference": null,
       "next_shareholders": null,
       "summary_reviewed_at": "2026-10-03"
@@ -12886,18 +12881,6 @@
     {
       "cancelled": false,
       "date": "2026-11-09",
-      "description": "已公告股東會日期",
-      "end_date": "2026-11-09",
-      "kind": "股東臨時會",
-      "location": "",
-      "name": "鋐寶科技",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "symbol": "6674.TW",
-      "time": ""
-    },
-    {
-      "cancelled": false,
-      "date": "2026-11-09",
       "description": "(1)本公司受邀參加元大證券舉辦之線上法人說明會,說明本公司115年第3季營運與財務概況 (2)活動諮詢:元大證券投行部信箱underwriting.brk@yuanta.com",
       "end_date": "2026-11-09",
       "kind": "法說會",
@@ -18711,23 +18694,6 @@
       "source": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=11",
       "symbol": "6658.TW",
       "time": "13:30"
-    },
-    {
-      "cancelled": false,
-      "date": "2026-11-27",
-      "description": "本公司因股份轉換案依據企業併購法第33條規定公告相關事項",
-      "end_date": "2026-11-27",
-      "fact_date": "2026-11-27",
-      "kind": "重大訊息",
-      "name": "鋐寶科技",
-      "research_impact": {
-        "policy": "research-impact-v1",
-        "reason": "控制權或主要資產變動",
-        "status": "material"
-      },
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "symbol": "6674.TW",
-      "time": "153221"
     },
     {
       "cancelled": false,
@@ -35325,16 +35291,6 @@
         "period": "2026-11"
       }
     },
-    "6674.TW": {
-      "eps": {
-        "detected_at": "2026-11-11",
-        "period": "2026-Q3"
-      },
-      "revenue_growth": {
-        "detected_at": "2026-12-12",
-        "period": "2026-11"
-      }
-    },
     "6689.TW": {
       "eps": {
         "detected_at": "2026-11-11",
@@ -37409,37 +37365,37 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2027-01-01",
+      "checked_at": "2027-01-02",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2027-01-01",
+      "checked_at": "2027-01-02",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2027-01-01",
+      "checked_at": "2027-01-02",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2027-01-01",
+      "checked_at": "2027-01-02",
       "name": "2027-03 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=03"
     },
     {
-      "checked_at": "2027-01-01",
+      "checked_at": "2027-01-02",
       "name": "股東會",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2027-01-01",
+      "checked_at": "2027-01-02",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -43576,21 +43532,6 @@
       "symbol": "6672.TW"
     },
     {
-      "cancelled": false,
-      "date": "2026-11-09",
-      "description": "已公告股東會日期",
-      "due_date": "2026-11-10",
-      "end_date": "2026-11-09",
-      "kind": "股東臨時會",
-      "location": "",
-      "name": "鋐寶科技",
-      "reason": "股東臨時會結束後，補讀簡報／議事資料並更新摘要",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": "2026-10-03",
-      "symbol": "6674.TW",
-      "time": ""
-    },
-    {
       "date": "2026-11-10",
       "due_date": "2026-11-10",
       "kind": "財報",
@@ -44911,17 +44852,6 @@
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
       "summary_reviewed_at": "2026-10-03",
       "symbol": "6645.TW"
-    },
-    {
-      "date": "2026-11-11",
-      "due_date": "2026-11-11",
-      "kind": "財報",
-      "name": "鋐寶科技",
-      "period": "2026-Q3",
-      "reason": "財報數字更新至 2026-Q3，摘要待同步",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": "2026-10-03",
-      "symbol": "6674.TW"
     },
     {
       "date": "2026-11-11",
@@ -58932,26 +58862,6 @@
       "summary_reviewed_at": "2026-10-03",
       "symbol": "6573.TW",
       "time": "14:00"
-    },
-    {
-      "cancelled": false,
-      "date": "2026-11-27",
-      "description": "本公司因股份轉換案依據企業併購法第33條規定公告相關事項",
-      "due_date": "2026-11-27",
-      "end_date": "2026-11-27",
-      "fact_date": "2026-11-27",
-      "kind": "重大訊息",
-      "name": "鋐寶科技",
-      "reason": "控制權或主要資產變動：本公司因股份轉換案依據企業併購法第33條規定公告相關事項",
-      "research_impact": {
-        "policy": "research-impact-v1",
-        "reason": "控制權或主要資產變動",
-        "status": "material"
-      },
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "summary_reviewed_at": "2026-10-03",
-      "symbol": "6674.TW",
-      "time": "153221"
     },
     {
       "cancelled": false,
@@ -73546,17 +73456,6 @@
       "date": "2026-12-12",
       "due_date": "2026-12-12",
       "kind": "月營收",
-      "name": "鋐寶科技",
-      "period": "2026-11",
-      "reason": "月營收數字更新至 2026-11，摘要待同步",
-      "source": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L",
-      "summary_reviewed_at": "2026-10-03",
-      "symbol": "6674.TW"
-    },
-    {
-      "date": "2026-12-12",
-      "due_date": "2026-12-12",
-      "kind": "月營收",
       "name": "伊雲谷",
       "period": "2026-11",
       "reason": "月營收數字更新至 2026-11，摘要待同步",
@@ -80733,5 +80632,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2027-01-01T01:59:23+08:00"
+  "updated_at": "2027-01-02T02:20:18+08:00"
 }
