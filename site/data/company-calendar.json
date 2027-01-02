@@ -1,6 +1,6 @@
 {
   "announcement_policy": "research-impact-v1",
-  "as_of": "2027-01-02",
+  "as_of": "2027-01-03",
   "companies": {
     "1101.TW": {
       "next_conference": null,
@@ -5687,7 +5687,9 @@
       "summary_reviewed_at": "2026-10-03"
     }
   },
-  "errors": [],
+  "errors": [
+    "股東會：ValueError"
+  ],
   "events": [
     {
       "cancelled": false,
@@ -37365,37 +37367,36 @@
   "schema_version": 1,
   "sources": [
     {
-      "checked_at": "2027-01-02",
+      "checked_at": "2027-01-03",
       "name": "2026-12 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=115&month=12"
     },
     {
-      "checked_at": "2027-01-02",
+      "checked_at": "2027-01-03",
       "name": "2027-01 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=01"
     },
     {
-      "checked_at": "2027-01-02",
+      "checked_at": "2027-01-03",
       "name": "2027-02 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=02"
     },
     {
-      "checked_at": "2027-01-02",
+      "checked_at": "2027-01-03",
       "name": "2027-03 法說會",
       "status": "ok",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&TYPEK=sii&year=116&month=03"
     },
     {
-      "checked_at": "2027-01-02",
       "name": "股東會",
-      "status": "ok",
+      "status": "failed",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap38_L"
     },
     {
-      "checked_at": "2027-01-02",
+      "checked_at": "2027-01-03",
       "name": "重大訊息",
       "status": "ok",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -80632,5 +80633,5 @@
       "time": "14:00"
     }
   ],
-  "updated_at": "2027-01-02T02:20:18+08:00"
+  "updated_at": "2027-01-03T00:58:06+08:00"
 }
